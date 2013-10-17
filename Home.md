@@ -17,4 +17,5 @@ Note that the following are trademarks of NLM or its NIH parent organization.  I
   * NLM logo
   * TriagePic name
   * People Locator name and logo
+
 Your version should clearly indicate that it is NOT supported or endorsed by the US government (see the license).  However, a "...based on..." formulation may be graceful.
