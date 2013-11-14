@@ -9,7 +9,9 @@ Important Abbreviations:
 
 TP8 is under development, and all features may not be working.  Your patience is appreciated.
 
-TriagePic is not a standalone product, although it can be used in offline mode.  To be useful, it must report using "PLUS" custom web services to an instance of NLM's People Locator (with working name "TriageTrak" when focused on hospital support for mass-casualty events).  The TriagePic user will need "hospital staff" or "hospital administrator" credentials at TriageTrak in order to report there.
+TriagePic is not a standalone product, although it can be used in offline mode.  To be useful, it must report using "PLUS" custom web services to an instance of NLM's "TriageTrak".  By default, the code reports to the demonstration instance https://triagetrak.nlm.nih.gov.  The TriagePic user will need "hospital staff" (or, if your own instance, "hospital administrator") credentials at TriageTrak in order to report there.
+
+TriageTrak is a customization of NLM's People Locator, focused on hospital support for mass-casualty events.  
 
 TriagePic is written in C#/XAML and built with VS Express 2012 for Windows 8.0, with the NuGet package manager extension for 3rd party libraries.
 
