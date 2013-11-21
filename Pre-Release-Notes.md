@@ -1,5 +1,9 @@
-Prior to December, 2013, TriagePic Win Store was developed only by Glenn Pearson
-# October, 2013
+Prior to December, 2013, TriagePic Win Store was developed only by Glenn Pearson, a contract software developer working at NLM, and the Notes below should be read in that context.  Glenn will be retiring January 10th, 2013, and will keep an interest in this project.  The lead developer will become Girish Lingappa, another contract software developer at NLM.
+
+## November, 2013
+Coming soon
+
+## October, 2013
 * Edit-and-resend was further tested and debugged.  After the send, the page fields are disabled (which is visually prominent) and a hint shown to navigate to another page.
 * Missing web connectivity during startup no longer hangs the app when telling user that cached files are being used instead.
 * When editing a fixed-width-format patient ID, calculator-style entry is better enforced.
@@ -20,5 +24,31 @@ Prior to December, 2013, TriagePic Win Store was developed only by Glenn Pearson
   * “Practice mode” checkbox on New Report and View/Edit Report pages.
   * On the Sort page, the “Show As” section:  controlling what item is the title and what is the subtitle  for each search result card.
   * On the Filters page, the “Filter Profile” section (to allow multiple user-named profiles) and the “When Reported” section (selecting a date/time range).
+* Experimental no-cost GitHub repositories (here) were created, configured, and manipulated, in preparation for possible use by various versions of TriagePic.
+* To support testing of TriagePic Win 8, a public-facing instance of TriageTrak was requested.  Testing with this site has just begun, and some bugs noted.
+* For Windows Store submissions, a Win 8 developers email account was requested.
 
-# September, 2013 and earlier - TO DO
+## September, 2013
+* “TriageTrak” is now the working name of the hospital-specific version of PL.
+* Specifications for changes to PLUS web services were designed and scheduled, in consultation with G. Miernicki and others.  Goals were to:
+  * Provide flexibility in the number and types of triage zones, per hospital policy;
+  * Retrieve search records from PL sufficiently complete to display in TriagePic;
+  * Replace search input parameters that hard-code hospital names;
+  * When reporting, get server time stamp back, to better manage updates.
+* New functions for encrypting and decrypting PL username and password were implemented, using Win Store compatible classes.  These are paired with the Win 8 login and persisted to the UsersAndVersion.xml file.  They are exposed to the user (along with Win 8 login and device name) in the new Settings page “My Credentials”.  Syntax checking and validation against a web service occurs.
+* As with Win 7, the read-only PLUS web service endpoint address is shown to the user (in Settings/Other Settings Here), along with an indication if it has been customized and a note that the admin may customize it in OtherSettings.XML.  There is also a toggle to artificially block web services for testing purposes.
+* Recall that the Win 7 version has a send queue for reports, and is always “pinging” the server to analyze wireless latency to decide whether to attempt a send.  The ping results are shown to the user by a “traffic light” icon.  Correspondingly, for Win 8:
+  * The send queue was given a fresh implementation (using Win8’s async/await on the UI thread, instead of the .Net 4 technique of parallel lambda functions on a worker thread).
+  * Low-level “ping functions” were implemented.
+  * The traffic light is represented abstractly here by 3 stacked rectangles in New Report and View/Edit Report pages.  Nearby is a count of the queued reports (a feature new to Win 8).  Tool tips for these are invoked by press-and-hold in Win 8.
+* The client now calls PLUS web services v31 instead of v29.  Changes are minor, but v31 does include stub functionality for a variable number of zones.
+* Specifically, the fetch of hospital policy from TriageTrak includes a JSON array with zone information.  This is saved as-is in HospitalPolicy.xml, but persisted in more useful form as ZoneChoices.xml.  Each zone button now gets its label, background color, and meaning (seen in a tooltip) from this data.  (Full build-out and test of this will await scheduled TriageTrak work to move beyond just a fixed-response stub.)
+* Confirmation dialogs were added for gender and age group checkboxes if uncommon choices was selected, e.g., user forgot to select.
+* Proper handling and display of status codes in the send queue and sent lists was done.
+* The full records now show the sent time in both local and UTC timezones.
+* The Visual Studio project and its internal namespace were renamed from TP8_1 to TP8, to avoid confusion with Win 8.1.
+* “Statistics” now only shows implemented charts, not sample charts.
+* Work is underway on the edit-and-resend functionality using the new queue.
+* Fleshing out a feature-comparison matrix of TriagePic versions (at least Win 7 versus Win 8) continues.
+
+## August, 2013 and earlier - TO DO
