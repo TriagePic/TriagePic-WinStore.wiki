@@ -20,4 +20,5 @@ Prior to December, 2013, TriagePic Win Store was developed only by Glenn Pearson
   * “Practice mode” checkbox on New Report and View/Edit Report pages.
   * On the Sort page, the “Show As” section:  controlling what item is the title and what is the subtitle  for each search result card.
   * On the Filters page, the “Filter Profile” section (to allow multiple user-named profiles) and the “When Reported” section (selecting a date/time range).
+
 # September, 2013 and earlier - TO DO
