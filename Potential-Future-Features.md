@@ -1,0 +1,43 @@
+## Features Currently Needing Work but Ideally Planned for First Release
+
+  * First-time startup "wizard" or dialog (likely limited in first release).
+  * Allow patient "delete" (buttons already available, call to web service needs work.)
+  * Build out of suspend/resume functionality.
+  * Build out of staff roster system (limited in first release; later, may need additional web service).
+  * Testing of landscape, portrait, snapped mode (partial support) at various resolutions.
+  * Testing of Search (& new SearchWithAuth web service)
+    * maybe further adjust of sort/filter functionality.
+    * further spot adjustments of functions that map SearchWithAuth results to TP8 structures.
+  * WinStore compliance testing.
+
+## Features in Win 7 TriagePic, Not Planned for 1st Release of WinStore TriagePic
+
+### Short-Term - Most Important
+  * Checking if Patient ID is already in use, giving feedback to user (Win 7 TriagePic turns report fields orange and locks some of them.)  This guards against the most common source of field problems.
+  * Allow correction of Patient ID during editing of already-sent record.
+
+### Mid-Term
+  * Preservation of queued-to-send items across suspend/resume or app close/open.
+  * Local storage of photos may need more consideration vis a vis HIPAA.
+  * Practice mode, with separate ID numeration.
+  * More flexible staff rostering [beyond existing TriagePic Win7].
+  * Possibly make stats layout that works within snapped mode (instead of unsnapping).  (Charting library has known problems if you try to make chart too small.)
+  * Perhaps Win 8.1 version with better support for 50% landscape views, narrow views wider than "snapped".
+  * "Smart" photo send, don't resend photo if not changed, just send hash.
+  * "Smart" photo search/all-stations retrieval... don't fetch photo if this station sent it originally.  (Make require change to web service, separate hashes for thumbnails & original photos).
+### Long-Term
+  * Support bar-coding of Patient ID (including its prefix)
+    * Test if USB plug-in external barcode scanning works (NLM has several models to test).
+    * Implement software barcode scanning (Win 7 TriagePic has "hidden" experimental version).
+    * Extend to "double barcode" used by some patient tracking systems & state drivers licenses (may require licensing).
+  * Allow creating & saving "draft" reports, like ReUnite?
+  * Preservation of XML data content across app uninstall/reinstall.  (Could use SkyDrive, but then HIPAA problems unless remote files fully encrypted?  Or clone to MyDocuments folder?)
+
+## Features in Win 7 TriagePic, Not Planned for Any Release of WinStore TriagePic
+
+  * Ability to send patient reports _by email_ instead of web services to TriageTrak.
+  * Auto-integration with external Bluetooth camera.
+
+## Detailed Comparison of Existing and Planned Versions of TriagePic
+
+  * [here](https://docs.google.com/spreadsheet/ccc?key=0App2v06LUs4UdGpHal90VnpoWmxzQlJKTUliaElkSVE&usp=drive_web#gid=0)
