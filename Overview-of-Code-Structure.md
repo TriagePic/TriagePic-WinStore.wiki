@@ -1,0 +1,96 @@
+Each user-interface page in a WinStore app is represented as a XAML (.xaml) and  corresponding C# (.cs) file.  These together define an object class for each page and its layout.  The XAML is mostly but not exclusively about layout; the C# is mostly but not exclusively about behavior.
+
+Suggested reading for new WinStore developers:
+  * Charles Petzold, "Programming Windows, Sixth Edition", Microsoft Press
+
+## Main TP8 Navigation Pages
+
+  * "App".  Main app, providing:
+    * Global data structures, accessible throughout as "App.<whatever>"
+    * OnLaunch initialization of foregoing.
+    * Structuring of Settings charm subpages (discussed further below)
+    * Splash screen (or maybe that's done by the manifest, I forget)
+
+  * "HomeItemsPage"
+    * Top-level group view: Checklist, New Report, Outbox, All Stations, Statistics.  (Each of these group items is also generally invocable by an app bar icon throughout.)
+
+  * "ChecklistPage".   A simple page to choose which disaster event to report to, and a file picker to associate people with triage station roles.
+
+  * "NewReportPage".  The workhorse page for new patient reports.  The most tuned in terms of layouts for landscape, portrait, and snapped modes.
+
+  * "SplitPage".  Used to display Outbox and All Stations results.  In landscape mode, there is vertically scrollable list to the left, with selected item details shown at right.  In portrait mode, these are 2 different pages.
+
+  * "ChartsFlipPage".  Invoked by the "Statistics" tile on the home page.  Can be flipped left/right to show 7 different pages, each of which has either 4 or 1 chart.
+
+  * "SearchResultsPage".  Using the Search charm, with a string entered for name or patient ID prefix, and other filtering and sorting settings, results are returned as a thumbnailed multicolumn list.  The list wraps at the bottom of the page, and (if too many columns to fit on the screen) may be flipped left and right.
+
+  * ItemDetailFlipViewPage.  When a search is conducted, a list returned, and a particular result report is tapped, the view jumps over to this detail view of the report; one can also flip left & right through these reports.
+
+  * "ViewAndEditReportPage".  Similar to NewReport in style, designed to view and potentially edit and resend a report.
+
+  * "WebcamPage".  Invoked in several ways, but mainly by tapping the No Photo image box in New Report.  Shows the camera view, allows capture and crop (done by an embedded control, with associated settings), then provides buttons to save, cancel, or retake.
+
+## Secondary TP8 Pages
+
+Many of these come in "Flyout" and "NonFlyout" flavors.  The content is meant to be the same, but the latter is needed to support Snapped mode, for which the flyout method doesn't seem to work.
+
+  * "FilterFlyout", "FilterNonFlyout".  Sets advanced filters for Search Results (but not Outbox or All Stations, which have minimal simple filters instead.)
+
+  * "SortFlyout", "SortNonFlyout".  Sets sort method (fields and direction) for Search Results, Outbox, and All Stations.
+
+  * Settings Charm Subpages
+    * "SettingsAbout".  Just text.
+    * "SettingsCredentials".  Enter and validate TriageTrak hospital staff username and password.
+    * "SettingsMyOrg".  Select your hospital/organization/facility from those defined at TriageTrak, and show additional contact information.
+    * "SettingsOptionsCentral".  Shows policy options fetched from TriageTrak, that are read-only at TriagePic.
+    * "SettingsOptionsLocal".  Mostly a placeholder so far.
+    * "SettingsPrivacy".  Mostly a placeholder so far.
+
+## Custom Controls
+
+  * ZoneButton.  Use in NewReport and ViewEditReport to represent a zone button, with flexible coloring of background, smart coloring of foreground text.
+
+  * ZoneCheckBox.  Similar to ZoneButton, but used in Filter.
+
+## Data Structures
+
+The .cs files are grouped under the project's DataModel folder.
+
+## Data Structures Persisted as XML Files
+
+The XML used is similar in spirit but not detail, to that found in TriagePic Win7.  The XML files may be found in:
+  * C:\Users\[myLogin]\AppData\Local\Packages\[GUID for TP8]\LocalState
+where the GUID is a long string that is relatively stable for a developer.  (Developer: once you track this down, make a desktop shortcut to this folder)
+
+The method used to serialize/deserialize data structures to local storage uses generic Read/Write routines in DataModel/LocalStorage.cs .
+
+
+  * TP_OtherSettingsSource (OtherSettings.xml)
+  * TP_ErrorLogSource (ErrorLog.xml).  As the name suggests, this provides functions to log errors.  It is not yet called upon as much as the similar version in TriagePic Win7
+  * TP_FilterProfile (FilterProfiles.xml)
+  * TP_OrgContactInfoSource (OrgContactInfo.xml)
+  * TP_OrgDataSource (OrgDataList.xml)
+  * TP_OrgPolicySource (OrgPolicy.xml)
+  * TP_PatientReport. An object representing a single report, as seen in New Report or Edit Report.
+  * TP_PatientReportsSource.  Provides both outbox and allstations lists of TP_PatientReport objects, as original, sorted, and filtered+sorted variants.  The outbox original form is persisted as PatientReportsSent.xml.  All stations, persisted experimentally at the outset, is now turned off pending a better model.  (ReUnite caches all turning a session, then deletes... but scope may be different.)
+  * TP_ZoneChoices (ZoneChoices.xml)
+  * TP_UsersAndVersions (UsersAndVersions.xml) Mainly used as the place to save encrypted name and password.  (This was shared for multiple users in the Win 7 model, but now pretty much for just 1 user, since each user gets a separate LocalStorage folder.)
+  * TP_EventsDataSource (EventsDataList.xml)  Caches, with just a little mapping, a web service call that provides disaster short & long names, type (real or test), open/closed, and what roles can see.  App adds url to icon for type too.
+
+In some cases an internal data structure and persisted file is close to the format of a particular TriageTrak web services.  In other cases they are quite different and much mapping is needed.
+
+## Data Structures for Web Services
+
+As with TriagePic Win 7, the Service References/PLWS generates the client-side proxy code, which is interfaced to by intermediary functions in DataModel/LPF_SOAP.cs .  The latter has similar functional coverage to Win 7, but (due to VS 2010 instead of VS 2010) has a different approach to in/out parameters.
+
+Some functions involve JSON objects, and helper objects to serialize/deserialize these are in LPF_SOAP.cs.  Additional mapping may be found elsewhere, particularly in TP_PatientReport.cs.
+
+# Other Data Structures
+
+These two items will also be found in TriagePic Win 7, though implementation is somewhat different.
+
+  * TP_SendQueue represents an in-memory queue of reports waiting to be sent.  This is not persisted (but probably eventually will need to be in order to support suspend/resume optimally).
+  * TP_SentCodeObj helps maintain, parse, and validate codes that indicate the send status of reports.
+
+
+
