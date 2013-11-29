@@ -30,9 +30,11 @@
   * Support bar-coding of Patient ID (including its prefix)
     * Test if USB plug-in external barcode scanning works (NLM has several models to test).
     * Implement software barcode scanning (Win 7 TriagePic has "hidden" experimental version).
-    * Extend to "double barcode" used by some patient tracking systems & state drivers licenses (may require licensing).
+    * Extend to "double barcode" used by some patient tracking systems & state drivers licenses (may require 
+licensing).
   * Allow creating & saving "draft" reports, like ReUnite?
   * Preservation of XML data content across app uninstall/reinstall.  (Could use SkyDrive, but then HIPAA problems unless remote files fully encrypted?  Or clone to MyDocuments folder?)
+  * Support multiple photo
 
 ## Features in Win 7 TriagePic, Not Planned for Any Release of WinStore TriagePic
 
