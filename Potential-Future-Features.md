@@ -1,6 +1,7 @@
-## Features Currently Needing Work but Ideally Planned for First Release
+## High-Priority - Features Currently Needing Work but Ideally Planned for First Release
 
-  * First-time startup "wizard" or dialog (likely limited in first release).
+  * First-time startup "wizard" or dialog (likely limited in first release).  THIS IS BLOCKING PROPER GITHUB USE AND TESTING NOW.  NEED SOLICITATION OF USERNAME AND PASSWORD INSTEAD OF HARD CODED!!!!
+  * Fix problem with Checklist event combo.  If you make a selection, the previous choice gets entirely dropped from list.  (I tried different binding techniques, different code-behind techniques, couldn't fix.  Dunno why.)
   * Allow patient "delete" (buttons already available, call to web service needs work.)
   * Build out of suspend/resume functionality.
   * Build out of staff roster system (limited in first release; later, may need additional web service).
