@@ -26,6 +26,7 @@
   * Perhaps Win 8.1 version with better support for 50% landscape views, narrow views wider than "snapped".
   * "Smart" photo send, don't resend photo if not changed, just send hash.
   * "Smart" photo search/all-stations retrieval... don't fetch photo if this station sent it originally.  (Make require change to web service, separate hashes for thumbnails & original photos).
+
 ### Long-Term
   * Support bar-coding of Patient ID (including its prefix)
     * Test if USB plug-in external barcode scanning works (NLM has several models to test).
