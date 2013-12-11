@@ -1,7 +1,23 @@
 Prior to December, 2013, TriagePic Win Store was developed only by Glenn Pearson, a contract software developer working at NLM, and the Notes below should be read in that context.  Glenn will be retiring January 10th, 2013, and will keep an interest in this project.  The lead developer will become Girish Lingappa, another contract software developer at NLM.  Other NLM people mentioned below are generally part of the Communications Engineering Branch (CEB), and specifically members of the Lost Person Finder (LPF) project, the FaceMatch offshoot project, or CEB technical support.
 
 ## November, 2013
-Coming soon
+* Provided 3 page “TriagePic for Windows Store”, as lead in for meeting with G. Lingappa, Mike G., S. Antari to discuss transition.
+* On TP8 startup, the disaster event selected from a prior session is now remembered.
+* On startup, if there is no cached Outbox data, instead of generating dummy data, real data from TriageTrak is fetched, restricted to reports from this device and person (e.g., Windows and TriageTrak login IDs).  Dummy data generation is being suppressed.
+* The “All Stations” (non-Outbox) view now displays and sorts real data fetched from TriageTrak, using the now-extended web service call developed with G. Miernicki.  The results from the “SearchWithAuth” function are parsed via newly-developed helper hierarchical JSON data structures and field-mapping functions. This client-side mapping (from ReUnite to TriagePic fields) is substantial (and still being tweaked).
+* Because practice mode is not supported in the first release of TP8, SearchWithAuth results are filtered for now to skip any TriageTrak “Practice” reports (sent in by TP7).
+* Read/writes of cached patient report lists now always check for and remove empty reports, which can arise during debugging.
+* In the Outbox and All Stations Views:
+  * The title heading now includes a parenthetical count of total records (as was already the case with Search view).
+  * Besides the existing filtering checkbox (“Current Event Only”) was added a “My Org Only” checkbox.  The layouts and filtering were much-revised for this.
+  * A report’s detailed view now shows the reporting org name, as, e.g., “Yellow Zone at Suburban Hospital”.  Reporting of datetime & send status were also improved.  
+* After selecting a previously sent report to edit from the Outbox, editing and sending it, then hitting back button, crashing is fixed.
+* Crashes due to poor handling of datetime parsing are fixed.
+* Edit Report page now shows the Message # if a report is edited and resent more than once.  Also, the timezone is indicated.
+* Sorting of reports by Mass Casualty ID can be lexical/alphabetic as before, but a new choice offers usually-preferable numeric sorting, ignoring any non-numeric prefix.
+* For the Statistics page, since an effective snapped-view layout was not yet developed, as a quick workaround, the page is unsnapped (to “filled” size) when invoked.
+* TP8 now has a somewhat fuller description in GitHub repository wiki.
+* The impact of open-sourcing TP8 code on the security of credentials was considered.
 
 ## October, 2013
 * Edit-and-resend was further tested and debugged.  After the send, the page fields are disabled (which is visually prominent) and a hint shown to navigate to another page.
@@ -151,7 +167,7 @@ Coming soon
 * Discussions continue about the evolution and distribution of the PL and Vesuvius code bases.  For further context, I and G. Miernicki reviewed recent history and likely short-term future.  This was distilled into a “Genealogy of Vesuvius” slide set, & distributed.
 
 ## January, 2013 (Start Month for Win Store Version of TriagePic)
-* Non-trial versions of Windows 8 were installed on the Samsung Slate (by me) and on a new off-network desktop machine (by B. Neeriemer).  The latter is off-LAN and uses a wireless dongle through the NIH guest network to reach the internet and Windows Store.  Monitors were swapped so that Win 8 has the 3M touchscreen.  The new machine takes the floor-space of old CEB-BEC, which has been moved to a rack for virtualization.
+* Non-trial versions of Windows 8 were installed on the Samsung Slate (by me [Glenn Pearson]) and on a new off-network desktop machine (by B. Neeriemer).  The latter is off-LAN and uses a wireless dongle through the NIH guest network to reach the internet and Windows Store.  Monitors were swapped so that Win 8 has the 3M touchscreen.  The new machine takes the floor-space of old CEB-BEC, which has been moved to a rack for virtualization.
 * Windows 8 developer tools and tutorials (Visual Studio 2012 Express, Blend, Window Store app samples) were (re)installed, and further explored.
 * As a first TriagePic design mockup and implementation-alternatives testbed, a Windows Store app “TP8_1” was created.  Pulling together various standard design templates, and an evolving dummy-data model, a navigable façade app has been built.  The templates handle some aspects of screen rotation and sizing. There is no real data storage or web service calls yet.  Photo images are largely represented by colored squares so far.  Currently (and subject to change), this app has:
   * A static launch tile and splash screen, and a main page made up of 5 static tiles:  Checklist, New Report, Outbox, All Stations, and Statistics [to do].
