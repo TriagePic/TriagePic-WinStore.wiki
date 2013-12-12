@@ -62,8 +62,9 @@ _Policy Options, Set Centrally._  This shows the particular policy options for y
 
 _Options Set Here._ This is limited so far to a control that lets web service communications be blocked; this is of interest mainly for app testing.
 
-This pane also shows the URL of the TriageTrak web services to which TriagePic reports.  By default, a new download of TriagePic-WinStore will report to the NLM demo location and the latest production version of web services:
-  triagetrak.nlm.nih.gov/?wsdl&api=_<latest version number>_
+This pane also shows the URL of the TriageTrak web services to which TriagePic reports.  By default, a new download of TriagePic-WinStore will report to the NLM demo location and the latest production version of web services, e.g.:
+
+  triagetrak.nlm.nih.gov/?wsdl&api=31
 
 This is fine for evaluation, but once you get your own version of TriageTrak, you will need to point to it instead.  (The pane gives a hint how the install person should do that in the current release.)
 
