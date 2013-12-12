@@ -3,7 +3,7 @@ This guide covers the main features of TriagePic-WinStore, **anticipated** for t
 
 (For the version of TriagePic to use with the traditional Windows desktop, XP - Win 8, first get TriageTrak hospital staff credentials, then using them, log on to triagetrak.nlm.nih.gov.  In the left column, select "TriagePic", and follow further instructions in the tabbed sections.)
 
-TriagePic, a hospital-based Windows Store app, helps quickly gather photos and minimal information about disaster victims arriving at a perimeter triage station, particularly to assist with family reunification. Photos can be gathered using the tablet's webcam. TriagePic can be used with a hospital's preprinted triage forms, auto-incrementing mass casualty ID numbers. As each patient is routed to a color-coded zone for treatment, information about that patient is sent to your hospital's specific instance of the TriageTrak web site, where it may be accessed by hospital reunification counselors and emergency managers.
+TriagePic, a hospital-based Windows Store app, helps quickly gather photos and minimal information about disaster victims arriving at a perimeter triage station, particularly to assist with family reunification. Photos can be gathered using the tablet's webcam (or from your Pictures library if provided by other sources). TriagePic offers auto-incrementing of mass casualty ID numbers, and can be used with a hospital's preprinted triage forms. As each patient is routed to a color-coded zone for treatment, information about that patient is sent to your hospital's specific instance of the TriageTrak web site, where it may be accessed by hospital reunification counselors and emergency managers.
 
 Thus, there are two main components of the system:
 
@@ -60,13 +60,14 @@ _Policy Options, Set Centrally._  This shows the particular policy options for y
 * The enforced format of the Patient ID aka Mass Casualty ID.  There can be an optional fixed character-string prefix, then either a variable number of digits, or a particular fixed number with leading zeroes.
 * The total number of triage zones, and for each the short name, meaning, and color.  [Note that TriageTrak does not yet fully support the flexibility that TriagePic-WinStore has.  The TriageTrak default is 6 zones: Green, BH Green, Yellow, Red, Gray, Black, where "BH" is Behavioral Health, e.g., needs counseling.]
 
-_Options Set Here._ This is limited so far to a control that lets web service communications be blocked; this is of interest mainly for app testing.
-
+_Options Set Here._ 
 This pane also shows the URL of the TriageTrak web services to which TriagePic reports.  By default, a new download of TriagePic-WinStore will report to the NLM demo location and the latest production version of web services, e.g.:
 
   triagetrak.nlm.nih.gov/?wsdl&api=31
 
 This is fine for evaluation, but once you get your own version of TriageTrak, you will need to point to it instead.  (The pane gives a hint how the install person should do that in the current release.)
+
+As for active controls in this pane, this is limited so far to a control that blocks web service communications, of interest mainly for app testing.
 
 _My Organization_.  Here you can select your organization (or hospital or facility) from those known to TriageTrak.  This will be the organization of record on reports you submit.  For the selected organization, also shown is related contact and organization ID information, as known to TriageTrak.  It is read-only here.
 
