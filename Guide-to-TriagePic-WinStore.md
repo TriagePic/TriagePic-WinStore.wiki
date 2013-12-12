@@ -1,0 +1,179 @@
+## Introduction
+This guide covers the main features of TriagePic-WinStore, **anticipated** for the first Win-Store release.
+
+(For the version of TriagePic to use with the traditional Windows desktop, XP - Win 8, first get TriageTrak hospital staff credentials, then using them, log on to triagetrak.nlm.nih.gov.  In the left column, select "TriagePic", and follow further instructions in the tabbed sections.)
+
+TriagePic, a hospital-based Windows Store app, helps quickly gather photos and minimal information about disaster victims arriving at a perimeter triage station, particularly to assist with family reunification. Photos can be gathered using the tablet's webcam (or from your Pictures library if provided by other sources). TriagePic offers auto-incrementing of mass casualty ID numbers, and can be used with a hospital's preprinted triage forms. As each patient is routed to a color-coded zone for treatment, information about that patient is sent to your hospital's specific instance of the TriageTrak web site, where it may be accessed by hospital reunification counselors and emergency managers.
+
+Thus, there are two main components of the system:
+
+1) An instance of the TriageTrak web site, where
+* Accounts are managed for hospital staff (including volunteers and councilors) to use the system.
+* A new disaster event is defined for TriageTrak.
+* Hospital staff such as Emergency Operation Center personnel and family-reunification councilors can perform searches for patients that have arrived or have been reported to councilors by family members.
+* Displays of reported people and of hospital-arrival statistics can be arranged.
+* Staffers can report and edit arrivals.
+
+2) TriagePic, a mobile app to report and edit mass casualty arrivals to the hospital (considered "found" people in the missing-person sense).  A disaster event must first be defined, and selected at TriagePic.  Victims that arrive at the hospital's perimeter triage station have their picture taken, a mass casualty ID assigned (which is not necessarily the same as a regular admitted-patient ID), and a routing quickly assigned to a colored zone (e.g., green, yellow, red, gray) based on severity. Because time is of the essence, little info is collected at this station, only:
+* Picture (limited to one per patient in the first WinStore release)
+* ID (e.g., which should match preprinted mass casualty forms if those are provided)
+* Gender
+* Pediatric versus adult patient
+
+A patient name can also be collected but is not required.  Each patient's information is immediately sent to the TriageTrak web site by web service, typically over a WiFi connection.  If internet connectivity is missing or very slow, reports are queued for sending later.
+
+TriagePic can also browse earlier sent reports (in the Outbook) or those sent from other devices (in All Stations).  Simple sorting and filtering controls are provided.  Alternatively, the Search charm supports text search by patient name or mass casualty ID, or using more advanced filtering.  Once a report of interest has been found, it can be viewed in more detail and if desired (and permitted), updated or deleted.
+
+## Using TriagePic-WinStore
+### Main Pages and Navigation
+TriagePic can be use in landscape or portrait full-screen orientations.  It will also work in Win 8.0 "filled" landscape mode, or (to some extent) "snapped" mode.  If run in Win 8.1, these will be handled by backwards compatibility.
+
+After starting the app, on the "Home" page, you will see 5 main tiles:
+* Checklist
+* New Report
+* Outbox
+* All Stations
+* Statistics
+
+Also, when you swipe up from the bottom or down from the top bottom, you will generally see top and bottom app bars appear.  In most cases, these will contain icons to jump quickly to these 5 main category pages.
+
+Many pages will have the usual back-arrow icon in the upper-left corner, to take you back to where you were.
+
+There are also 2 Modern UI "charms" supported, visible with a leftward swipe from the right edge:
+* Search
+* Settings
+
+Each of the 5 main categories (plus Search and Settings, and a variant of "New Report" called "Edit Report"), and navigating within their subpages, is discussed below.
+
+### Settings
+When you tap the "Settings" charm, there appears the standard narrow flyout panel, with these items:
+* My Credentials
+* Policy Options, Set Centrally
+* Options Set Here
+* My Organization
+* Data Privacy
+* Permissions
+
+Tap on any of these to get the related topic panel, which can then be dismissed with the left-arrow icon next to the title.  Or tap outside the panel area to close Settings.
+
+_My Credentials._  Here you enter your TriageTrak username and password.  As you type, the syntax is checked locally.  When done, hit the "Validate" button to confirm that your credentials are recognized.
+
+Also shown is your Windows login name and tablet name.  These are included in patient reports that you send.
+
+_Policy Options, Set Centrally._  This shows the particular policy options for your organization that affect the behavior of TriagePic.  These are read-only here, and can only be changed on the TriageTrak web site.  They are:
+
+* The enforced format of the Patient ID aka Mass Casualty ID.  There can be an optional fixed character-string prefix, then either a variable number of digits, or a particular fixed number with leading zeroes.
+* The total number of triage zones, and for each the short name, meaning, and color.  [Note that TriageTrak does not yet fully support the flexibility that TriagePic-WinStore has.  The TriageTrak default is 6 zones: Green, BH Green, Yellow, Red, Gray, Black, where "BH" is Behavioral Health, e.g., needs counseling.]
+
+_Options Set Here._ 
+This pane also shows the URL of the TriageTrak web services to which TriagePic reports.  By default, a new download of TriagePic-WinStore will report to the NLM demo location and the latest production version of web services, e.g.:
+
+  triagetrak.nlm.nih.gov/?wsdl&api=31
+
+This is fine for evaluation, but once you get your own version of TriageTrak, you will need to point to it instead.  (The pane gives a hint how the install person should do that in the current release.)
+
+As for active controls in this pane, this is limited so far to a control that blocks web service communications, of interest mainly for app testing.
+
+_My Organization_.  Here you can select your organization (or hospital or facility) from those known to TriageTrak.  This will be the organization of record on reports you submit.  For the selected organization, also shown is related contact and organization ID information, as known to TriageTrak.  It is read-only here.
+
+_Data Privacy._  [informational text - to do]
+
+_Permissions._  Unlike the above sections, this page has a standard Microsoft format.  The app needs 3 permissions at this time:
+* Webcam - to take patient pictures.  (This is selectable as an on/off control.)
+* Picture library - to pick up patient images that another app may have stored.
+* Internet - to exchange information with TriageTrak.
+
+### Checklist
+Start here when a disaster event occurs and you set up your triage station.  Choose the disaster event from the list known to TriageTrak.  (You may need to ask your hospital's TriageTrak admin to set up a new event.)
+
+Also, provide information about who is operating the triage station, and their roles.  [This code needs more build out currently; for now, the rostering may be left blank. It is intended to allow you to pick known people from separate apps with people lists, e.g., provided by your hospital, and associate them with known roles.]
+
+### New Report
+After Checklist, go to New Report, configure the first Patient ID number to use (if known), and await triage station arrivals.
+
+_Patient ID aka Mass Casualty ID._  The allowed format of this number will be constrained by policy (see Settings/Policy Options...).  By default, it's numeric part will start with "1" (within the specified format).  Usually, you'll have to change it from the default, because, for example:
+
+* you are using your own paper triage forms with pre-printed mass casualty ID numbers, so the number in the app's Patient ID field must match your first paper form.
+* there are multiple triage stations pre-assigned to different ranges of patient IDs.
+* Patient IDs are assigned to the patients before they get to the station; out-of-numeric-order arrivals are expected.
+* You are continuing patient ingest that was started by an earlier station or staffer for this disaster event.
+
+The Patient ID can be adjusted by direct editing or by using the "+" or "-" buttons, which may be tapped or (to run up or down) held.  This field will auto-increment after a new report is sent.
+
+[Note that the Win 7 version of TriagePic has additional features lacking in WinStore first release:
+
+* Patient ID bar coding reading.  Win 7 has a separate dialog tool to use with an external barcode reader.  It also has some experimental capability using the webcam.
+* Checking with TriageTrak to avoid duplicate Patient IDs.  This is a high-priority change, but may not make the first release.
+* A separate "Practice" mode, that can use a separate enumeration for Patient ID with a "Practice-" prefix.
+]
+
+_Patient First and Last Name_.  A name can be collected but is not required.
+
+_Photo By Webcam_.  To use the tablet webcam to take a photo, tap the New Report box.  (If you are in snapped mode, this will unsnap you.)  You'll then see the real-time image, where you can compose your shot.  (There are additional controls at the bottom, whose contents may change depending on the nature of your tablet hardware.)  Tap the screen anywhere to take the picture.  After capture, there are 3 round icon buttons:
+* "Crop" to manually crop it.
+* "OK" to complete.
+* "Retake" to try again
+
+After "OK", check the image again (which will now be enlarged if you cropped it).  There are 3 rectangular buttons with left-arrow or right-arrow icons within them:
+* (left-arrow) "Save Image".  Return to New Report page with photo.
+* (left-arrow) "Cancel".  Return to New Report page without photo.
+* (right-arrow) "Retake" to try again.
+
+An alternative way to invoke this process is to swipe to reveal the bottom app bar and its "Webcam" icon button.
+
+[Note that the Win 7 version of TriagePic supports multiple photos+captions per report.]
+
+_Photo By Browsing._  Swipe to reveal the bottom app bar, and tap the "Pictures" icon button.  This goes to the standard Modern UI file-picking method, starting with the Files/Pictures folder and any subdirectories from which to pick.
+
+_Caption._ Optional free text associated with the photo.
+
+_Notes._ Optional free text associated with the patient.  TriagePic will in some cases generate additional text, that will be combined with anything in this field into a "structured note" when viewed subsequently at TriageTrak or TriagePic's "Edit Report" page.  [Details of this subject to change.]
+
+_Zone Choice._  Tap on one of the colored zone buttons (e.g., green, behavioral-health green, yellow, red, gray, black) based on severity of injuries.
+
+_Gender._  Given the two checkboxes, obvious choices are:
+* "Male"
+* "Female"
+Other choices are:
+* "Unknown" (neither checked)
+* "Complex" (both checked).
+If you leave the gender unchecked, when you hit the Send button, there will be a confirmation dialog.
+
+_Age Group._  Given the two checkboxes, obvious choices are:
+* "Adult" (interpreted at TriageTrak as 18+)
+* "Peds" (Pediatric/Youth, interpreted at TriageTrak as 0-17.)
+Other choices are:
+* "Unknown" (neither checked)
+* "Other (e.g., Expectant)" (both checked).
+If you leave the age group unchecked, when you hit the Send button, there will be a confirmation dialog.
+
+_Send Button._  The large circular "Send" button becomes active when the minimum reporting requirements are met.  [Currently, a zone must be selected.]  When you tap it:
+* the report is queued for sending (during which you'll see the moving dots progress bar), and if possible sent immediately.
+* the page is readied for the next report, by incrementing the Patient ID and clearing the fields including the photo.
+
+_Traffic Light._  Next to the Send button is a column of 3 colored squares, abstractly a "traffic light".  TriagePic repeatedly "pings" TriageTrak, to check the internet connectivity (typically over WiFi).  If round-trip internet connectivity is "red" (missing or very slow), attempting to send reports in the send queue is postponed until the traffic light shows "green" (under 1/2 second) or "yellow" (under 3 seconds).
+
+_Abandoning an Unsent Report._  Swipe to reveal the bottom app bar, and choose "Delete".  This will clear fields except for Patient ID.
+
+### Edit Report - Viewing, Changing, Resending
+Further below, we will discuss how to find a particular report to edit.  Once it is found, you will be back in a page that appears much like "New Report", titled "Edit Report" (though maybe all you want to do is view it.)
+
+It differs in these ways from "New Report":
+* Above the Send button is text saying when the report was previously sent.
+* If you change the record in any way, the "Edit Report" title turns red (with a asterisk appended) and the Send button is enabled.
+* If you decide not to send the changed report, navigate away the "Edit Report" page, e.g., to Home.  You'll get a confirmation dialog warning you that if you do so, you'll lose the edit.
+* You can discard a report, as discussed next.
+
+[Unlike Win 7 TriagePic, the first release for WinStore does not support editing the Patient ID.]
+
+### Edit Report - Discarding a Previously-Sent Report
+[It is recommended that this feature be used at this time only with records found in the Outbox view, or the Outbox category of Search results.  Use with All Stations has not been adequately worked out.]
+
+Swipe to reveal the bottom app bar, and choose "Discard".  This will bring up a small dialog menu right above the button, with choices:
+* "From outbox only".  Choosing this will then show "Discard from Outbox: Done".  The report will still exist on TriageTrak, but no longer in your Outbox list.
+* "From TriageTrak too".  This will first try to delete the report from TriageTrak (actually, by expiring it), then, only if successful, delete it from the Outbox too.  As part of the process, an additional dialog will come up asking you why you want to delete it.  This optional free text can go into the TriageTrak audit trail for the administrators.  One common indicator of non-success: "Sorry, better communications with TriageTrak is needed to do this.  Discarding was cancelled.  Try again later when the 'traffic light' squares are flashing green or yellow instead of red."
+
+### Outbox
+more to come
+### All Stations
+### Statistics
