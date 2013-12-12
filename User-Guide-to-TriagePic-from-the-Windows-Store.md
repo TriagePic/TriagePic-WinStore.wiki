@@ -1,5 +1,5 @@
 ## Introduction
-This guide covers the main features of TriagePic-WinStore, **anticipated** for the first Win-Store release.
+This guide covers the main features of TriagePic-WinStore, **anticipated** for the first Windows Store release.
 
 (For the version of TriagePic to use with the traditional Windows desktop, XP - Win 8, first get TriageTrak hospital staff credentials, then using them, log on to triagetrak.nlm.nih.gov.  In the left column, select "TriagePic", and follow further instructions in the tabbed sections.)
 
