@@ -1,7 +1,7 @@
 ## Introduction
 This guide covers the main features of TriagePic-WinStore, **anticipated** for the first Win-Store release.
 
-(For the version of TriagePic to use with the traditional Windows, XP - Win 8, first get TriageTrak hospital staff credentials, then using them, log on to triagetrak.nlm.nih.gov.  In the left column, select "TriagePic", and follow further instructions in the tabbed sections.)
+(For the version of TriagePic to use with the traditional Windows desktop, XP - Win 8, first get TriageTrak hospital staff credentials, then using them, log on to triagetrak.nlm.nih.gov.  In the left column, select "TriagePic", and follow further instructions in the tabbed sections.)
 
 TriagePic, a hospital-based Windows Store app, helps quickly gather photos and minimal information about disaster victims arriving at a perimeter triage station, particularly to assist with family reunification. Photos can be gathered using the tablet's webcam. TriagePic can be used with a hospital's preprinted triage forms, auto-incrementing mass casualty ID numbers. As each patient is routed to a color-coded zone for treatment, information about that patient is sent to your hospital's specific instance of the TriageTrak web site, where it may be accessed by hospital reunification counselors and emergency managers.
 
@@ -22,12 +22,14 @@ Thus, there are two main components of the system:
 A patient name can also be collected but is not required.  Each patient's information is immediately sent to the TriageTrak web site by web service.
 
 ## Using TriagePic-WinStore
-After starting the app, you will see 5 main tiles:
+After starting the app, on the "Home" page, you will see 5 main tiles:
 * Checklist
 * New Report
 * Outbox
 * All Stations
 * Statistics
+
+Also, when you swipe up from the bottom or down from the top bottom, you will generally see top and bottom app bars appear.  In most cases, these will contain icons to jump quickly to these 5 main category pages.
 
 There are also 2 Modern UI "charms" supported:
 * Search
