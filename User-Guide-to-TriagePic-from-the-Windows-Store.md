@@ -22,7 +22,7 @@ Thus, there are two main components of the system:
 
 A patient name can also be collected but is not required.  Each patient's information is immediately sent to the TriageTrak web site by web service, typically over a WiFi connection.  If internet connectivity is missing or very slow, reports are queued for sending later.
 
-TriagePic can also browse earlier sent reports (in the Outbook) or those sent from other devices (in All Stations).  Simple sorting and filtering controls are provided.  Alternatively, the Search charm supports text search by patient name or mass casualty ID, or using more advanced filtering.  Once a report of interest has been found, it can be viewed in more detail and if desired (and permitted), updated or deleted.
+TriagePic can also browse earlier sent reports (in the Outbox) or those sent from other devices (in All Stations).  Simple sorting and filtering controls are provided.  Alternatively, the Search charm supports text search by patient name or mass casualty ID, or using more advanced filtering.  Once a report of interest has been found, it can be viewed in more detail and if desired (and permitted), updated or deleted.
 
 ## Using TriagePic-WinStore
 ### Main Pages and Navigation
