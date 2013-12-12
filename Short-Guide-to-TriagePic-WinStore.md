@@ -31,7 +31,7 @@ After starting the app, on the "Home" page, you will see 5 main tiles:
 
 Also, when you swipe up from the bottom or down from the top bottom, you will generally see top and bottom app bars appear.  In most cases, these will contain icons to jump quickly to these 5 main category pages.
 
-There are also 2 Modern UI "charms" supported:
+There are also 2 Modern UI "charms" supported, visible with a leftward swipe from the right edge:
 * Search
 * Settings
 
