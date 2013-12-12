@@ -15,11 +15,14 @@ Thus, there are two main components of the system:
 * Staffers can report and edit arrivals.
 
 2) TriagePic, a mobile app to report and edit mass casualty arrivals to the hospital (considered "found" people in the missing-person sense).  A disaster event must first be defined, and selected at TriagePic.  Victims that arrive at the hospital's perimeter triage station have their picture taken, a mass casualty ID assigned (which is not necessarily the same as a regular admitted-patient ID), and a routing quickly assigned to a colored zone (e.g., green, yellow, red, gray) based on severity. Because time is of the essence, little info is collected at this station, only:
-* Picture (limited to one per patient)
+* Picture (limited to one per patient in the first WinStore release)
 * ID (e.g., which should match preprinted mass casualty forms if those are provided)
 * Gender
 * Pediatric versus adult patient
-A patient name can also be collected but is not required.  Each patient's information is immediately sent to the TriageTrak web site by web service.
+
+A patient name can also be collected but is not required.  Each patient's information is immediately sent to the TriageTrak web site by web service, typically over a WiFi connection.  If internet connectivity is missing or very slow, reports are queued for sending later.
+
+TriagePic can also search earlier sent reports (in the Outbook) or those sent from other devices (in All Stations).  These can be viewed and if desired, edited or deleted.
 
 ## Using TriagePic-WinStore
 ### Main Pages and Navigation
@@ -85,3 +88,7 @@ Also, provide information about who is operating the triage station, and their r
 
 ### New Report
 ....more to come
+
+### Outbox
+### All Stations
+### Statistics
