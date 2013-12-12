@@ -22,6 +22,7 @@ Thus, there are two main components of the system:
 A patient name can also be collected but is not required.  Each patient's information is immediately sent to the TriageTrak web site by web service.
 
 ## Using TriagePic-WinStore
+### Main Pages and Navigation
 After starting the app, on the "Home" page, you will see 5 main tiles:
 * Checklist
 * New Report
@@ -31,12 +32,49 @@ After starting the app, on the "Home" page, you will see 5 main tiles:
 
 Also, when you swipe up from the bottom or down from the top bottom, you will generally see top and bottom app bars appear.  In most cases, these will contain icons to jump quickly to these 5 main category pages.
 
+Many pages will have the usual back-arrow icon in the upper-left corner, to take you back to where you were.
+
 There are also 2 Modern UI "charms" supported, visible with a leftward swipe from the right edge:
 * Search
 * Settings
 
-### Adjusting Settings on First Install
-By default, a new download of TriagePic-WinStore will report to the demo location http://triagetrak.nlm.nih.gov.  This is fine for evaluation, but once you get your own version of triagetrak, you will need to point to it instead.
+Each of the 5 main categories (plus Search and Settings), and navigating within their subpages, is discussed below.
+
+### Settings
+When you tap the "Settings" charm, there appears the standard narrow flyout panel, with these items:
+* My Credentials
+* Policy Options, Set Centrally
+* Options Set Here
+* My Organization
+* Data Privacy
+* Permissions
+
+Tap on any of these to get the related topic panel, which can then be dismissed with the left-arrow icon next to the title.  Or tap outside the panel area to close Settings.
+
+_My Credentials._  Here you enter your TriageTrak username and password.  As you type, the syntax is checked locally.  When done, hit the "Validate" button to confirm that your credentials are recognized.
+
+Also shown is your Windows login name and tablet name.  These are included in patient reports that you send.
+
+_Policy Options, Set Centrally._  This shows the particular policy options for your organization that affect the behavior of TriagePic.  These are read-only here, and can only be changed on the TriageTrak web site.  They are:
+
+* The enforced format of the Patient ID aka Mass Casualty ID.  There can be an optional fixed character-string prefix, then either a variable number of digits, or a particular fixed number with leading zeroes.
+* The total number of triage zones, and for each the short name, meaning, and color.  [Note that TriageTrak does not yet fully support the flexibility that TriagePic-WinStore has.  The TriageTrak default is 6 zones: Green, BH Green, Yellow, Red, Gray, Black, where "BH" is Behavioral Health, e.g., needs counseling.]
+
+_Options Set Here._ This is limited so far to a control that lets web service communications be blocked; this is of interest mainly for app testing.
+
+This pane also shows the URL of the TriageTrak web services to which TriagePic reports.  By default, a new download of TriagePic-WinStore will report to the NLM demo location and the latest production version of web services:
+  triagetrak.nlm.nih.gov/?wsdl&api=_<latest version number>_
+
+This is fine for evaluation, but once you get your own version of TriageTrak, you will need to point to it instead.  (The pane gives a hint how the install person should do that in the current release.)
+
+_My Organization_.  Here you can select your organization (or hospital or facility) from those known to TriageTrak.  This will be the organization of record on reports you submit.  For the selected organization, also shown is related contact and organization ID information, as known to TriageTrak.  It is read-only here.
+
+_Data Privacy._  [informational text - to do]
+
+_Permissions._  Unlike the above sections, this page has a standard Microsoft format.  The app needs 3 permissions at this time:
+* Webcam - to take patient pictures.  (This is selectable as an on/off control.)
+* Picture library - to pick up patient images that another app may have stored.
+* Internet - to exchange information with TriageTrak.
 
 ### Checklist
 Start here when a disaster event occurs and you set up your triage station.  Choose the disaster event from the list known to TriageTrak.  (You may need to ask your hospital's TriageTrak admin to set up a new event.)
