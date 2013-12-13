@@ -31,15 +31,15 @@ It will be seen by TriageTrak tech/admin support and project management.
 
 Please use the following structure or provide equivalent information:
 
-Subject: Request TriageTrak hospital staff account
+**Subject: Request TriageTrak hospital staff account**
 
 Body...
 
-User Name: [TriageTrak registration]
+**User Name: [TriageTrak registration]**
 
-My Organization: [e.g., hospital]
+**My Organization: [e.g., hospital]**
 
-Why Interested:  [free text about me and my potential use case]
+**Why Interested:  [free text about me and my potential use case]**
 
 ...and a signature with any additional contact information you care to provide.
 
