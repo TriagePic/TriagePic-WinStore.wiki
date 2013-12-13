@@ -163,10 +163,14 @@ Further below, we will discuss how to find a particular report to edit.  Once it
 It differs in these ways from "New Report":
 * Above the Send button is text saying when the report was previously sent.
 * If you change the record in any way, the "Edit Report" title turns red (with a asterisk appended) and the Send button is enabled.
+* You can edit not just the text, but replace the photo too.
 * If you decide not to send the changed report, navigate away the "Edit Report" page, e.g., to Home.  You'll get a confirmation dialog warning you that if you do so, you'll lose the edit.
 * You can discard a report, as discussed next.
 
-[Unlike Win 7 TriagePic, the first release for WinStore does not support editing the Patient ID.]
+[Unlike Win 7 TriagePic, the first release for WinStore:
+* does not support editing the Patient ID;
+* does not prevent resending of an unchanged photo to conserve bandwidth.
+]
 
 ### Edit Report - Discarding a Previously-Sent Report
 [This feature can be used at this time only with records found in the Outbox view, or the Outbox category of Search results.  Use with All Stations will be blocked.]
@@ -193,13 +197,19 @@ The "All Stations" view is broadly similar to "Outbox", but the reports are pote
 [Aspects of all stations caching are still being worked out.  Also, for the first release, it is recommended to not attempt editing on an item found in All Stations.]
 
 ### Search
-When in TriagePic, swipe from the right edge to bring up the charm bar, and tap Search.  In the Search flyout panel, enter a string, typically a (partial) name or mass casualty ID.  There may be a few suggestions for completion shown below.
+When in TriagePic, swipe from the right edge to bring up the charm bar, and tap Search.  In the Search flyout panel, enter a string, typically a (partial) name or mass casualty ID.  As you type, beneath the entry field, a few suggestions for completion may appear.
 
 Or leave this field blank to show all (but results may be large).
 
-You may have no results, or results in the Outbox or All Stations groups (selectable in the subtitle).  Results for one of these groups is shown as a time, as small items that fill top-to-bottom, then wrap to the next column to the right.  If a large number, horizontal swiping may be needed to see them all.
+Launching the search, by [Enter] or the button at the right of the entry field, returns the results. You may have no results, or results in the Outbox or All Stations groups (selectable in the subtitle).  Results for one of these groups is shown as a time, as small items that fill top-to-bottom, then wrap to the next column to the right.  If a large number, horizontal swiping may be needed to see them all.
 
 These may be sorted (using the same Sort method as with Outbox and All Stations views).  In addition, there is a Filter icon button, not found with the Outbox and All Stations views.  This brings up a flyout with quite a few filter controls.  You can adjust what the search string denotes, filter on a particular event or subset of zones, and so on.
+
+Tapping on a particular one will bring it up as a detail in flip view.  Flipping left or right horizontally will show its predecessors or successors in the list as ordered.  Use the back arrow icon to return to the results view.
+
+For a given detail [and this is recommended only when within the Outbox group at this time), tap on the photo area, or use the bottom app bar's Edit icon button, to bring up appropriate the Edit Report page.
+
+Similarly, the bottom app bar's Discard icon button is available.
 
 ### Statistics
 Tapping this tile will bring up a series of 7 pages, that are flipped through by horizontal swiping (or with a keyboard, left or right arrow).  We discuss them in appearance order.
