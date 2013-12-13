@@ -169,13 +169,40 @@ It differs in these ways from "New Report":
 [Unlike Win 7 TriagePic, the first release for WinStore does not support editing the Patient ID.]
 
 ### Edit Report - Discarding a Previously-Sent Report
-[It is recommended that this feature be used at this time only with records found in the Outbox view, or the Outbox category of Search results.  Use with All Stations has not been adequately worked out.]
+[This feature can be used at this time only with records found in the Outbox view, or the Outbox category of Search results.  Use with All Stations will be blocked.]
 
 Swipe to reveal the bottom app bar, and choose "Discard".  This will bring up a small dialog menu right above the button, with choices:
 * "From outbox only".  Choosing this will then show "Discard from Outbox: Done".  The report will still exist on TriageTrak, but no longer in your Outbox list.
 * "From TriageTrak too".  This will first try to delete the report from TriageTrak (actually, by expiring it), then, only if successful, delete it from the Outbox too.  As part of the process, an additional dialog will come up asking you why you want to delete it.  This optional free text can go into the TriageTrak audit trail for the administrators.  One common indicator of non-success: "Sorry, better communications with TriageTrak is needed to do this.  Discarding was cancelled.  Try again later when the 'traffic light' squares are flashing green or yellow instead of red."
 
 ### Outbox
-more to come
+The Outbox has reports that were sent, or re-sent, from this device only, and that are remembered on local disk.  Furthermore, it has two filter checkboxes at top, to limit reports shown to just my current organization (for people reporting from more than one facility, or with multiple "hats") and to just the current disaster event.  By default, these limits are both in effect.
+
+The reports are shown as a vertically-scrolling list of cards.  In landscape mode, this list is to the left, with the currently selected report shown in more detail at right.  In some modes, the list and detail views are on separate screens, that you can navigate back and forth.
+
+In the upper-right hand corner (of whichever view has the list), there's a Sort icon button.  This brings out a flyout panel that allows the sort order in the list to be changed.  There is an ascending/descending control, and a carousel control with various sort fields lists.  The list is not sorted until the flyout is dismissed (done by tapping on the main page).
+
+The choice for filters and sort will be indicated in abbreviated form in the subtitle, and the post-filtering number of items.
+
+If you want to delete or edit the selected item, swipe to get the bottom app bar.  You will see the Discard and Edit icon buttons.  The former will do much the same thing as described in the Edit Report topic.  The latter will actually go to the "Edit Report" page.  A faster way to go to "Edit Report" is to tap the photo area, whether or not a real photo is present.
+
+If you need more advanced filtering, including by patient name or ID, use the Search charm instead.
 ### All Stations
+The "All Stations" view is broadly similar to "Outbox", but the reports are potentially more voluminous, particularly if the filters are unchecked.
+
+[Aspects of all stations caching are still being worked out.  Also, for the first release, it is recommended to not attempt editing on an item found in All Stations.]
 ### Statistics
+Tapping this tile will bring up a series of 7 pages, that are flipped through by horizontal swiping (or with a keyboard, left or right arrow).  We discuss them in appearance order.
+
+With 4 Pie Charts on a Page (percentages; also item counts shown next to keys)
+* Arrivals through this Station, All Events (with charts: By Assigned Triage Zone, By Gender, By Age Group, By Date)
+* Arrivals through this Station, for [Current Event] (with charts as previous)
+
+With 4 Horizontal Bar Charts on a Page (where the X axis shows counts)
+* Arrivals through this Station, All Events (with charts: By Assigned Triage Zone, By Gender, By Age Group, By Event)
+* Arrivals through this Station, for [Current Event] (with charts as previous, except last is By Date)
+
+The final 3 are line graphs, with date as the X axis and daily count as the Y axis.  They will look like spike graphs when the date interval spanned is long.
+* Arrivals per Day, This Station, Current Event
+* Total Arrivals per Day, This Station, All Events
+* Arrivals per Day, This Station, All Events (Itemized).  This graph can have multiple lines.
