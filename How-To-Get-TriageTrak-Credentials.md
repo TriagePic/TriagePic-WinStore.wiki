@@ -1,0 +1,50 @@
+Before running any version of TriagePic for the first time, you will need to acquire a TriageTrak account with "hospital staff" privileges.  Either:
+
+1. you will trying out the demo instance of TriageTrak provided by NLM; or
+
+2. you will using an instance of TriageTrak deployed by your organization.
+
+The description next describes case (1).  Consult with your TriageTrak administrator for case (2).
+
+The general process is:
+* Register at https://triagetrak.nlm.nih.gov .  This will give you an account with "public" privileges, which allows you to see and do almost nothing.
+* Send an email with specific information to nlmlhcceblpfsupport@mail.nih.gov, and ask the TriageTrak admin to boost your role to "hospital staff".
+
+Details follow.
+
+### Registering at NLM's TriageTrak
+Hit the Login or Register link in the upper right corner, then tap the "Register as a new user" button.  The resulting form will require:
+* First and Last Name
+* User Name (that you choose)
+* Email Address
+* Password (that you choose, constrained by stated rules)
+* Captcha verification
+
+### Email Request to NLM
+Please use the following structure or provide equivalent information:
+
+Subject: Request TriageTrak hospital staff account
+
+Body...
+
+User Name: [TriageTrak registration]
+
+My Organization: [e.g., hospital]
+
+Why Interested:  [free text about me and my potential use case]
+
+...and a signature with any additional contact information you care to provide.
+
+This will allow you access to a group of pre-existing hospital/organization accounts, and pre-existing open disaster events that already contain "triage patient" data.  You can then add/edit/delete "patient" data, either directly at the web site, or through any available version of TriagePic you download.
+
+### Cautions about using Demo TriageTrak
+* Do not supply real patient data.
+* This site is shared among evaluators, and there is no isolation between them.
+* Data provided may persist for some time, and/or be changed or deleted without warning.
+
+### Advanced Evaluation
+After your initial evaluation, if you want to go further, perhaps for presentation to your management, you may want to either:
+* Have a new hospital or organization listed on TriageTrak that reflects your real-world organization.
+* Have a new disaster event created.
+
+Both of these require administrative privileges, which we can't grant you directly at this time.  Instead, email the NLM admin, who will work with you concerning what additional information you need to provide.
