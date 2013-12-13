@@ -55,4 +55,4 @@ After your initial evaluation, if you want to go further, perhaps for presentati
 * Have a new hospital or organization listed on TriageTrak that reflects your real-world organization.
 * Have a new disaster event created.
 
-Both of these require administrative privileges, which we can't grant you directly at this time.  Instead, email the NLM admin, who will work with you concerning what additional information you need to provide.
+Both of these require administrative privileges, which we can't grant you directly at this time.  Instead, email the TriageTrak admin at the above support address, who will work with you concerning what additional information you need to provide.
