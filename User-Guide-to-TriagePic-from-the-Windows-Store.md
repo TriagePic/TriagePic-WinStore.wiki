@@ -8,9 +8,9 @@ TriagePic, a hospital-based Windows Store app, helps quickly gather photos and m
 Thus, there are two main components of the system:
 
 1) An instance of the TriageTrak web site, where
-* Accounts are managed for hospital staff (including volunteers and councilors) to use the system.
+* Accounts are managed for hospital staff (including volunteers and counselors) to use the system.
 * A new disaster event is defined for TriageTrak.
-* Hospital staff such as Emergency Operation Center personnel and family-reunification councilors can perform searches for patients that have arrived or have been reported to councilors by family members.
+* Hospital staff such as Emergency Operation Center personnel and family-reunification counselors can perform searches for patients that have arrived or have been reported to counselors by family members.
 * Displays of reported people and of hospital-arrival statistics can be arranged.
 * Staffers can report and edit arrivals.
 
