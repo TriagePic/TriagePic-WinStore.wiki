@@ -191,6 +191,16 @@ If you need more advanced filtering, including by patient name or ID, use the Se
 The "All Stations" view is broadly similar to "Outbox", but the reports are potentially more voluminous, particularly if the filters are unchecked.
 
 [Aspects of all stations caching are still being worked out.  Also, for the first release, it is recommended to not attempt editing on an item found in All Stations.]
+
+### Search
+When in TriagePic, swipe from the right edge to bring up the charm bar, and tap Search.  In the Search flyout panel, enter a string, typically a (partial) name or mass casualty ID.  There may be a few suggestions for completion shown below.
+
+Or leave this field blank to show all (but results may be large).
+
+You may have no results, or results in the Outbox or All Stations groups (selectable in the subtitle).  Results for one of these groups is shown as a time, as small items that fill top-to-bottom, then wrap to the next column to the right.  If a large number, horizontal swiping may be needed to see them all.
+
+These may be sorted (using the same Sort method as with Outbox and All Stations views).  In addition, there is a Filter icon button, not found with the Outbox and All Stations views.  This brings up a flyout with quite a few filter controls.  You can adjust what the search string denotes, filter on a particular event or subset of zones, and so on.
+
 ### Statistics
 Tapping this tile will bring up a series of 7 pages, that are flipped through by horizontal swiping (or with a keyboard, left or right arrow).  We discuss them in appearance order.
 
