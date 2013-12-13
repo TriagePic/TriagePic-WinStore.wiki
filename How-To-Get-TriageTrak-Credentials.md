@@ -6,16 +6,16 @@ Before running any version of TriagePic for the first time, you will need to acq
 
 The description next describes case (1).  Consult with your TriageTrak administrator for case (2).
 
-The general process is:
-* Register at https://triagetrak.nlm.nih.gov .  This will give you an account with "public" privileges, which allows you to see and do almost nothing.
-* Send an email with specific information to nlmlhcceblpfsupport@mail.nih.gov, and ask the TriageTrak admin to boost your role to "hospital staff".
+The general process is as follows:
+* First register at https://triagetrak.nlm.nih.gov .  This will give you an account with "public" privileges, which allows you to see and do almost nothing.
+* Then send an email with specific information to nlmlhcceblpfsupport@mail.nih.gov, and ask the TriageTrak admin to boost your role to "hospital staff".
 
 Details follow.
 
 ### Registering at NLM's TriageTrak
 Hit the Login or Register link in the upper right corner, then tap the "Register as a new user" button.  The resulting form will require:
 * First and Last Name
-* User Name (that you choose)
+* User Name (that you choose, but not already taken)
 * Email Address
 * Password (that you choose, constrained by stated rules)
 * Captcha verification
