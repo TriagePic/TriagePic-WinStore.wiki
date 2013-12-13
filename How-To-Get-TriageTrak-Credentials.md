@@ -31,7 +31,9 @@ It will be seen by TriageTrak tech/admin support and project management.
 
 Please use the following structure or provide equivalent information:
 
-**Subject: Request TriageTrak hospital staff account**
+Subject...
+
+**Request TriageTrak hospital staff account**
 
 Body...
 
