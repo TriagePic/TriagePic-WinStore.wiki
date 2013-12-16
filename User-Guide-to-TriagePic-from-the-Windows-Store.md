@@ -1,8 +1,6 @@
 ## Introduction
 This guide covers the main features of TriagePic-WinStore, **anticipated** for the first Windows Store release.
 
-(For the version of TriagePic to use with the traditional Windows desktop, XP - Win 8, first get TriageTrak hospital staff credentials, then using them, log on to triagetrak.nlm.nih.gov.  In the left column, select "TriagePic", and follow further instructions in the tabbed sections.)
-
 TriagePic, a hospital-based Windows Store app, helps quickly gather photos and minimal information about disaster victims arriving at a perimeter triage station, particularly to assist with family reunification. Photos can be gathered using the tablet's webcam (or from your Pictures library if provided by other sources). TriagePic offers auto-incrementing of mass casualty ID numbers, and can be used with a hospital's preprinted triage forms. As each patient is routed to a color-coded zone for treatment, information about that patient is sent to your hospital's specific instance of the TriageTrak web site, where it may be accessed by hospital reunification counselors and emergency managers.
 
 Thus, there are two main components of the system:
@@ -216,11 +214,11 @@ Tapping this tile will bring up a series of 7 pages, that are flipped through by
 
 With 4 Pie Charts on a Page (percentages; also item counts shown next to keys)
 * Arrivals through this Station, All Events (with charts: By Assigned Triage Zone, By Gender, By Age Group, By Date)
-* Arrivals through this Station, for [Current Event] (with charts as previous)
+* Arrivals through this Station, for _Current Event_ (with charts as previous)
 
 With 4 Horizontal Bar Charts on a Page (where the X axis shows counts)
 * Arrivals through this Station, All Events (with charts: By Assigned Triage Zone, By Gender, By Age Group, By Event)
-* Arrivals through this Station, for [Current Event] (with charts as previous, except last is By Date)
+* Arrivals through this Station, for _Current Event_ (with charts as previous, except last is By Date)
 
 The final 3 are line graphs, with date as the X axis and daily count as the Y axis.  They will look like spike graphs when the date interval spanned is long.
 * Arrivals per Day, This Station, Current Event
