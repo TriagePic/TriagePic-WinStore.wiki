@@ -12,8 +12,6 @@ TriagePic is not a standalone product, although it can be used in offline mode. 
 
 TriageTrak is a customization of NLM's People Locator (PL), focused on hospital support for mass-casualty events.  PL, and TriageTrak, are related to the Sahana Software Foundation's "Vesuvius" open-source project, but differences in the provided web services and architecture means that TriagePic Windows Store will not work with Vesuvius at this time.  Institutions that want to adopt their own instance of TriageTrak should contact us and work with us to achieve this.
 
-TriagePic is written in C#/XAML and built with VS Express 2012 for Windows 8.0 or its successor, with the NuGet package manager extension for 3rd party libraries.
-
 ### More Info for Everyone
   * [[How To Get TriageTrak Credentials]]
   * [[User Guide to TriagePic from the Windows Store]]
@@ -22,5 +20,6 @@ TriagePic is written in C#/XAML and built with VS Express 2012 for Windows 8.0 o
   * [[Code Dependencies]]   
   * [[Overview of Code Structure]] 
   * [[Potential Future Features]] 
-  * [[Pre Release Notes]] 
+  * [[Pre Release Notes]]
+  * [[Handling Trademarks, Credits, Endorsements, and End User Support]] 
   * [[Contacts]]
