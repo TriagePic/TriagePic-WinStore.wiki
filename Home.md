@@ -17,7 +17,7 @@ TriageTrak is a customization of NLM's People Locator (PL), focused on hospital 
   * [[User Guide to TriagePic from the Windows Store]]
 
 ### More Info for Developers
-  * [[Code Dependencies]]   
+  * [[Code Methodology and Dependencies]]   
   * [[Overview of Code Structure]] 
   * [[Potential Future Features]] 
   * [[Pre Release Notes]]
