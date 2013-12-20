@@ -21,7 +21,7 @@ The ECCN number can be self-assigned.  See the brochure available from:
 
 [[http://www.bis.doc.gov/index.php/licensing/commerce-control-list-classification/export-control-classification-number-eccn]]
 
-Of particular note is this guidance from [[http://www.bis.doc.gov/encryption/question1.htm]]:
+Of particular note is this guidance from [[http://www.bis.doc.gov/index.php/policy-guidance/encryption/identifying-encryption-items]]:
 
 _"Is this hardware or software specially designed for medical end use?_
 
@@ -31,10 +31,10 @@ _N.B. to Note 1: Commodities and software specially designed for medical end-use
 
 _Items that are specially designed for medical end use are not controlled under Category 5, Part 2 of the CCL.  Items specially designed for medical end use are EAR99.  There is a Statement of Understanding for medical equipment in Supplement No. 3 to Part 774 of the EAR."_
 
-See also, regarding encryption for medical record confidentiality:
+More recent changes discussed in Note 4 regarding use of encryption for medical record confidentiality reinforce that this is not controlled under Category 5, Part 2.  See also:
 
 [[http://beta-www.bis.doc.gov/index.php/policy-guidance/encryption/encryption-faqs]]
 
 In plain English, this doesn't say that no ECCN is needed.  Instead, the appropriate ECCN is the "basket" category EAR99, for which no export license is required (abbreviate NLR) for *most* destinations or recipients.
 
-Countries with US sanctions (currently Cuba, Iran, Syria, North Korea, North Sudan) can often receive medical technology if licensed on a case-by-case basis, under sanction-waiver provisions.  But these countries aren't enumerated as market options in the Microsoft Store.
+Countries with US sanctions (currently Cuba, Iran, Syria, North Korea, North Sudan) can often receive medical technology if licensed on a case-by-case basis, under sanction-waiver provisions.  But these countries aren't enumerated as market options in the Microsoft Store.  Note that since TriagePic source code is without-charge and open-source, this limitation chiefly affects its distribution through the Windows Store mechanism, and distribution of TriageTrak.
