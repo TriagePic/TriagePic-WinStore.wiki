@@ -17,9 +17,9 @@ The first release uses encryption for local caching of TriageTrak user name and 
 
 (This might also be the case with other app stores or on-line distribution methods.)
 
-The ECCN number can be self-assigned.  See:
+The ECCN number can be self-assigned.  See the brochure available from:
 
-[[http://www.bis.doc.gov/licensing/do_i_needaneccn.html]]
+[[http://www.bis.doc.gov/index.php/licensing/commerce-control-list-classification/export-control-classification-number-eccn]]
 
 Of particular note is this guidance from [[http://www.bis.doc.gov/encryption/question1.htm]]:
 
