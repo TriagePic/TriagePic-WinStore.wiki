@@ -31,4 +31,8 @@ _N.B. to Note 1: Commodities and software specially designed for medical end-use
 
 _Items that are specially designed for medical end use are not controlled under Category 5, Part 2 of the CCL.  Items specially designed for medical end use are EAR99.  There is a Statement of Understanding for medical equipment in Supplement No. 3 to Part 774 of the EAR."_
 
+See also, regarding encryption for medical record confidentiality:
+
+[[http://beta-www.bis.doc.gov/index.php/policy-guidance/encryption/encryption-faqs]]
+
 In plain English, this doesn't say that no ECCN is needed.  Instead, the appropriate ECCN is the "basket" category EAR99, for which no export license is required (abbreviate NLR) for *most* destinations or recipients.
