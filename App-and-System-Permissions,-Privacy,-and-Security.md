@@ -5,7 +5,7 @@ The following discusses **anticipated** features for the WinStore release.
   * Category: Health & Fitness (no given category is ideal)
   * In-app paid services: none
   * Uses Azure cloud: no
-  * Markets: worldwide
+  * Markets: worldwide, except countries under US sanctions
   * Age rating: 12+ (the recommended choice when age is not important, and the app needs webcam access.)
   * Cryptography: Yes, with ECCN number EAR99 (discussed below)
   * Release date: once passed certification
