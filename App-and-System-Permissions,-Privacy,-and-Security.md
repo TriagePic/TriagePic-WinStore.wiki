@@ -11,7 +11,7 @@ The following discusses **anticipated** features for the WinStore release.
   * Release date: once passed certification
 
 ## Privacy and Security
-The following information is provided in the in-app Settings/Privacy page:
+The following information is provided, in shortened form, in the in-app Settings/Privacy page:
 
 The TriagePic/TriageTrak system collects and displays data about disaster event patients/victims arriving at a triage station.  This comprises personally identifiable information (name, photo, gender, age group, notes) and general medical status (triage zone).  Ingest of these are minimal compared to many other medical systems.
 
