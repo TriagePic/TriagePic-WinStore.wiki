@@ -1,6 +1,6 @@
 The following discusses **anticipated** features for the WinStore release.
 
-### Summary of Standard WinStore App Permissions
+## Summary of Standard WinStore App Permissions
   * Cost: free
   * Category: Health & Fitness (no given category is ideal)
   * In-app paid services: none
@@ -10,7 +10,24 @@ The following discusses **anticipated** features for the WinStore release.
   * Cryptography: Yes, with ECCN number EAR99 (discussed below)
   * Release date: once passed certification
 
-### Cryptography and ECCN
+## Privacy and Security
+The following information is provided in the in-app Settings/Privacy page:
+
+The TriagePic/TriageTrak system collects and displays data about disaster event patients/victims arriving at a triage station.  This comprises personally identifiable information (name, photo, gender, age group, notes) and general medical status (triage zone).  Ingest of these are minimal compared to many other medical systems.
+
+This version of TriagePic exchanges patient data only with a designated instance of TriageTrak, via secure https web services.  It will largely be the policies surrounding the particular TriageTrak instance that determines its degree of data privacy.
+
+TriagePic caches data locally.  This cache is cleared if the app is uninstalled.  The cached TriageTrak username and password are encrypted.
+
+### When Reporting to NLM's Demo TriageTrak
+The instance at http://triagetrak/nlm.nih.gov is intended for testing and evaluation.  Generally, you should not report actual patient data there.  Routinely, you will be reporting data to a disaster event that requires "hospital staff" privilege.  However, you will be sharing access to that data with other evaluators given that privilege.  So consider the data effectively public.  Only post data about actual people there if circumstances warrant it.
+
+Information in your "hospital staff" login profile, such as email address, will be treated confidentially by NLM and be used only to assist in your evaluation of the system.  It is NLM policy not to release such information to third parties.
+
+### When Reporting to a Private Instance of TriageTrak
+The hosting organization should establish infrastructure, practices, and policies to provide appropriate data privacy, consistent with HIPAA or other jurisdictionally-appropriate regulatory regimes.
+
+## Cryptography and ECCN
 The first release uses encryption for local caching of TriageTrak user name and password.  It is anticipated that further versions may offer additional levels of encryption, depending on hospital feedback.  For that reason, a US Export Commodity Control Number (ECCN) is specified.  The Microsoft Store requires that applications that use encryption beyond password and DRM protection have an ECCN; see
 
 [[http://msdn.microsoft.com/en-us/library/windows/apps/hh694069.aspx]]
