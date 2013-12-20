@@ -36,3 +36,5 @@ See also, regarding encryption for medical record confidentiality:
 [[http://beta-www.bis.doc.gov/index.php/policy-guidance/encryption/encryption-faqs]]
 
 In plain English, this doesn't say that no ECCN is needed.  Instead, the appropriate ECCN is the "basket" category EAR99, for which no export license is required (abbreviate NLR) for *most* destinations or recipients.
+
+Countries with US sanctions (currently Cuba, Iran, Syria, North Korea, North Sudan) can often receive medical technology if licensed on a case-by-case basis, under sanction-waiver provisions.
