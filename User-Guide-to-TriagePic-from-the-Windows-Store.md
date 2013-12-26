@@ -25,6 +25,9 @@ TriagePic can also browse earlier sent reports (in the Outbox) or those sent fro
 See the separate wiki page "How To Get TriageTrak Credentials".
 
 ## Using TriagePic-WinStore
+### Startup and "First Run" Wizard
+During startup, a splash screen will show while web service calls are made.  If this is the first time the app is run after installation, a "Welcome to TriagePic" dialog will overlay, asking you for your organization and TriageTrak credentials.
+
 ### Main Pages and Navigation
 TriagePic can be use in landscape or portrait full-screen orientations.  It will also work in Win 8.0 "filled" landscape mode, or (to some extent) "snapped" mode.  If run in Win 8.1, these will be handled by backwards compatibility.
 
@@ -76,7 +79,7 @@ As for active controls in this pane, this is limited so far to a control that bl
 
 _My Organization_.  Here you can select your organization (or hospital or facility) from those known to TriageTrak.  This will be the organization of record on reports you submit.  For the selected organization, also shown is related contact and organization ID information, as known to TriageTrak.  It is read-only here.
 
-_Data Privacy._  [informational text - to do]
+_Data Privacy._  This informational text is an abbreviated version of a longer version available in the Store's description.
 
 _Permissions._  Unlike the above sections, this page has a standard Microsoft format.  The app needs 3 permissions at this time:
 * Webcam - to take patient pictures.  (This is selectable as an on/off control.)
