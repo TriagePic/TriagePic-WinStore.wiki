@@ -3,13 +3,19 @@ Each user-interface page in a WinStore app is represented as a XAML (.xaml) and 
 Suggested reading for new WinStore developers:
   * Charles Petzold, "Programming Windows, Sixth Edition", Microsoft Press
 
+## During Startup
+  * Splash screen defined by manifest.
+  * "ExtendedSplash", which adds a progress ring
+  * "StartupWizUserControl" - Appearing only when the app is first run after install, it shows a full-width dialog, overlaying the extended splash, that asks for the user's organization, username, and password, as known at TriageTrak. This is invoked if, after trying to read the cached UserAndVersions.xml file, no pre-existing username and password is available.
+
 ## Main TP8 Navigation Pages
 
   * "App".  Main app, providing:
     * Global data structures, accessible throughout as "App.<whatever>"
-    * OnLaunch initialization of foregoing.
+    * OnLaunch initialization of foregoing, generally by interrogation of web services and caching results.
     * Structuring of Settings charm subpages (discussed further below)
-    * Splash screen (or maybe that's done by the manifest, I forget)
+    * Management of splash screens and startup/first-run wizard.
+    * Startup of secondary non-UI thread to do "ping" polling of web service connectivity.
 
   * "HomeItemsPage"
     * Top-level group view: Checklist, New Report, Outbox, All Stations, Statistics.  (Each of these group items is also generally invocable by an app bar icon throughout.)
