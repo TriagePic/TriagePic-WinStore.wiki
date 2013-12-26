@@ -7,7 +7,6 @@ The following libraries were installed into VS and the TP8 project using the NuG
   * Callisto, by Tim Heuer.  Use in TP8 project: subcategory flyouts for main App Settings
     * WARNING.  Latest Callisto didn't load into Win 8.0.  Had to use back-dated one.
   * Json.Net [Newtonsoft.Json] by James Newton-King.  Use in project:  Parse results from TriageTrak web service calls, e.g., SearchWithAuth().
-  * MyToolkit by Rico Suter.  Use in project: FindVisualChild function.  (Some non-sticky experiments with other functions too.)  SOME PROBLEM... Temporarily dropped (with loss of function to display "n of m" in title during report flipping)
   * WinRT Xaml Toolkit [WinRTXamlToolkit]  Silverlight XAML/C# controls ported first to WFC then RT.  Pre-requisite for next item.
   * WinRT Xaml Toolkit - Data Visualization Controls [WinRTXamlToolkit.Controls.DataVisualization] Also ported.  Use in project: "Statistics" charting
 
