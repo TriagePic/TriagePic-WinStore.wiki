@@ -90,7 +90,17 @@ _Permissions._  Unlike the above sections, this page has a standard Microsoft fo
 ### Checklist
 Start here when a disaster event occurs and you set up your triage station.  Choose the disaster event from the list known to TriageTrak.  (You may need to ask your hospital's TriageTrak admin to set up a new event.)
 
-Also, provide information about who is operating the triage station, and their roles.  [This code needs more build out currently; for now, the rostering may be left blank. It is intended to allow you to pick known people from separate apps with people lists, e.g., provided by your hospital, and associate them with known roles.]
+IMPORTANT:  You will see only events visible with your role.  For instance, hospital staff can see hospital and public events.  Furthermore, at this time, the list will show ONLY events that are open for reporting from the app.  If you want to see previous events that are now closed, you must go to the TriageTrak web site.
+
+It is recommended that you choose a hospital event rather than a public event for reporting.  The default hospital event at this time is "Test with TriagePic", and there probably will be no open public event.
+
+Also, provide information about who is operating the triage station, and their role(s).  You may either:
+
+  * Leave this blank; or
+  * Using "Pick", select a single name from any other apps on your device that supports the standard Win8 Person Contact Picker feature; then optionally edit it; or
+  * Type name(s) and optional role(s) as free text.
+
+[In the future, it would be desirable to allow you to pick multiple known people from other people lists, e.g., provided by your hospital, and associate them with known roles chosen by your hospital.  The Win7 version of TriagePic defines 4 fixed roles.]
 
 ### New Report
 After Checklist, go to New Report, configure the first Patient ID number to use (if known), and await triage station arrivals.
@@ -205,9 +215,9 @@ Or leave this field blank to show all (but results may be large).
 
 Launching the search, by [Enter] or the button at the right of the entry field, returns the results. You may have no results, or results in the Outbox or All Stations groups (selectable in the subtitle).  Results for one of these groups is shown as a time, as small items that fill top-to-bottom, then wrap to the next column to the right.  If a large number, horizontal swiping may be needed to see them all.
 
-These may be sorted (using the same Sort method as with Outbox and All Stations views).  In addition, there is a Filter icon button, not found with the Outbox and All Stations views.  This brings up a flyout with quite a few filter controls.  You can adjust what the search string denotes, filter on a particular event or subset of zones, and so on.
+These may be sorted (using the same Sort method as with Outbox and All Stations views).  In addition, there is a Filter icon button, not found with the Outbox and All Stations views.  This brings up a flyout with quite a few filter controls.  You can adjust what the search string denotes, filter on a particular event or subset of zones, and so on.  Such changes take effect when the flyout is dismissed (tap on the main page).
 
-Tapping on a particular one will bring it up as a detail in flip view.  Flipping left or right horizontally will show its predecessors or successors in the list as ordered.  Use the back arrow icon to return to the results view.
+Tapping on a particular patient result will bring it up as a detail in flip view.  Flipping left or right horizontally will show its predecessors or successors in the list as ordered.  Use the back arrow icon to return to the results view.
 
 For a given detail [and this is recommended only when within the Outbox group at this time), tap on the photo area, or use the bottom app bar's Edit icon button, to bring up appropriate the Edit Report page.
 
