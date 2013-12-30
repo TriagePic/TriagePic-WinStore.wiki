@@ -143,7 +143,7 @@ _Caption._ Optional free text associated with the photo.
 
 _Notes._ Optional free text associated with the patient.  TriagePic will in some cases generate additional text, that will be combined with anything in this field into a "structured note" when viewed subsequently at TriageTrak or TriagePic's "Edit Report" page.  [Details of this subject to change.]
 
-_Zone Choice._  Tap on one of the colored zone buttons (e.g., green, behavioral-health green, yellow, red, gray, black) based on severity of injuries.
+_Zone Choice._  Tap on one of the colored zone buttons (e.g., green, behavioral-health green, yellow, red, gray, black) based on severity of injuries.  As mentioned above, available zones can differ among different organizations.
 
 _Gender._  Given the two checkboxes, obvious choices are:
 * "Male"
