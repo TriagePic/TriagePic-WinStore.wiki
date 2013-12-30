@@ -207,14 +207,12 @@ If you want to delete or edit the selected item, swipe to get the bottom app bar
 If you need more advanced filtering, including by patient name or ID, use the Search charm instead.
 ### All Stations
 The "All Stations" view is broadly similar to "Outbox", but the reports are potentially more voluminous, and are fetched from TriageTrak.  To make this tractable, in the current release:
-  * the view is always limited to the current event. That is, unlike the Outbox, there is no "Current Event Only" checkbox that could be unchecked, only "My Org Only".
-  * at most 250 reports will be fetched and shown; these will be the most recently sent or updated.  As the app matures, more sophisticated memory handling should overcome such limits.
-  * A fresh fetch is performed, if possible, when the app starts and then whenever the All Stations view is visited (or that page resumed after Windows suspends it).  By "if possible", we mean if connectivity is adequate, not "red".  If a fetch is in progress, the report count in the All Stations title will show "(...)".  If a fresh fetch is not possible, the last successful fetch will be shown instead.
-
-Also, for the first release:
-  * you are not allowed to edit and resend an item found in All Stations.
-  * local disk caching of all-station reports is temporarily disabled.
-  * TriageTrak does not dynamically notify TriagePic when a new or updated report occurs; not does TriagePic constantly poll for such updates.  
+  * The view is always limited to the current event. That is, unlike the Outbox, there is no "Current Event Only" checkbox that could be unchecked, only "My Org Only".
+  * At most 250 reports will be fetched and shown; these will be the most recently sent or updated.  As the app matures, more sophisticated memory handling should overcome such limits.
+  * A fresh fetch is performed, if possible, when the app starts and then whenever the All Stations view is visited from another page (or the All Stations page resumed after Windows suspends it).  By "if possible", we mean if connectivity is adequate, not "red".  If a fetch is in progress, the report count in the All Stations title sometimes will show "(...)".  If a fresh fetch is not possible, the last successful fetch will be shown instead.
+  * There is local disk caching of all-station reports for the current event.  If you change the current event, the cache will be flushed.
+  * For now, you are not allowed to edit and resend an item found in All Stations.  If it is not available in the Outbox, go to the TriageTrak web site to alter it. 
+  * Be aware that TriageTrak does not dynamically notify TriagePic when a new or updated report occurs; nor does TriagePic constantly poll for such updates.  
 
 ### Search
 When in TriagePic, swipe from the right edge to bring up the charm bar, and tap Search.  In the Search flyout panel, enter a string, typically a (partial) name or mass casualty ID.  As you type, beneath the entry field, a few suggestions for completion may appear.
