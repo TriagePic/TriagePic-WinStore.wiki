@@ -230,7 +230,7 @@ For a given detail [and this is recommended only when within the Outbox group at
 Similarly, the bottom app bar's Discard icon button is available.
 
 ### Statistics
-Tapping this tile will bring up a series of 7 pages, that are flipped through by horizontal swiping (or with a keyboard, left or right arrow).  We discuss them in appearance order.
+This provides graphical visualization of the Outbox data.  Tapping the Statistics tile will bring up a series of 7 pages, that are flipped through by horizontal swiping (or with a keyboard, left or right arrow).  We discuss them in appearance order.
 
 With 4 Pie Charts on a Page (percentages; also item counts shown next to keys)
 * Arrivals through this Station, All Events (with charts: By Assigned Triage Zone, By Gender, By Age Group, By Date)
