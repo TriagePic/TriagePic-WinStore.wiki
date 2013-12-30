@@ -204,9 +204,15 @@ If you want to delete or edit the selected item, swipe to get the bottom app bar
 
 If you need more advanced filtering, including by patient name or ID, use the Search charm instead.
 ### All Stations
-The "All Stations" view is broadly similar to "Outbox", but the reports are potentially more voluminous.  To make this tractable, in the current release, the view is always limited to the current event. That is, unlike the Outbox, there is no "Current Event Only" checkbox that could be unchecked, only "My Org Only".
+The "All Stations" view is broadly similar to "Outbox", but the reports are potentially more voluminous.  To make this tractable, in the current release:
+  * the view is always limited to the current event. That is, unlike the Outbox, there is no "Current Event Only" checkbox that could be unchecked, only "My Org Only".
+  * at most 250 reports will be fetched and shown; these will be the most recently sent or updated.  As the app matures, more sophisticated memory handling should overcome such limits. 
 
-[Aspects of all stations caching are still being worked out.  Also, for the first release, you are not allowed to edit and resend an item found in All Stations.]
+[Aspects of all stations caching are still being worked out.
+Also, for the first release:
+  * you are not allowed to edit and resend an item found in All Stations.
+  * caching of all-station reports is temporarily disabled.
+  * TriageTrak does not dynamically notify TriagePic when a new or updated report occurs; not does TriagePic constantly poll for such updates.  Instead, a fresh fetch is performed whenever the All Stations view is visited (or that page resumed after a suspend.)
 
 ### Search
 When in TriagePic, swipe from the right edge to bring up the charm bar, and tap Search.  In the Search flyout panel, enter a string, typically a (partial) name or mass casualty ID.  As you type, beneath the entry field, a few suggestions for completion may appear.
