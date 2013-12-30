@@ -204,9 +204,9 @@ If you want to delete or edit the selected item, swipe to get the bottom app bar
 
 If you need more advanced filtering, including by patient name or ID, use the Search charm instead.
 ### All Stations
-The "All Stations" view is broadly similar to "Outbox", but the reports are potentially more voluminous, particularly if the filters are unchecked.
+The "All Stations" view is broadly similar to "Outbox", but the reports are potentially more voluminous.  To make this tractable, in the current release, the view is always limited to the current event. That is, unlike the Outbox, there is no "Current Event Only" checkbox that could be unchecked, only "My Org Only".
 
-[Aspects of all stations caching are still being worked out.  Also, for the first release, it is recommended to not attempt editing on an item found in All Stations.]
+[Aspects of all stations caching are still being worked out.  Also, for the first release, you are not allowed to edit and resend an item found in All Stations.]
 
 ### Search
 When in TriagePic, swipe from the right edge to bring up the charm bar, and tap Search.  In the Search flyout panel, enter a string, typically a (partial) name or mass casualty ID.  As you type, beneath the entry field, a few suggestions for completion may appear.
