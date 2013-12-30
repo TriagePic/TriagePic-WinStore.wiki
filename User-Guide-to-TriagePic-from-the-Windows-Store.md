@@ -97,8 +97,10 @@ It is recommended that you choose a hospital event rather than a public event fo
 Also, provide information about who is operating the triage station, and their role(s).  You may either:
 
   * Leave this blank; or
-  * Using "Pick", select a single name from any other apps on your device that supports the standard Win8 Person Contact Picker feature; then optionally edit it; or
+  * Using "Pick", select one or more staffer names from any other apps on your device that supports the standard Win8 Person Contact Picker feature.  These will be separated by semicolons, and then you may optionally edit them further, e.g., to indicate roles; or
   * Type name(s) and optional role(s) as free text.
+
+In the first implementation, the roster will be quietly appended to the patient's Notes field upon Send (but not ReSend), where it will be seen whenever you re-inspect the record.
 
 [In the future, it would be desirable to allow you to pick multiple known people from other people lists, e.g., provided by your hospital, and associate them with known roles chosen by your hospital.  The Win7 version of TriagePic defines 4 fixed roles.]
 
