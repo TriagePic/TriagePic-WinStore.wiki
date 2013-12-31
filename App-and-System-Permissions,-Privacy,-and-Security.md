@@ -9,6 +9,7 @@ The following discusses **anticipated** features for the WinStore release.
   * Age rating: 12+ (the recommended choice when age is not important, and the app needs webcam access.)
   * Cryptography: Yes, with ECCN number EAR99 (discussed below)
   * Release date: once passed certification
+  * Declared as Accessible: no, not first release.
 
 ## Privacy and Security
 The following information is provided, in shortened form, in the in-app Settings/Privacy page:
@@ -54,4 +55,4 @@ More recent changes discussed in Note 4 regarding use of encryption for medical 
 
 In plain English, this doesn't say that no ECCN is needed.  Instead, the appropriate ECCN is the "basket" category EAR99, for which no export license is required (abbreviate NLR) for *most* destinations or recipients.
 
-Countries with US sanctions (currently Cuba, Iran, Syria, North Korea, North Sudan) can often receive medical technology if licensed on a case-by-case basis, under sanction-waiver provisions.  But these countries aren't enumerated as market options in the Microsoft Store.  Note that since TriagePic source code is without-charge and open-source, this limitation chiefly affects its distribution through the Windows Store mechanism, and distribution of TriageTrak.
+Countries with US sanctions (currently Cuba, Iran, Syria, North Korea, North Sudan) can often receive medical technology if licensed on a case-by-case basis, under sanction-waiver provisions.  But these countries aren't enumerated as market options in the Microsoft Store, but presumably covered as "Rest of World"; this is left unchecked for TriagePic.  Note that since TriagePic source code is without-charge and open-source, this limitation chiefly affects its distribution through the Windows Store mechanism, and distribution of TriageTrak.
