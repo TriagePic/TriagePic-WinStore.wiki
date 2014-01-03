@@ -1,5 +1,27 @@
 Prior to December, 2013, TriagePic Win Store was developed only by Glenn Pearson, a contract software developer working at NLM, and the Notes below should be read in that context.  Glenn will be retiring January 10th, 2013, and will keep an interest in this project.  The lead developer will become Girish Lingappa, another contract software developer at NLM.  Other NLM people mentioned below are generally part of the Communications Engineering Branch (CEB), and specifically members of the Lost Person Finder (LPF) project, the FaceMatch offshoot project, or CEB technical support.
 
+## December, 2013
+* In the TriagePic-WinStore wiki on github:
+  * “How to Get TriageTrak Credentials” (about 2 web pages long) and a “User Guide to TriagePic from the Windows Store” (about 7 pages) were authored. The suggestions for handling trademarks, credits, etc. became a separate page.
+  * “Pre-Release Notes” was updated with November’s  and shortly December’s work.
+  * An “App and System Permissions, Privacy, and Security” page provides: the planned Win Store settings; cryptography and export control; and “Privacy and Security”.  The latter content is now also in TP8’s Settings/Data Privacy flyout.
+  * The Home page now has a two “More Info…” lists of links to these and other pages, either “…for Everyone” or “…for Developers”.
+* The project TriagePic-WinStore README file was improved.
+* G. Lingappa and I (G. Pearson) coordinated further.  He suggested a (partial?) fix to a tough problem with event selection, and some external libraries to prune.  Also, a problematic All-Stations refresh-fetch timer was dropped.  These changes were propagated.
+* An install wizard (or more accurately, first-run wizard) was added.  The preliminary one-step version collects organization, user name, and password.  It shares some validation methodology with Settings/Credentials and Settings/MyOrg.  At first, this wizard locked up the simple splash screen.  So an “extended splash screen” (common in Win8) with progress ring was added, and the install wizard occurs during that.  This unexpectedly broke the thread that does web service pinging; fixed.
+* In Search, a “My Org Only” was checkbox added (as in Outbox and All Stations views), and subtitle adjusted.  The Filter’s choices for events was corrected.
+* Search results with a query might show a special “No results found” state (and message) if either search in Outbox or All Stations had zero records (when only if both were zero actually made sense).  Further, this state lacks the subtitle group selector for Outbox and All Stations.  As a quick fix, the “No results found” state is suppressed.
+* Search report details are presented in a horizontal flip view.  Indication of where you are among records, as a subtitle, e.g., “(12 in 73)” relied on a 3rd party library, MyToolkit.  To reduce dependencies, this was re-instated with a native solution.
+* In All Stations view, the “Current Event Only” checkbox was removed, since this functionality is not implemented in this release (current event only is always true).
+* Visiting the All Stations view now triggers a fresh fetch of data, limited (due to typical memory constraints) to the most-recent 250 reports.  Simple disk caching of All Stations reports is provided, which is consulted only if a live update is not possible. The cache data is for the current event; if the user changes events, the cache is flushed.
+* Under Checklist, icons now denote test vs. real events, and the layout made better.  The event-select bug fix was added.  Staff roster names was minimally implemented.
+* A Win 8 developers account and associated Win 8 Store account were setup.  Within the latter, the TriagePic name was reserved, and aspects described, e.g., what markets.
+* Good progress is being made with the Windows Cert Kit testing.  A number of problems it found were overcome, and a successful test can be achieved.  Specifically:
+  * The Release build was created, a pre-requisite.  It was found that an updated release-build app must be manually uninstalled & reinstalled before each Cert test.
+  * Logo sizes were made conformant, and default generic logos replaced.  The logo background color is now consistent across images, with M. Chung’s assistance.  Image file names were changed to make them clearer, and unneeded ones removed.
+  * The “app application lifetime” handling of suspend/terminate/resume was improved, chiefly by saving and restoring global variables.
+  * For Cert testing to succeed, TriagePic needs to have run at least once before to get by the first-run wizard’s user entry.  Otherwise, testing fails due to “hang”/“poor performance during startup”.  This will be conveyed in the notes to Store testers.
+
 ## November, 2013
 * Provided 3 page “TriagePic for Windows Store”, as lead in for meeting with G. Lingappa, Mike G., S. Antari to discuss transition.
 * On TP8 startup, the disaster event selected from a prior session is now remembered.
