@@ -3,7 +3,10 @@ Prior to December, 2013, TriagePic Win Store was developed only by Glenn Pearson
 ## February, 2014
 * If the user changed the choice of organization in Settings/My Organization, the result was a scramble of new and old organization.  This would cause further problems (e.g., if the two organizations had different patient ID formats).  Fixed [but need to test also when value set by install wizard].
 * The values of the adult/peds checkboxes are now properly restored (e.g., after momentarily leaving the page to take a webcam picture).
-* [TO DO: Avoid assert problems when user does not permit account name to be known to app, in PC Settings/Privacy.]
+* The user may choose not to permit the Win8 account name to be known to apps, in PC Settings/Privacy.  If so:
+  * an empty name string is accepted (debug asserts are removed).
+  * TriagePic's Setting/My Credentials will show "[Login name not available to apps, due to your PC Settings/Privacy choice]", followed by just the device name.
+  * [Additional implications under review]
 
 ## December, 2013
 * In the TriagePic-WinStore wiki on github:
