@@ -1,4 +1,9 @@
-Prior to December, 2013, TriagePic Win Store was developed only by Glenn Pearson, a contract software developer working at NLM, and the Notes below should be read in that context.  Glenn will be retiring January 10th, 2013, and will keep an interest in this project.  The lead developer will become Girish Lingappa, another contract software developer at NLM.  Other NLM people mentioned below are generally part of the Communications Engineering Branch (CEB), and specifically members of the Lost Person Finder (LPF) project, the FaceMatch offshoot project, or CEB technical support.
+Prior to December, 2013, TriagePic Win Store was developed only by Glenn Pearson, a contract software developer working at NLM, and the Notes below should be read in that context.  Glenn retired January 10th, 2013, and will keep an interest in this project during 2014.  The lead developer will become Girish Lingappa, another contract software developer at NLM.  Other NLM people mentioned below are generally part of the Communications Engineering Branch (CEB), and specifically members of the Lost Person Finder (LPF) project, the FaceMatch offshoot project, or CEB technical support.
+
+## February, 2014
+* If the user changed the choice of organization in Settings/My Organization, the result was a scramble of new and old organization.  This would cause further problems (e.g., if the two organizations had different patient ID formats).  Fixed [but need to test also when value set by install wizard].
+* The values of the adult/peds checkboxes are now properly restored (e.g., after momentarily leaving the page to take a webcam picture).
+* [TO DO: Avoid assert problems when user does not permit account name to be known to app, in PC Settings/Privacy.]
 
 ## December, 2013
 * In the TriagePic-WinStore wiki on github:
