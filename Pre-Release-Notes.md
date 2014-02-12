@@ -1,7 +1,10 @@
 Prior to December, 2013, TriagePic Win Store was developed only by Glenn Pearson, a contract software developer working at NLM, and the Notes below should be read in that context.  Glenn retired January 10th, 2013, and will keep an interest in this project during 2014.  The lead developer will become Girish Lingappa, another contract software developer at NLM.  Other NLM people mentioned below are generally part of the Communications Engineering Branch (CEB), and specifically members of the Lost Person Finder (LPF) project, the FaceMatch offshoot project, or CEB technical support.
 
 ## February, 2014
-* If the user changed the choice of organization in Settings/My Organization, the result was a scramble of new and old organization.  This would cause further problems (e.g., if the two organizations had different patient ID formats).  Fixed [but need to test also when value set by install wizard].
+[These changes by Glenn are not yet pushed to GitHub.]
+* If the user changed the choice of organization in Settings/My Organization, the result was a scramble of new and old organization.  This would cause further problems (e.g., if the two organizations had different patient ID formats).  Fixed.
+* The foregoing improved code is also propagated to the startup wizard.
+* The startup wizard's separate "Validate" (of credentials) and "Done" buttons are replaced by a single "Validate and Continue" button.
 * The values of the adult/peds checkboxes are now properly restored (e.g., after momentarily leaving the page to take a webcam picture).
 * The user may choose not to permit the Win8 account name to be known to apps, in PC Settings/Privacy.  If so:
   * an empty name string is accepted (debug asserts are removed).
