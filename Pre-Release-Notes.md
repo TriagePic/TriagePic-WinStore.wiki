@@ -7,9 +7,10 @@ Prior to December, 2013, TriagePic Win Store was developed only by Glenn Pearson
 * The startup wizard's separate "Validate" (of credentials) and "Done" buttons are replaced by a single "Validate and Continue" button.
 * The values of the adult/peds checkboxes are now properly restored (e.g., after momentarily leaving the page to take a webcam picture).
 * The user may choose not to permit the Win8 account name to be known to apps, in PC Settings/Privacy.  If so:
-  * an empty name string is accepted (debug asserts are removed).
+  * an empty name string is now accepted (debug asserts are removed).
   * TriagePic's Setting/My Credentials will show "[Login name not available to apps, due to your PC Settings/Privacy choice]", followed by just the device name.
-  * [Additional implications under review]
+  * The new-install wizard now correctly appears just the first time TriagePic is run, instead of _every time_.  (The problem arose because the Win8 account name is used as a key to retrieve the remembered, encrypted TriageTrak name and password; code is now changed to allow retrieval with an empty account name.)
+* If a patient record on TriageTrak had a last name only, under some circumstances it would crash TP8 on retrieval.  This is now fixed, and the functions that derive the given and family names from the record are rewritten and improved.
 
 ## December, 2013
 * In the TriagePic-WinStore wiki on github:
