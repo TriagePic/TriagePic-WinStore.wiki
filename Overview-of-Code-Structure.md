@@ -66,7 +66,7 @@ The .cs files are grouped under the project's DataModel folder.
 
 The XML used is similar in spirit but not detail, to that found in TriagePic Win7.  The XML files may be found in:
   * C:\Users\[myLogin]\AppData\Local\Packages\[GUID for TP8]\LocalState
-where the GUID is a long string that is relatively stable for a developer.  (Developer: once you track this down, make a desktop shortcut to this folder)
+where the GUID is a long string that is relatively stable for a developer, and typically contains the string "TriagePic".  (Developer: once you track this down, make a desktop shortcut to this folder)
 
 The method used to serialize/deserialize data structures to local storage uses generic Read/Write routines in DataModel/LocalStorage.cs .
 
