@@ -5,7 +5,7 @@ TriagePic is written in C#/XAML and built with VS Express 2012 for Windows 8.0 o
 The following libraries were installed into VS and the TP8 project using the NuGet Package Manager within VS:
 
   * Callisto, by Tim Heuer.  Use in TP8 project: subcategory flyouts for main App Settings
-    * WARNING.  Latest Callisto didn't load into Win 8.0.  Had to use back-dated one.
+    * WARNING for Win8.0 branch.  Latest Callisto didn't load into Win 8.0.  Had to use back-dated one.  Main trunk (when pushed to GitHub) will use latest Cellisto.
   * Json.Net [Newtonsoft.Json] by James Newton-King.  Use in project:  Parse results from TriageTrak web service calls, e.g., SearchWithAuth().
   * WinRT Xaml Toolkit [WinRTXamlToolkit]  Silverlight XAML/C# controls ported first to WFC then RT.  Pre-requisite for next item.
   * WinRT Xaml Toolkit - Data Visualization Controls [WinRTXamlToolkit.Controls.DataVisualization] Also ported.  Use in project: "Statistics" charting
@@ -14,4 +14,4 @@ The following libraries were installed into VS and the TP8 project using the NuG
 
 Besides packages downloadable with NuGet, TP8 uses a separately-built popup/flyout library, PopupHelpers.Lib.  A description of it is [here](http://socialeboladev.wordpress.com/2012/10/14/turn-any-usercontrol-into-a-pleasing-dialogflyout-in-windows-8/), which includes a link to the .zipped VS project [here](https://app.box.com/s/0dmu5fqx4tpfw4l528j9).  This was built as a separate local project (not included here in this GitHub project).  For initial debug, the resulting .dll, .pdb, and .pri were copied over to TP8/bin/Debug and a reference to the dll created in the TP8 project.  Later, TP8 just used a reference to PopupHelpers/Release/...
 
-It should be noted that PopupHelpers was integrated long before Callisto, and maybe the latter's flyouts would do the job as well.  Didn't feel like reprogramming.  And maybe a Win 8.1 version of TP8 has other options.
+It should be noted that PopupHelpers was integrated long before Callisto, and maybe the latter's flyouts would do the job as well.  Didn't feel like reprogramming.  And maybe a Win 8.1 version of TP8 has other options.  (PopupHelpers.Lib must be separately targeted and compiled for Win8.0 branch and main 8.1 trunk.)
