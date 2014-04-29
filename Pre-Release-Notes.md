@@ -4,10 +4,15 @@ Prior to December, 2013, TriagePic Win Store was developed only by Glenn Pearson
 * The development environment is now VS 2013 and Win 8.1 Update 1.
 * Third-party libraries are updated, and the new name ambiguity of SettingsFlyout between Callisto.Controls and Windows.UI.Xaml.Controls resolved.
 * Most critical code migration is done, except for a redo to replace Win 8.0's deprecated "snap" mode with a narrow window.
-* A failed hard disk in March caused complications, and after recovery two separate sets of changes were inadvertently created, that subsequently were hand-merged (outside of GitHub).
-* The startup wiz uses a different technique to quit if credentials are bad.  (Will still need a waiver for Store certification).
+* The failed hard disk in March caused complications, and after recovery two separate sets of changes were inadvertently created, that subsequently were hand-merged (outside of GitHub).
+* Testing of TP8 for a possible mid-April demo (which didn't happen for unrelated reasons) used the VS 2013 version with April changes (but not the February changes, e.g., it was pre-merge).
+* The startup wiz uses a different technique to quit if credentials are bad.  (This will still need a waiver for Store Certification).
 * On the Checklist page, the Pick button is relabeled and calls a newer (not-deprecated) function.  The associated Roster field is made taller and multiline; this is still an interim design.
 * The New Report fields, partially filled in, would sometimes not be restored after taking a photo; these are now explicitly saved/restored by the suspension manager.
+
+## March, 2014
+* A failed hard disk, and bad backup image, caused a pause in development while systems were rebuilt and incrementally restored.
+* TriagePic was exercised at regional disaster drill at Suburban Hospital, Bethesda.  The focus was on TP7, TP-Android, and TriageTrak; TP8 was available on a Surface Pro, but not appreciably used.
 
 ## February, 2014
 [These changes by Glenn were not pushed to GitHub until April 29, with the above April changes.]
