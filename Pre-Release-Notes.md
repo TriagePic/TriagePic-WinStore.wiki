@@ -1,7 +1,16 @@
-Prior to December, 2013, TriagePic Win Store was developed only by Glenn Pearson, a contract software developer working at NLM, and the Notes below should be read in that context.  Glenn retired January 10th, 2013, and will keep an interest in this project during 2014.  The lead developer will become Girish Lingappa, another contract software developer at NLM.  Other NLM people mentioned below are generally part of the Communications Engineering Branch (CEB), and specifically members of the Lost Person Finder (LPF) project, the FaceMatch offshoot project, or CEB technical support.
+Prior to December, 2013, TriagePic Win Store was developed only by Glenn Pearson, a contract software developer working at NLM, and the Notes below should be read in that context.  Glenn retired January 10th, 2013, but will still be contributing to this project during 2014.  Also involved is Girish Lingappa, another contract software developer at NLM.  Other NLM people mentioned below are generally part of the Communications Engineering Branch (CEB), and specifically members of the Lost Person Finder (LPF) project, the FaceMatch offshoot project, or CEB technical support.
+
+## April, 2014
+* The development environment is now VS 2013 and Win 8.1 Update 1.
+* Third-party libraries are updated, and the new name ambiguity of SettingsFlyout between Callisto.Controls and Windows.UI.Xaml.Controls resolved.
+* Most critical code migration is done, except for a redo to replace Win 8.0's deprecated "snap" mode with a narrow window.
+* A failed hard disk in March caused complications, and after recovery two separate sets of changes were inadvertently created, that subsequently were hand-merged (outside of GitHub).
+* The startup wiz uses a different technique to quit if credentials are bad.  (Will still need a waiver for Store certification).
+* On the Checklist page, the Pick button is relabeled and calls a newer (not-deprecated) function.  The associated Roster field is made taller and multiline; this is still an interim design.
+* The New Report fields, partially filled in, would sometimes not be restored after taking a photo; these are now explicitly saved/restored by the suspension manager.
 
 ## February, 2014
-[These changes by Glenn are not yet pushed to GitHub.]
+[These changes by Glenn were not pushed to GitHub until April 29, with the above April changes.]
 * If the user changed the choice of organization in Settings/My Organization, the result was a scramble of new and old organization.  This would cause further problems (e.g., if the two organizations had different patient ID formats).  Fixed.
 * The foregoing improved code is also propagated to the startup wizard.
 * The startup wizard's separate "Validate" (of credentials) and "Done" buttons are replaced by a single "Validate and Continue" button.
