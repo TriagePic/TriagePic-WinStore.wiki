@@ -8,7 +8,7 @@ Welcome to the TriagePic for Windows Store (TriagePic-WinStore) Wiki!
 ### Overview
 TP8 is under development, and all projected features may not be working.  Your patience is appreciated.
 
-The code has been developed under Windows 8.0 on Intel devices; as of April 2014 the transition to development under 8.1 and Visual Studio 2013 is planned.  At this time, it is not planned to test or certify for ARM devices prior to first Store release.
+The code has been developed under Windows 8.0 on Intel devices; as of April 2014 the transition to development under 8.1 and Visual Studio 2013 is underway.  At this time, it is not planned to test or certify for ARM devices prior to first Store release.
 
 TriagePic is not a standalone product, although it can be used in offline mode.  To be useful, it must report using "PLUS" custom web services to an instance of NLM's "TriageTrak".  By default, the code reports to the demonstration instance https://triagetrak.nlm.nih.gov.  The TriagePic user will need "hospital staff" (or, if your own instance, "hospital administrator") credentials at TriageTrak in order to report there.
 
