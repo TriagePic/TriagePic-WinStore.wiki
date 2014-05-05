@@ -1,5 +1,8 @@
 Prior to December, 2013, TriagePic Win Store was developed only by Glenn Pearson, a contract software developer working at NLM, and the Notes below should be read in that context.  Glenn retired January 10th, 2013, but will still be contributing to this project during 2014.  Also involved is Girish Lingappa, another contract software developer at NLM.  Other NLM people mentioned below are generally part of the Communications Engineering Branch (CEB), and specifically members of the Lost Person Finder (LPF) project, the FaceMatch offshoot project, or CEB technical support.
 
+## May, 2014
+* [in progress]
+
 ## April, 2014
 * The development environment is now VS 2013 and Win 8.1 Update 1.
 * Third-party libraries are updated, and the new name ambiguity of SettingsFlyout between Callisto.Controls and Windows.UI.Xaml.Controls resolved.
@@ -12,7 +15,7 @@ Prior to December, 2013, TriagePic Win Store was developed only by Glenn Pearson
 
 ## March, 2014
 * A failed hard disk, and bad backup image, caused a pause in development while systems were rebuilt and incrementally restored.
-* TriagePic was exercised at a regional disaster drill at Suburban Hospital, Bethesda.  The focus was on TP7, TP-Android, and TriageTrak; TP8 was available on a Surface Pro, and tested in advance, but not appreciably used.
+* TriagePic was exercised at a regional disaster drill at Suburban Hospital, Bethesda.  The focus was on TP7, TP-Android, and TriageTrak; TP8 was available on a Surface Pro (running VS2012 debugger), and tested in advance, but not appreciably used.
 
 ## February, 2014
 [These changes by Glenn were not pushed to GitHub until April 29, with the above April changes.]
