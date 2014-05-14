@@ -1,15 +1,15 @@
 ## High-Priority - Features Currently Needing Work but Ideally Planned for First Release
 
-  * Further improvements to first-time startup "wizard" or dialog (likely limited in first release).
+  * Further improvements to first-time startup "wizard" or dialog (likely limited in first release).  [UPDATE: April & May improvements good enough for now.  Revisit problematic event combo-box (dropped for now) in future.]
   * Fix problem with Checklist event combo.  If you make a selection, the previous choice gets entirely dropped from list.  (I tried different binding techniques, different code-behind techniques, couldn't fix.  Dunno why.)
   * Allow patient "delete" (buttons already available, call to web service needs work.)
-  * Build out of suspend/resume functionality.
-  * Build out of staff roster system (limited in first release; later, may need additional web service).
-  * Testing of landscape, portrait, snapped mode (partial support) at various resolutions.
+  * Build out of suspend/resume functionality.  [UPDATE: Improvement in May... good enough?]
+  * Build out of staff roster system (limited in first release; later, may need additional web service).  [UPDATE: small UI improvement made.]
+  * Testing of landscape, portrait, snapped mode (partial support) at various resolutions.  [UPDATE: snapped mode deprecated, need to recode for narrow window.]
   * Testing of Search (& new SearchWithAuth web service)
     * maybe further adjust of sort/filter functionality.
     * further spot adjustments of functions that map SearchWithAuth results to TP8 structures.
-  * WinStore compliance testing (now underway)
+  * WinStore compliance testing (preliminary run done earlier)
 
 ## Features in Win 7 TriagePic, Not Planned for 1st Release of WinStore TriagePic
 
