@@ -1,7 +1,9 @@
 Prior to December, 2013, TriagePic Win Store was developed only by Glenn Pearson, a contract software developer working at NLM, and the Notes below should be read in that context.  Glenn retired January 10th, 2013, but will still be contributing to this project during 2014.  Also involved is Girish Lingappa, another contract software developer at NLM.  Other NLM people mentioned below are generally part of the Communications Engineering Branch (CEB), and specifically members of the Lost Person Finder (LPF) project, the FaceMatch offshoot project, or CEB technical support.
 
 ## May, 2014
-* [in progress]
+* Recent off-line bug/feature notes were reviewed and consolidated, and reported here under "Issues". Some bugs already solved were closed, after confirmatory testing if necessary.  "Issues" does not have exhaustive coverage; see also "Future Features" in the wiki.
+* The bug where the startup wizard would fire every time, if the user didn't give apps permission to see the Windows user name, was fixed.  [to be pushed]
+* [more in progress]
 
 ## April, 2014
 * The development environment is now VS 2013 and Win 8.1 Update 1.
