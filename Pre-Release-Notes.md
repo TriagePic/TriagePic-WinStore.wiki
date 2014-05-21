@@ -2,8 +2,8 @@ Prior to December, 2013, TriagePic Win Store was developed only by Glenn Pearson
 
 ## May, 2014
 * Recent off-line bug/feature notes were reviewed and consolidated, and reported here under "Issues". Some bugs already solved were closed, after confirmatory testing if necessary.  "Issues" does not have exhaustive coverage; see also "Future Features" in the wiki.
-* The bug where the startup wizard would fire every time, if the user didn't give apps permission to see the Windows user name, was fixed.  [to be pushed]
-* [more in progress]
+* The bug where the startup wizard would fire every time, if the user didn't give apps permission to see the Windows user name, was fixed.
+* As part of the migration from 8.0 to 8.1, the settings flyouts, which were previously implemented using the third-party Calisto library, were re-implemented using new 8.1 "SettingsFlyout" class.  This included minor layout tweaks and content freshening.  (Pushed May 20th; still includes Callisto reference and old, now-inactive settings files; these will be removed subsequently.)
 
 ## April, 2014
 * The development environment is now VS 2013 and Win 8.1 Update 1.
