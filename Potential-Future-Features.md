@@ -9,6 +9,8 @@
   * Testing of Search (& new SearchWithAuth web service)
     * maybe further adjust of sort/filter functionality.
     * further spot adjustments of functions that map SearchWithAuth results to TP8 structures.
+    * [UPDATE: Problems seen getting complete list.]
+    * After release 1 - remove 250 report limits on fetch (requires more memory management)
   * WinStore compliance testing (preliminary run done earlier)
 
 ## Features in Win 7 TriagePic, Not Planned for 1st Release of WinStore TriagePic
