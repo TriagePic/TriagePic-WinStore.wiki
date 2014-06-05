@@ -5,6 +5,8 @@ Latest development (by Glenn) is mainly using an older Alienware machine (now De
 ### Drawbacks
 When using TP8 picture cropping... if fingers used instead of mouse, can sometimes be very sluggish to respond.  This might be because the processor, tho fast, is single-cell, so may be bogged down with background tasks (not necessarily related to TP8).
 
+When taking photo.  Built-in Dell front-facing camera does not auto-mirror during video preview, so its difficult to position head in shot.  (Win8 drivers for this early touchscreen monitor are lacking.)  This is unlike the Surface Pro 2, which does auto-mirror.
+
 ## Tablet Testing Environment
 
 During 2013, testing was conducted using a Samsung Slate 7, with the original operating system replaced by Win 8.0 Pro (or was it Enterprise?).  TP8 was run under the VS2012 debugger, and installed by USB transfer.
