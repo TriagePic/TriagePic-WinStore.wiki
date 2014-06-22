@@ -5,9 +5,8 @@ Prior to December, 2013, TriagePic Win Store was developed only by Glenn Pearson
 * The VS 2012 IDE was replaced by VS 2013 on the Surface Pro 2, and old TP8 there replaced by latest.
 * [following not yet pushed]
 * Settings/My Credentials now saves changes.
-* A hard-to-find bug, namely that choosing a different disaster event on the Checklist page would scramble the event list and cause duplicate values, has been solved.
-* Other related changes:
-   * The event-choice combobox is now replaced by a listbox (as part of the debug effort but not ultimately the problem source).
+* A hard-to-find bug, namely that choosing a different disaster event on the Checklist page would scramble the event list and cause duplicate values, was solved.  Other related changes:
+   * The event-choice combobox was replaced by a listbox.
    * When the event is changed, the “all stations” list of reports for the new event must be fetched from TriageTrak.  This process is newly indicated to the user by a status message and Win8 progress bar (moving lights) immediately below the event listbox.  The status message changes slighty as the process proceeds through its four steps.
 
 ## May, 2014
