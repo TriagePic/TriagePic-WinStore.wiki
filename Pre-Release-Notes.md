@@ -3,7 +3,6 @@ Prior to December, 2013, TriagePic Win Store was developed only by Glenn Pearson
 ## June, 2014
 * The Callisto reference and superseded flyout settings files were removed (see May's item).
 * The VS 2012 IDE was replaced by VS 2013 on the Surface Pro 2, and old TP8 there replaced by latest.
-* [following not yet pushed]
 * Settings/My Credentials now saves changes.
 * A hard-to-find bug, namely that choosing a different disaster event on the Checklist page would scramble the event list and cause duplicate values, was solved.  Other related changes:
    * The event-choice combobox was replaced by a listbox.
