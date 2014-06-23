@@ -1,16 +1,12 @@
 ## High-Priority - Features Currently Needing Work but Ideally Planned for First Release
 
-  * Further improvements to first-time startup "wizard" or dialog (likely limited in first release).  [UPDATE: April & May improvements good enough for now.  Revisit problematic event combo-box (dropped for now) in future.]
-  * Fix problem with Checklist event combo.  If you make a selection, the previous choice gets entirely dropped from list.  (I tried different binding techniques, different code-behind techniques, couldn't fix.  Dunno why.)
   * Allow patient "delete" (buttons already available, call to web service needs work.)
-  * Build out of suspend/resume functionality.  [UPDATE: Improvement in May... good enough?]
   * Build out of staff roster system (limited in first release; later, may need additional web service).  [UPDATE: small UI improvement made.]
   * Testing of landscape, portrait, snapped mode (partial support) at various resolutions.  [UPDATE: snapped mode deprecated, need to recode for narrow window.]
   * Testing of Search (& new SearchWithAuth web service)
     * maybe further adjust of sort/filter functionality.
     * further spot adjustments of functions that map SearchWithAuth results to TP8 structures.
-    * [UPDATE: Problems seen getting complete list.]
-    * After release 1 - remove 250 report limits on fetch (requires more memory management)
+    * [UPDATE: Problems seen getting complete list, not fetching reports without photos.]
   * WinStore compliance testing (preliminary run done earlier)
 
 ## Features in Win 7 TriagePic, Not Planned for 1st Release of WinStore TriagePic
@@ -18,8 +14,11 @@
 ### Short-Term - Most Important
   * Checking if Patient ID is already in use, giving feedback to user (Win 7 TriagePic turns report fields orange and locks some of them.)  This guards against the most common source of field problems.
   * Allow correction of Patient ID during editing of already-sent record.
+  * Does the suspend/resume functionality need more build-out, or was May's improvement good enough?
 
-### Mid-Term
+#### Mid-Term
+  * Further improvements to first-time startup "wizard" or dialog, e.g.: add event-chooser.  (This was dropped earlier because of problems, similar to problems with event-chooser on Checklist page.  But June fix to data lists behind Checklist event chooser probably also solved the wizard problem too.)
+  * All Stations fetch/SearchWithAuth - remove 250 report limits on fetch (requires more elaborate memory management)
   * Preservation of queued-to-send items across suspend/resume or app close/open.
   * Local storage of photos may need more consideration vis a vis HIPAA.
   * Practice mode, with separate ID numeration.
