@@ -1,5 +1,5 @@
 ### High-Priority - Features Currently Needing Work but Ideally Planned for First Release
-
+_See also the GitHub project "Issues" for more about many of these._
   * Allow patient "delete" (buttons already available, call to web service needs work.)
   * Build out of staff roster system (limited in first release; later, may need additional web service).  [UPDATE: small UI improvement made.]
   * Testing of landscape, portrait, snapped mode (partial support) at various resolutions.  [UPDATE: snapped mode deprecated, need to recode for narrow window.]
@@ -10,7 +10,7 @@
   * WinStore compliance testing (preliminary run done earlier)
 
 ### Features Desirable for Subsequent Releases
-All are found in Win7 TriagePic unless noted otherwise.
+_All are found in Win7 TriagePic unless noted otherwise._
 
 #### Short-Term - Most Important
   * Checking if Patient ID is already in use, giving feedback to user (Win 7 TriagePic turns report fields orange and locks some of them.)  This guards against the most common source of field problems.
@@ -34,8 +34,8 @@ All are found in Win7 TriagePic unless noted otherwise.
     * Test if USB plug-in external barcode scanning works (NLM has several models to test).
     * Implement software barcode scanning (Win 7 TriagePic has "hidden" experimental version).
     * Extend to "double barcode" used by some patient tracking systems & state drivers licenses (may require 
-licensing).
-  * Allow creating & saving "draft" reports, like ReUnite?
+licensing). [not in TP7]
+  * Allow creating & saving "draft" reports, like ReUnite? [not in TP7]
   * Preservation of XML data content across app uninstall/reinstall.  (Could use SkyDrive, but then HIPAA problems unless remote files fully encrypted?  Or clone to MyDocuments folder?)
   * Support multiple photo
 
