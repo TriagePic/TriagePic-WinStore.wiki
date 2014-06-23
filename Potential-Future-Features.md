@@ -16,6 +16,9 @@ _All are found in Win7 TriagePic unless noted otherwise._
   * Checking if Patient ID is already in use, giving feedback to user (Win 7 TriagePic turns report fields orange and locks some of them.)  This guards against the most common source of field problems.
   * Allow correction of Patient ID during editing of already-sent record.
   * Does the suspend/resume functionality need more build-out, or was May's improvement good enough?
+  * Update to v33+ web service with new token model.  [TP7 in progress on this.]
+  * Continue any layout revisions for 8.1, with better support for 50% landscape views, narrow views wider than "snapped".
+  * Test and/or document bar-coding of Patient ID (including its prefix) with external plug-in USB scanner (NLM has several models to test).
 
 #### Mid-Term
   * Further improvements to first-time startup "wizard" or dialog, e.g.: add event-chooser.  (This was dropped earlier because of problems, similar to problems with event-chooser on Checklist page.  But June fix to data lists behind Checklist event chooser probably also solved the wizard problem too.)
@@ -24,14 +27,13 @@ _All are found in Win7 TriagePic unless noted otherwise._
   * Local storage of photos may need more consideration vis a vis HIPAA.
   * Practice mode, with separate ID numeration.
   * More flexible staff rostering [beyond existing TriagePic Win7].
+  * Support new mode of patient ID [introduced for TP iOS] where TriageTrak assigns number and/or reservation is possible.
   * Possibly make stats layout that works within snapped mode (instead of unsnapping).  (Charting library has known problems if you try to make chart too small.)
-  * Perhaps Win 8.1 version with better support for 50% landscape views, narrow views wider than "snapped".
   * "Smart" photo send, don't resend photo if not changed, just send hash.
   * "Smart" photo search/all-stations retrieval... don't fetch photo if this station sent it originally.  (Make require change to web service, separate hashes for thumbnails & original photos).
 
 #### Long-Term
   * Support bar-coding of Patient ID (including its prefix)
-    * Test if USB plug-in external barcode scanning works (NLM has several models to test).
     * Implement software barcode scanning (Win 7 TriagePic has "hidden" experimental version).
     * Extend to "double barcode" used by some patient tracking systems & state drivers licenses (may require 
 licensing). [not in TP7]
