@@ -1,4 +1,4 @@
-## High-Priority - Features Currently Needing Work but Ideally Planned for First Release
+### High-Priority - Features Currently Needing Work but Ideally Planned for First Release
 
   * Allow patient "delete" (buttons already available, call to web service needs work.)
   * Build out of staff roster system (limited in first release; later, may need additional web service).  [UPDATE: small UI improvement made.]
@@ -9,9 +9,10 @@
     * [UPDATE: Problems seen getting complete list, not fetching reports without photos.]
   * WinStore compliance testing (preliminary run done earlier)
 
-## Features in Win 7 TriagePic, Not Planned for 1st Release of WinStore TriagePic
+### Features Desirable for Subsequent Releases
+All are found in Win7 TriagePic unless noted otherwise.
 
-### Short-Term - Most Important
+#### Short-Term - Most Important
   * Checking if Patient ID is already in use, giving feedback to user (Win 7 TriagePic turns report fields orange and locks some of them.)  This guards against the most common source of field problems.
   * Allow correction of Patient ID during editing of already-sent record.
   * Does the suspend/resume functionality need more build-out, or was May's improvement good enough?
@@ -28,7 +29,7 @@
   * "Smart" photo send, don't resend photo if not changed, just send hash.
   * "Smart" photo search/all-stations retrieval... don't fetch photo if this station sent it originally.  (Make require change to web service, separate hashes for thumbnails & original photos).
 
-### Long-Term
+#### Long-Term
   * Support bar-coding of Patient ID (including its prefix)
     * Test if USB plug-in external barcode scanning works (NLM has several models to test).
     * Implement software barcode scanning (Win 7 TriagePic has "hidden" experimental version).
@@ -38,11 +39,11 @@ licensing).
   * Preservation of XML data content across app uninstall/reinstall.  (Could use SkyDrive, but then HIPAA problems unless remote files fully encrypted?  Or clone to MyDocuments folder?)
   * Support multiple photo
 
-## Features in Win 7 TriagePic, Not Planned for Any Release of WinStore TriagePic
+### Features in Win 7 TriagePic, Not Planned for Any Release of WinStore TriagePic
 
   * Ability to send patient reports _by email_ instead of web services to TriageTrak.
   * Auto-integration with external Bluetooth camera.
 
-## Detailed Comparison of Existing and Planned Versions of TriagePic
+### Detailed Comparison of Existing and Planned Versions of TriagePic
 
   * [here](https://docs.google.com/spreadsheet/ccc?key=0App2v06LUs4UdGpHal90VnpoWmxzQlJKTUliaElkSVE&usp=drive_web#gid=0)
