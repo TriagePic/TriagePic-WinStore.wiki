@@ -7,6 +7,7 @@ Prior to December, 2013, TriagePic Win Store was developed only by Glenn Pearson
 * A hard-to-find bug, namely that choosing a different disaster event on the Checklist page would scramble the event list and cause duplicate values, was solved.  Other related changes:
    * The event-choice combobox was replaced by a listbox.
    * When the event is changed, the “all stations” list of reports for the new event must be fetched from TriageTrak.  This process is newly indicated to the user by a status message and Win8 progress bar (moving lights) immediately below the event listbox.  The status message changes slighty as the process proceeds through its four steps.
+* [Not yet pushed] Trying to edit a report found in All Stations or through search would cause problems if the report was not available in the Outbox.  To avoid problems for now, this is now explicitly prevented, with the message:  "Sorry, can't edit this report, or any report not in the Outbox list.  Only reports that were created here (and not deleted from here) can be edited here.  This is a temporary restriction of this release of TriagePic for Windows Store.  For now, consider editing such reports at the TriageTrak web site."
 
 ## May, 2014
 * Recent off-line bug/feature notes were reviewed and consolidated, and reported here under "Issues". Some bugs already solved were closed, after confirmatory testing if necessary.  "Issues" does not have exhaustive coverage; see also "Future Features" in the wiki.
