@@ -1,5 +1,10 @@
 Prior to December, 2013, TriagePic Win Store was developed only by Glenn Pearson, a contract software developer working at NLM, and the Notes below should be read in that context.  Glenn retired January 10th, 2013, but will still be contributing to this project during 2014.  Also involved is Girish Lingappa, another contract software developer at NLM.  Other NLM people mentioned below are generally part of the Communications Engineering Branch (CEB), and specifically members of the Lost Person Finder (LPF) project, the FaceMatch offshoot project, or CEB technical support.
 
+## July, 2014
+* A change to an organization name (from "NLM (testing)" to "NLM") on TriageTrak revealed a problem in TP8... the original org name had been hard-coded into "default" dummy data records, and these were still having an effect. Such data, useful during early app building, is now dropped throughout.
+* During reading and writing of the xml files used for data persistence, a shared data buffer is used.  To prevent problems during asynchronous read/writes, this buffer is now semaphore-protected.
+* Related to the foregoing, if an xml file had a bad format (e.g., was entirely empty, without root xml), reading it caused an error, and the attempt to log that error (using the same buffer but to a different file) caused a app crash.  The latter was fixed (and the app will generally go on to replace the bad data file with a good one later).
+
 ## June, 2014
 * The Callisto reference and superseded flyout settings files were removed (see May's item).
 * The VS 2012 IDE was replaced by VS 2013 on the Surface Pro 2, and old TP8 there replaced by latest.
@@ -7,7 +12,7 @@ Prior to December, 2013, TriagePic Win Store was developed only by Glenn Pearson
 * A hard-to-find bug, namely that choosing a different disaster event on the Checklist page would scramble the event list and cause duplicate values, was solved.  Other related changes:
    * The event-choice combobox was replaced by a listbox.
    * When the event is changed, the “all stations” list of reports for the new event must be fetched from TriageTrak.  This process is newly indicated to the user by a status message and Win8 progress bar (moving lights) immediately below the event listbox.  The status message changes slighty as the process proceeds through its four steps.
-* [Not yet pushed] Trying to edit a report found in All Stations or through search would cause problems if the report was not available in the Outbox.  To avoid problems for now, this is now explicitly prevented, with the message:  "Sorry, can't edit this report, or any report not in the Outbox list.  Only reports that were created here (and not deleted from here) can be edited here.  This is a temporary restriction of this release of TriagePic for Windows Store.  For now, consider editing such reports at the TriageTrak web site."
+* [Not pushed until July 7] Trying to edit a report found in All Stations or through search would cause problems if the report was not available in the Outbox.  To avoid problems for now, this is now explicitly prevented, with the message:  "Sorry, can't edit this report, or any report not in the Outbox list.  Only reports that were created here (and not deleted from here) can be edited here.  This is a temporary restriction of this release of TriagePic for Windows Store.  For now, consider editing such reports at the TriageTrak web site."
 
 ## May, 2014
 * Recent off-line bug/feature notes were reviewed and consolidated, and reported here under "Issues". Some bugs already solved were closed, after confirmatory testing if necessary.  "Issues" does not have exhaustive coverage; see also "Future Features" in the wiki.
