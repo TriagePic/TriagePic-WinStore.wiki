@@ -1,5 +1,15 @@
 Prior to December, 2013, TriagePic Win Store was developed only by Glenn Pearson, a contract software developer working at NLM, and the Notes below should be read in that context.  Glenn retired January 10th, 2013, but will still be contributing to this project during 2014.  Also involved is Girish Lingappa, another contract software developer at NLM.  Other NLM people mentioned below are generally part of the Communications Engineering Branch (CEB), and specifically members of the Lost Person Finder (LPF) project, the FaceMatch offshoot project, or CEB technical support.
 
+## August, 2014
+* [changes here not yet pushed; work in progress] Restructuring is underway to remove win 8.0 deprecated functions, and replace with win 8.1 functions.  This involves breakage and reassembly.  Details follow.
+* The Microsoft-provided but now deprecated "LayoutAwarePage", from which other pages inherited, is now replaced by a custom "BasicLayoutPage", suggested by a forum post, that in turn calls the new MS navigation helper.
+* As part of this, the win 8.0 visualization manager enumeration (with categories "FullScreenPortrait", "FullScreenLandscape", "Snapped", and "Filled") is being replaced (in the DetermineVisualStates function) with a custom categorization that adds "Narrow" and "Half".  ("Half" required additional research to implement, and will need further testing.)  Eventually, particular page layouts that use the new categories were necessary will be developed.  "Snapped", narrower than "Narrow", is retained for now since there are some current page layouts for it.
+* The LoadPage and SavePage functions for the Suspension Manager have a new call signature.  (Some problems still to overcome here.)
+* Still trying to figure out:
+  * how to replace deprecated "TryToUnsnap" function, used in TP8 during picture taking.
+  * how to call the new version of the GoBack navigation function.
+* The About flyout now shows an app version number.  The ApplicationInfo file was changed to auto-increment the minor digits of the build number, as in Win7 TP.  (However, this may not be sufficient; the manifest evidently has its own versioning, similar to Win7 publishing.  To be worked out eventually.)
+
 ## July, 2014
 * A change to an organization name (from "NLM (testing)" to "NLM") on TriageTrak revealed a problem in TP8... the original org name had been hard-coded into "default" dummy data records, and these were still having an effect. Such data, useful during early app building, is now dropped throughout.
 * During reading and writing of the xml files used for data persistence, a shared data buffer is used.  To prevent problems during asynchronous read/writes, this buffer is now semaphore-protected.
