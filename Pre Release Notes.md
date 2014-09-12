@@ -3,6 +3,11 @@ Prior to December, 2013, TriagePic Win Store was developed only by Glenn Pearson
 ## September, 2014
 * [August and September changes not yet pushed; work in progress]
 * If invalid hospital credentials were persisted, on subsequent startup the user would see a popup dialog complaining misleadingly about an empty disaster-event list retrieved from the web service.  Fixed: the popup (and error log) would now indicate invalid credentials.   [Details: During startup, a call to GetIncidentList in turn calls the disaster-event web service, which correctly reports an appropriate invalid-credentials error code and empty event list.  Before the fix, GetIncidentList would ignore the error code (and associated error message) and misleadingly report only about the empty list.]
+* A bug with first-run initialization of the file that remembers the current event and patient ID (OtherSettings.xml) was fixed.
+* The Win 8.0 TryToUnsnap function, which programmatically enlarged app to full-screen, no longer works and has no replacement.  Instead, user is asked to enlarge screen; this may occur during photo taking or viewing statistics.
+* Win 8.0 App Bar controls are replaced with Win 8.1 Control Bars; there may be a few slight changes in appearance such as button spacing.
+* Use of Win 8.0 Standard Style fonts are mostly replaced by Win 8.1 framework fonts.
+* Testing and code-repair has begun in full-screen landscape mode.  Split-screen pages, structurally revised with win 8.1 sample code, not yet working.
 
 ## August, 2014
 * [August changes here not yet pushed; work in progress] Restructuring is underway to remove win 8.0 deprecated functions, and replace with win 8.1 functions.  This involves breakage and reassembly.  Details follow.
