@@ -1,5 +1,10 @@
 Prior to December, 2013, TriagePic Win Store was developed only by Glenn Pearson, a contract software developer working at NLM, and the Notes below should be read in that context.  Glenn retired January 10th, 2013, but will still be contributing to this project during 2014.  Also involved is Girish Lingappa, another contract software developer at NLM.  Other NLM people mentioned below are generally part of the Communications Engineering Branch (CEB), and specifically members of the Lost Person Finder (LPF) project, the FaceMatch offshoot project, or CEB technical support.
 
+## October, 2014
+* In order to work on higher-priority update of PLUS web services to v32 to v33 (and eventually v 34), it was decided to fork the project temporarily, so that the PLUS work could be pursued in the context of a better-working UI.  The two forks are as follows, as of early October.  An eventual remerge is planned.
+  * "TriagePic-Win8.1" has UI and other changes from mid-July to Sept 2014 (with some 8.0-->8.1 breakage still in October). These are the changes described as "not yet pushed" during August/September below.  This fork on ice.
+  * "TriagePic-WinStore" only has UI changes thru July 7th commit (which is first recompile of 8.0 code as 8.1), but then in October work started on high-priority PLUS update v32 to v33.
+
 ## September, 2014
 * [August and September changes not yet pushed; work in progress]
 * If invalid hospital credentials were persisted, on subsequent startup the user would see a popup dialog complaining misleadingly about an empty disaster-event list retrieved from the web service.  Fixed: the popup (and error log) would now indicate invalid credentials.   [Details: During startup, a call to GetIncidentList in turn calls the disaster-event web service, which correctly reports an appropriate invalid-credentials error code and empty event list.  Before the fix, GetIncidentList would ignore the error code (and associated error message) and misleadingly report only about the empty list.]
