@@ -3,7 +3,16 @@ Prior to December, 2013, TriagePic Win Store was developed only by Glenn Pearson
 ## October, 2014
 * In order to work on higher-priority update of PLUS web services to v32 to v33 (and eventually v 34), it was decided to fork the project temporarily, so that the PLUS work could be pursued in the context of a better-working UI.  The two forks are as follows, as of early October.  An eventual remerge is planned.
   * "TriagePic-Win8.1" has UI and other changes from mid-July to Sept 2014 (with some 8.0-->8.1 breakage still in October). These are the changes described as "not yet pushed" during August/September below.  This fork on ice.
-  * "TriagePic-WinStore" only has UI changes thru July 7th commit (which is first recompile of 8.0 code as 8.1), but then in October work started on high-priority PLUS update v32 to v33.
+  * "TriagePic-WinStore" is based on the version maintained on the Surface 2 Pro.  That version had mainly only UI changes thru July 7th commit (which is first recompile of 8.0 code as 8.1), though it is possible it also got a bug fix or two.  Then in October work, started on high-priority PLUS update v32 to v33.
+* The October items below pertain to TriagePic-WinStore [and are not yet pushed]:
+* All low-level v32 calls changed to v33... testing and probably additional changes planned.
+* Exception handling was improved to more correctly report device banning by IP address.  The server bans if too many bad password attempts over an extended period.  (This is different from "lock".)  If this occurs, the user is advised to ask the TriageTrak administrator to unban.
+* The Startup Wizard was redesigned:
+  * v33 requires organization selection after username/password, not before.  To support this, buttons are added and relabeled.
+  * The organization pick list is hidden until it's needed.
+  * Typing <Enter> in text fields now is active, does expected behavior.
+  * The password field now has Win8.1 "eye" device to allow temporary plain-text reveal.
+* On Home and Checklist page, Unicode checkmark used as page header glyph is changed, because some glyphs are now multicolored in 8.1.  The original outline checkmark char was rendered in black (against a charcoal background) so hard to see.  Replaced with a solid green char.
 
 ## September, 2014
 * [August and September changes not yet pushed; work in progress]
