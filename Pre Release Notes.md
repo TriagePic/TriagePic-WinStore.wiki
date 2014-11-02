@@ -10,7 +10,7 @@ Prior to December, 2013, TriagePic Win Store was developed only by Glenn Pearson
 * The Startup Wizard was redesigned:
   * v33 requires organization selection after username/password, not before.  To support this, buttons are added and relabeled.
   * The organization pick list is hidden until it's needed.
-  * Typing <Enter> in text fields now is active, does expected behavior.
+  * Typing Enter key in text fields now is active, does expected behavior.
   * The password field now has Win8.1 "eye" device to allow temporary plain-text reveal.
 * On Home and Checklist page, Unicode checkmark used as page header glyph is changed, because some glyphs are now multicolored in 8.1.  The original outline checkmark char was rendered in black (against a charcoal background) so hard to see.  Replaced with a solid green char.
 
