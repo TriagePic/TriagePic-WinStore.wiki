@@ -2,10 +2,11 @@ Prior to December, 2013, TriagePic Win Store was developed only by Glenn Pearson
 
 ## November, 2014
 * TriagePic-WinStore changes for v33 pushed here November 2. (See October for description.)
+* TriagePic-Win8.1 changes for late July-October were pushed to the corresponding fork of github.com November 3.  (See July-October for description.)
 
 ## October, 2014
-* In order to work on higher-priority update of PLUS web services to v32 to v33 (and eventually v 34), it was decided to fork the project temporarily, so that the PLUS work could be pursued in the context of a better-working UI.  The two forks are as follows, as of early October.  An eventual remerge is planned.
-  * "TriagePic-Win8.1" has UI and other changes from mid-July to Sept 2014 (with some 8.0-->8.1 breakage still in October). These are the changes described as "not yet pushed" during August/September below.  This fork on ice.
+* In order to work on higher-priority update of PLUS web services to v32 to v33 (and eventually v 34), it was decided to fork the project temporarily, so that the PLUS work could be pursued in the context of a better-working UI.  The two forks (which both contain a record of earlier commits, not further discussed here) are as follows, as of early October.  An eventual remerge is planned.
+  * "TriagePic-Win8.1" has [in the Nov 3 commit] UI and other changes from mid-July to Sept 2014 (with some 8.0-->8.1 breakage still in October). These are the changes described as "not yet pushed" during August/September below.  This fork on ice.
   * "TriagePic-WinStore" is based on the version maintained on the Surface 2 Pro.  That version had mainly only UI changes thru July 7th commit (which is first recompile of 8.0 code as 8.1), though it is possible it also got a bug fix or two.  Then in October work, started on high-priority PLUS update v32 to v33.
 * The October items below pertain to TriagePic-WinStore [and were pushed Nov 2]:
 * All low-level v32 calls changed to v33... testing and probably additional changes planned.
