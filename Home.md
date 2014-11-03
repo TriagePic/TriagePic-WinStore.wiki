@@ -12,7 +12,9 @@ The code has been developed under Windows 8.0 on Intel devices; as of April 2014
 
 TriagePic is not a standalone product, although it can be used in offline mode.  To be useful, it must report using "PLUS" custom web services to an instance of NLM's "TriageTrak".  By default, the code reports to the demonstration instance https://triagetrak.nlm.nih.gov.  The TriagePic user will need "hospital staff" (or, if your own instance, "hospital administrator") credentials at TriageTrak in order to report there.
 
-TriageTrak is a customization of NLM's People Locator (PL), focused on hospital support for mass-casualty events.  PL, and TriageTrak, are related to the Sahana Software Foundation's "Vesuvius" open-source project, but differences in the provided web services and architecture means that TriagePic Windows Store will not work with Vesuvius at this time.  Institutions that want to adopt their own instance of TriageTrak should contact us and work with us to achieve this.
+TriageTrak (TT) is a customization of NLM's People Locator (PL), focused on hospital support for mass-casualty events.  PL and TT are related to the Sahana Software Foundation's "Vesuvius" open-source project, but differences in the provided web services and architecture means that TriagePic Windows Store will not work with Vesuvius at this time.  Institutions that want to adopt their own instance of TT should contact and work with NLM to achieve this.
+
+The "Pre Release Notes" below are actively maintained and the best place to see a chronological high-level overview of work in progress.  These are supplemented by the Github Issues tracker.
 
 ### More Info for Everyone
   * [[How To Get TriageTrak Credentials]]
