@@ -1,5 +1,20 @@
 Prior to December, 2013, TriagePic Win Store was developed only by Glenn Pearson, a contract software developer working at NLM, and the Notes below should be read in that context.  Glenn retired January 10th, 2013, but will still be contributing to this project during 2014.  Also involved is Girish Lingappa, another contract software developer at NLM.  Other NLM people mentioned below are generally part of the Communications Engineering Branch (CEB), and specifically members of the Lost Person Finder (LPF) project, the FaceMatch offshoot project, or CEB technical support.
 
+## December, 2014
+[changes to TP8-WinStore below are not yet pushed]
+* The app major version number [for first release] is changed to "3" from "1", to align with TP7.  Minor version numbers will not be aligned. 
+* When TP8 starts (but not for the first time), if the remembered password is now invalid (e.g., was changed at the server, or a different server is now the target), the startup wizard will re-run to solicit a fresh password from the user.  Before, the app would continue with an empty token, and cascade errors.
+* Debug checks for an empty token were added to other web service calls.
+* On the Checklist page, beneath "Disaster Event:", there's now a subtitle "Only those open for reporting shown", above the event pick list.  This is to clarify why a different set of events is shown compared to the TT website.  The latter lists both open and closed events (without visually distinguishing).
+* When attempting to change the server to which TP8 reports, it was found that the existing run-time mechanism (using a local XML override) was ineffective; there is a painful history here, and probably one should give up on run-time solutions [TO DO: Delete mechanism, change documentation].  Instead, the programmer must edit the Service Reference Configuration, do a Service Update, and then rebuild.
+* Testing with PLUS web services v33 continues, with the assistance of Greg Miernicki, during which the above problems were detected and fixed.  Additional problems were traced to the server:
+  * Patient reports that TP8 retrieved by the search function did not include those with no photo (no matter what value was used for the hasImage boolean filter).
+  * To help diagnosis this, TP8 was changed to point to NLM's internal TriageTrakStage (TTS) server, that has web service error logging.  TTS initially had web service request caching as well; this was improved to include response caching.
+  * But the TP8 calls to TTS failed, with TP8 reporting [at lowest level] an "Unrecognized message version", referring to SOAP message version, not payload.  This message was generated on the client-side by the MS proxy class.
+  * It was found that the responses to calls like the getUserToken call was ill-formed, including NuSoap PHP warning messages and lacking the SOAP envelop.  Changing the warnings to go elsewhere than stdout fixed this.
+  * There were also minor improvements to namespace definitions in the generated v33 wsdl contract, to improve compatibility with MS clients.
+  * Once TP8 could talk reliably with TTS, the original problem with missing no-photo reports could be addressed.  This was fixed [on TTS first, eventually TT] by correcting hasImage handling code and putting in a shim parameter now expected by SOLR but missing in the v33 search call.  It is thought that v34 will not have this problem.
+
 ## November, 2014
 * TriagePic-WinStore changes for v33 pushed here November 2. (See October for description.)
 * TriagePic-Win8.1 changes for late July-October were pushed to the corresponding fork of github.com November 3.  (See July-October for description.)
