@@ -16,7 +16,7 @@ For TP8-WinStore, the following changes were made on the Surface, pushed to GitH
   * Once TP8 could talk reliably with TTS, the original problem with missing no-photo reports could be addressed.  This was fixed [on TTS first, eventually TT] by correcting hasImage handling code and putting in a shim parameter now expected by SOLR but missing in the v33 search call.  It is thought that v34 will not have this problem.
 
 [changes to TP8-Win8.1 below are not yet pushed from Glenn's PC]
-* The foregoing code changes to support PLUS version 33, including the changes to the startup wizard, app launch, and web service calls, were selectively hand-copied from TP8-WinStore to TP8-Win8.1.  Also copied were changes to the Checklist page (new checkmark, text that only events open for reporting are show).
+* The foregoing code changes to support PLUS version 33, including the changes to the startup wizard, app launch, and web service calls, were selectively hand-copied from TP8-WinStore to TP8-Win8.1.  Also copied were changes to the Checklist page (new checkmark, text that only events open for reporting are show), and app renumbering to "3".
 
 ## November, 2014
 * TriagePic-WinStore changes for v33 pushed here November 2. (See October for description.)
