@@ -6,7 +6,7 @@ _See also the GitHub project "Issues" for more about many of these._
   * Testing of Search (& new SearchWithAuth web service)
     * maybe further adjust of sort/filter functionality.
     * further spot adjustments of functions that map SearchWithAuth results to TP8 structures.
-    * [UPDATE: Problems seen getting complete list, not fetching reports without photos.]
+    * [UPDATE: Problems seen in November getting complete list, not fetching reports without photos.  Fixed in December at server.]
   * WinStore compliance testing (preliminary run done earlier)
 
 ### Features Desirable for Subsequent Releases
@@ -16,7 +16,8 @@ _All are found in Win7 TriagePic unless noted otherwise._
   * Checking if Patient ID is already in use, giving feedback to user (Win 7 TriagePic turns report fields orange and locks some of them.)  This guards against the most common source of field problems.
   * Allow correction of Patient ID during editing of already-sent record.
   * Does the suspend/resume functionality need more build-out, or was May's improvement good enough?
-  * Update to v33+ web service with new token model.  [TP7 in progress on this.]
+  * Update to v33 web service with new token model.  [v33 implemented, but perhaps persistent storage of the token should be added]
+  * Update to v34 web service, with parameters in JSON form.  [TP7 mostly done.]
   * Continue any layout revisions for 8.1, with better support for 50% landscape views, narrow views wider than "snapped".
   * Test and/or document bar-coding of Patient ID (including its prefix) with external plug-in USB scanner (NLM has several models to test).
 
@@ -31,6 +32,7 @@ _All are found in Win7 TriagePic unless noted otherwise._
   * Possibly make stats layout that works within snapped mode (instead of unsnapping).  (Charting library has known problems if you try to make chart too small.)
   * "Smart" photo send, don't resend photo if not changed, just send hash.
   * "Smart" photo search/all-stations retrieval... don't fetch photo if this station sent it originally.  (Make require change to web service, separate hashes for thumbnails & original photos).
+  * Change UI allow search by photo, using new web service feature (which calls FaceMatch service).
 
 #### Long-Term
   * Support bar-coding of Patient ID (including its prefix)
