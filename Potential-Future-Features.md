@@ -1,8 +1,8 @@
-### High-Priority - Features Currently Needing Work but Ideally Planned for First Release
+### High-Priority - Features Currently Needing Work but Ideally Planned for First or Second Release
 _See also the GitHub project "Issues" for more about many of these._
   * Allow patient "delete" (buttons already available, call to web service needs work.)
   * Build out of staff roster system (limited in first release; later, may need additional web service).  [UPDATE: small UI improvement made.]
-  * Testing of landscape, portrait, snapped mode (partial support) at various resolutions.  [UPDATE: snapped mode deprecated, need to recode for narrow window.]
+  * Testing of landscape, portrait, snapped mode (partial support) at various resolutions.  [UPDATE: snapped mode deprecated, need to recode for narrow window.  Most work done in "TP8-Win8.1" fork.]
   * Testing of Search (& new SearchWithAuth web service)
     * maybe further adjust of sort/filter functionality.
     * further spot adjustments of functions that map SearchWithAuth results to TP8 structures.
