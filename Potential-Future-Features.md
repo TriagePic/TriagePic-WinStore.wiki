@@ -16,7 +16,7 @@ _All are found in Win7 TriagePic unless noted otherwise._
   * Checking if Patient ID is already in use, giving feedback to user (Win 7 TriagePic turns report fields orange and locks some of them.)  This guards against the most common source of field problems.
   * Allow correction of Patient ID during editing of already-sent record.
   * Does the suspend/resume functionality need more build-out, or was May's improvement good enough?
-  * Update to v33 web service with new token model.  [v33 implemented, but perhaps persistent storage of the token should be added]
+  * Update to v33 web service with new token model.  [v33 implemented][Persistent storage of the token added Dec 11-12, to be pushed soon]
   * Update to v34 web service, with parameters in JSON form.  [TP7 mostly done.]
   * Continue any layout revisions for 8.1, with better support for 50% landscape views, narrow views wider than "snapped".
   * Test and/or document bar-coding of Patient ID (including its prefix) with external plug-in USB scanner (NLM has several models to test).
