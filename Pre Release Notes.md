@@ -15,8 +15,12 @@ For TP8-WinStore, the following changes were made on the Surface, pushed to GitH
   * There were also minor improvements to namespace definitions in the generated v33 wsdl contract, to improve compatibility with MS clients.
   * Once TP8 could talk reliably with TTS, the original problem with missing no-photo reports could be addressed.  This was fixed [on TTS first, eventually TT] by correcting hasImage handling code and putting in a shim parameter now expected by SOLR but missing in the v33 search call.  It is thought that v34 will not have this problem.
 
-[changes to TP8-Win8.1 below are not yet pushed from Glenn's PC]
-* The foregoing code changes to support PLUS version 33, including the changes to the startup wizard, app launch, and web service calls, were selectively hand-copied from TP8-WinStore to TP8-Win8.1.  Also copied were changes to the Checklist page (new checkmark, text that only events open for reporting are show), and app renumbering to "3".
+[Additional changes to TP8-WinStore not yet pushed from Glenn's PC:]
+* The PLUS web services token is now persisted between sessions in the UserAndVersions.xml file.  Like the TT username and password already there, the token string is encrypted then base64encoded.  Internally, structures are changed to support that, as are the workings of the Startup Wizard and the Settings/My Credentials flyout.
+* There is now error handling/reporting if an attempt to fetch a photo from TT using the URI provided by TT fails.
+
+[changes to TP8-Win8.1 below are not yet pushed from Glenn's PC:]
+* The Dec 10th pushed-code-changes above to support PLUS version 33, including the changes to the startup wizard, app launch, and web service calls, were selectively hand-copied from TP8-WinStore to TP8-Win8.1.  Also copied were changes to the Checklist page (new checkmark, text that only events open for reporting are show), and app renumbering to "3".
 
 ## November, 2014
 * TriagePic-WinStore changes for v33 pushed here November 2. (See October for description.)
