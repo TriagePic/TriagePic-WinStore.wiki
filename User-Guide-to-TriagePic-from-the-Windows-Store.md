@@ -22,7 +22,7 @@ A patient name can also be collected but is not required.  Each patient's inform
 
 TriagePic can also browse earlier sent reports (in the Outbox) or those sent from other devices (in All Stations).  Simple sorting and filtering controls are provided.  Alternatively, the Search charm supports text search by patient name or mass casualty ID, or using more advanced filtering.  Once a report of interest has been found, it can be viewed in more detail and if desired (and permitted), updated or deleted.
 
-
+![tp8 app flow dec 2014 g pearson](https://cloud.githubusercontent.com/assets/5719321/5429625/24154732-83c0-11e4-86dd-4c35437560bc.png)
 
 ## Before Running TriagePic for the First Time
 ### Getting Username and Password
