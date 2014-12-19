@@ -27,15 +27,20 @@ For TP8-WinStore, the following changes were made on the Surface, pushed to GitH
 
 The first choice works much as before. The second choice, which previously brought up another popup box asking for a "Why delete" explanation, instead shows a banner message:
 
-`  This record has been marked as 'Deleted', internally and in the 'Comments' field.`
-`  It is suggested you further edit 'Comments' to say why you deleted it.`
-`  Finally, hit 'Send' to tell TriageTrak to delete it.`
+`  This record has been marked as 'Deleted', internally and in the 'Notes' field.`  
+`  It is suggested you further edit 'Notes' to say why you deleted it.`  
+`  Finally, hit 'Send' to tell TriageTrak to delete it.`  
 
 * The Notes field is appended with:
-`  Deletion requested from {DeviceName} by {UserWin8Account} at {Local Date and Time}`
-`  Because: `
+
+`  Deletion requested from {DeviceName} by {UserWin8Account} at {Local Date and Time}`  
+`  Because: `  
+and the text insertion point set to right after that.
+
+* When the user presses 'Send', the usual queuing and eventual sending occurs, after which the report is also deleted locally.
 
 [changes to TP8-Win8.1 below are not yet pushed from Glenn's PC:]
+
 * The Dec 10th pushed-code-changes above to support PLUS version 33, including the changes to the startup wizard, app launch, and web service calls, were selectively hand-copied from TP8-WinStore to TP8-Win8.1.  Also copied were changes to the Checklist page (new checkmark, text that only events open for reporting are show), and app renumbering to "3".
 
 ## November, 2014
