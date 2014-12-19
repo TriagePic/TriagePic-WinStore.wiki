@@ -17,7 +17,23 @@ For TP8-WinStore, the following changes were made on the Surface, pushed to GitH
 
 [Additional changes to TP8-WinStore not yet pushed from Glenn's PC:]
 * The PLUS web services token is now persisted between sessions in the UserAndVersions.xml file.  Like the TT username and password already there, the token string is encrypted then base64encoded.  Internally, structures are changed to support that, as are the workings of the Startup Wizard and the Settings/My Credentials flyout.
+* The token is now saved & restored during suspension (but more work needed for better security).
 * There is now error handling/reporting if an attempt to fetch a photo from TT using the URI provided by TT fails.
+* The expirePerson web service, heretofore used for requesting TT to delete a report, was found to be non-functional in v33, and will not be fixed because it is deprecated.  The delete functionality is now expressed through the queued reReport service.  In order to use that service for deletion, TP8's deletion UI and functionally were substantially changed.
+* Specifically, the Discard button (within the lower app bar) is now available only on the Edit Report page.  Before, it was also offered on the Outbox and search results pages (i.e., the split pages). This restriction is not too onerous, because when viewing a specific split-page record, a single tap on it jumps to the corresponding Edit Report page.)
+* Similar to before, the Discard button brings up a popup menu (now win8.1 style) with choices:
+  * From outbox only
+  * From TriageTrak too
+
+The first choice works much as before. The second choice, which previously brought up another popup box asking for a "Why delete" explanation, instead shows a banner message:
+
+`  This record has been marked as 'Deleted', internally and in the 'Comments' field.`
+`  It is suggested you further edit 'Comments' to say why you deleted it.`
+`  Finally, hit 'Send' to tell TriageTrak to delete it.`
+
+* The Notes field is appended with:
+`  Deletion requested from {DeviceName} by {UserWin8Account} at {Local Date and Time}`
+`  Because: `
 
 [changes to TP8-Win8.1 below are not yet pushed from Glenn's PC:]
 * The Dec 10th pushed-code-changes above to support PLUS version 33, including the changes to the startup wizard, app launch, and web service calls, were selectively hand-copied from TP8-WinStore to TP8-Win8.1.  Also copied were changes to the Checklist page (new checkmark, text that only events open for reporting are show), and app renumbering to "3".
