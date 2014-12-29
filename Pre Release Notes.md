@@ -1,7 +1,7 @@
 Prior to December, 2013, TriagePic Win Store was developed only by Glenn Pearson, a contract software developer working at NLM, and the Notes below should be read in that context.  Glenn retired January 10th, 2013, but will still be contributing to this project during 2014.  Also involved is Girish Lingappa, another contract software developer at NLM.  Other NLM people mentioned below are generally part of the Communications Engineering Branch (CEB), and specifically members of the Lost Person Finder (LPF) project, the FaceMatch offshoot project, or CEB technical support.
 
 ## December, 2014
-For TP8-WinStore, the following changes were made on the Surface, pushed to GitHub on December 10th, and then synchronized to Glenn's PC.
+For TP8-WinStore, the following changes were made on the Surface 2 Pro, pushed to GitHub on December 10th, and then synchronized to Glenn's PC.
 * The app major version number [for first release] is changed to "3" from "1", to align with TP7.  Minor version numbers will not be aligned. 
 * When TP8 starts (but not for the first time), if the remembered password is now invalid (e.g., was changed at the server, or a different server is now the target), the startup wizard will re-run to solicit a fresh password from the user.  Before, the app would continue with an empty token, and cascade errors.
 * Debug checks for an empty token were added to other web service calls.
@@ -15,7 +15,8 @@ For TP8-WinStore, the following changes were made on the Surface, pushed to GitH
   * There were also minor improvements to namespace definitions in the generated v33 wsdl contract, to improve compatibility with MS clients.
   * Once TP8 could talk reliably with TTS, the original problem with missing no-photo reports could be addressed.  This was fixed [on TTS first, eventually TT] by correcting hasImage handling code and putting in a shim parameter now expected by SOLR but missing in the v33 search call.  It is thought that v34 will not have this problem.
 
-[Additional changes to TP8-WinStore not yet pushed from Glenn's PC:]
+Subsequently, these additional changes were made to TP8-WinStore on Glenn's PC, and pushed to GitHub on Dec. 27 [but not yet pulled to Surface Pro.]
+
 * The PLUS web services token is now persisted between sessions in the UserAndVersions.xml file.  Like the TT username and password already there, the token string is encrypted then base64encoded.  Internally, structures are changed to support that, as are the workings of the Startup Wizard and the Settings/My Credentials flyout.
 * The token is now saved & restored during suspension (but more work needed for better security).
 * There is now error handling/reporting if an attempt to fetch a photo from TT using the URI provided by TT fails.
@@ -38,11 +39,12 @@ The first choice works much as before. The second choice, which previously broug
 and the text insertion point set to right after that.
 
 * When the user presses 'Send', the usual queuing and eventual sending occurs, after which the report is also deleted locally.
-
+ 
 [changes to TP8-Win8.1 below are not yet pushed from Glenn's PC:]
 
 * The Dec 10th pushed-code-changes above to support PLUS version 33, including the changes to the startup wizard, app launch, and web service calls, were selectively hand-copied from TP8-WinStore to TP8-Win8.1.  Also copied were changes to the Checklist page (new checkmark, text that only events open for reporting are show), and app renumbering to "3".
 
+[Additional TP8-WinStore changes (those pushed to GitHub Dec 27th) have not yet been selectively hand-copied into TP8-Win8.1]
 ## November, 2014
 * TriagePic-WinStore changes for v33 pushed here November 2. (See October for description.)
 * TriagePic-Win8.1 changes for late July-October were pushed to the corresponding fork of github.com November 3.  (See July-October for description.)
