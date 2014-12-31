@@ -1,13 +1,15 @@
 ### High-Priority - Features Currently Needing Work but Ideally Planned for First or Second Release
 _See also the GitHub project "Issues" for more about many of these._
-  * Allow patient "delete" (buttons already available, call to web service needs work.)
-  * Build out of staff roster system (limited in first release; later, may need additional web service).  [UPDATE: small UI improvement made.]
-  * Testing of landscape, portrait, snapped mode (partial support) at various resolutions.  [UPDATE: snapped mode deprecated, need to recode for narrow window.  Most work done in "TP8-Win8.1" fork.]
+  * Update to v33 web service with new token model.  [Done in Dec 2014]
+  * Allow patient "delete" [December UPDATE: UI revised to work with v33 web services.  Done except, after delete, need to make another report selection in Outbox & All Stations list.]
+  * Testing of landscape, portrait, snapped mode (partial support) at various resolutions.  [UPDATE: snapped mode deprecated, need to recode for narrow window.  Most of this sort of work done in "TP8-Win8.1" fork.]
   * Testing of Search (& new SearchWithAuth web service)
     * maybe further adjust of sort/filter functionality.
     * further spot adjustments of functions that map SearchWithAuth results to TP8 structures.
     * [UPDATE: Problems seen in November getting complete list, not fetching reports without photos.  Fixed in December at server.]
+  * Does the suspend/resume functionality need more build-out, or was May's improvement and follow-ons good enough?  [Assume done unless evidence to contrary.]
   * WinStore compliance testing (preliminary run done earlier)
+  * Update to v34 web service, with parameters in JSON form.  [Before March 2015.  TP7 mostly done.]
 
 ### Features Desirable for Subsequent Releases
 _All are found in Win7 TriagePic unless noted otherwise._
@@ -15,10 +17,8 @@ _All are found in Win7 TriagePic unless noted otherwise._
 #### Short-Term - Most Important
   * Checking if Patient ID is already in use, giving feedback to user (Win 7 TriagePic turns report fields orange and locks some of them.)  This guards against the most common source of field problems.
   * Allow correction of Patient ID during editing of already-sent record.
-  * Does the suspend/resume functionality need more build-out, or was May's improvement good enough?
-  * Update to v33 web service with new token model.  [v33 implemented][Persistent storage of the token added Dec 11-12, to be pushed soon]
-  * Update to v34 web service, with parameters in JSON form.  [TP7 mostly done.]
   * Continue any layout revisions for 8.1, with better support for 50% landscape views, narrow views wider than "snapped".
+  * Build out of staff roster system (limited in first release; later, may need additional web service).  [UPDATE: small UI improvement made.]
   * Test and/or document bar-coding of Patient ID (including its prefix) with external plug-in USB scanner (NLM has several models to test).
 
 #### Mid-Term
