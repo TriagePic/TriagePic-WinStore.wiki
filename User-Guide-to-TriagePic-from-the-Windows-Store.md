@@ -1,5 +1,5 @@
 ## Introduction
-This guide covers the main features of TriagePic-WinStore, **anticipated** for the first Windows Store release.
+This guide covers the main features of TriagePic-WinStore, **anticipated** for the first Windows Store release.  You will need Windows 8.1 running on a (non-RT) tablet, laptop, or PC.  (Note also there are additional TriagePic versions for Windows 7, Android, and iOS; details will vary.)
 
 TriagePic, a hospital-based Windows Store app, helps quickly gather photos and minimal information about disaster victims arriving at a perimeter triage station, particularly to assist with family reunification. Photos can be gathered using the tablet's webcam (or from your Pictures library if provided by other sources). TriagePic offers auto-incrementing of mass casualty ID numbers, and can be used with a hospital's preprinted triage forms. As each patient is routed to a color-coded zone for treatment, information about that patient is sent to your hospital's specific instance of the TriageTrak web site, where it may be accessed by hospital reunification counselors and emergency managers.
 
@@ -35,7 +35,7 @@ See "[[How To Get TriageTrak Credentials]]".
 During startup, a splash screen will show while web service calls are made.  If this is the first time the app is run after installation, a "Welcome to TriagePic" dialog will overlay, asking you for your organization and TriageTrak credentials.
 
 ### Main Pages and Navigation
-TriagePic can be use in landscape or portrait full-screen orientations.  It will also work in Win 8.0 "filled" landscape mode, or (to some extent) "snapped" mode.  If run in Win 8.1, these will be handled by backwards compatibility.
+TriagePic can be use in landscape or portrait full-screen orientations.  It may also work adequately on some devices in partial-screen landscape modes, though testing to date has been more limited.
 
 After starting the app, on the "Home" page, you will see 5 main tiles:
 * Checklist
