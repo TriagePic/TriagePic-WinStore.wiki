@@ -192,11 +192,11 @@ It differs in these ways from "New Report":
 ]
 
 ### Edit Report - Discarding a Previously-Sent Report
-[This feature can be used at this time only with records found in the Outbox view, or the Outbox category of Search results.  Use with All Stations will be blocked.]
+[This feature can be used at this time only with records found in the Outbox view, or the Outbox category of Search results.  Use with All Stations will be blocked.][Hmmm, still true? Maybe not]
 
 Swipe to reveal the bottom app bar, and choose "Discard".  This will bring up a small dialog menu right above the button, with choices:
 * "From outbox only".  Choosing this will then show "Discard from Outbox: Done".  The report will still exist on TriageTrak, but no longer in your Outbox list.
-* "From TriageTrak too".  This will first try to delete the report from TriageTrak (actually, by expiring it), then, only if successful, delete it from the Outbox too.  As part of the process, an additional dialog will come up asking you why you want to delete it.  This optional free text can go into the TriageTrak audit trail for the administrators.  One common indicator of non-success: "Sorry, better communications with TriageTrak is needed to do this.  Discarding was cancelled.  Try again later when the 'traffic light' squares are flashing green or yellow instead of red."
+* "From TriageTrak too".  This will first try to delete the report from TriageTrak (actually, by expiring it), then, only if successful, delete it from the Outbox too.  As part of the process, an additional dialog will first come up, asking you to add to the comment field the reason why you want to delete it.  This  is optional, to aid the audit trail of changes.  You will be asked to press "Send" to forward the delete request to the web site.  Once that is confirmed, the local Outbox delete will occur as well.
 
 ### Outbox
 The Outbox has reports that were sent, or re-sent, from this device only, and that are remembered on local disk.  Furthermore, it has two filter checkboxes at top, to limit reports shown to just my current organization (for people reporting from more than one facility, or with multiple "hats") and to just the current disaster event.  By default, these limits are both in effect.
@@ -207,7 +207,7 @@ In the upper-right hand corner (of whichever view has the list), there's a Sort 
 
 The choice for filters and sort will be indicated in abbreviated form in the subtitle, and the post-filtering number of items.
 
-If you want to delete or edit the selected item, swipe to get the bottom app bar.  You will see the Discard and Edit icon buttons.  The former will do much the same thing as described in the Edit Report topic.  The latter will actually go to the "Edit Report" page.  A faster way to go to "Edit Report" is to tap the photo area, whether or not a real photo is present.
+If you want to edit (or delete) the selected item, swipe to get the bottom app bar.  You will see the Edit icon button, that takes you to the "Edit Report" page.  A faster way to go to "Edit Report" is to tap the photo area, whether or not a real photo is present.
 
 If you need more advanced filtering, including by patient name or ID, use the Search charm instead.
 ### All Stations
@@ -230,9 +230,7 @@ These may be sorted (using the same Sort method as with Outbox and All Stations 
 
 Tapping on a particular patient result will bring it up as a detail in flip view.  Flipping left or right horizontally will show its predecessors or successors in the list as ordered.  Use the back arrow icon to return to the results view.
 
-For a given detail [and this is recommended only when within the Outbox group at this time), tap on the photo area, or use the bottom app bar's Edit icon button, to bring up appropriate the Edit Report page.
-
-Similarly, the bottom app bar's Discard icon button is available.
+For a given detail [and this is recommended only when within the Outbox group at this time), tap on the photo area, or use the bottom app bar's Edit icon button, to bring up appropriate the Edit Report page.  As discussed earlier, from there the report may be deleted as well.
 
 ### Statistics
 This provides graphical visualization of the Outbox data.  Tapping the Statistics tile will bring up a series of 7 pages, that are flipped through by horizontal swiping (or with a keyboard, left or right arrow).  We discuss them in appearance order.
