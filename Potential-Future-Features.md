@@ -18,7 +18,7 @@ _All are found in Win7 TriagePic unless noted otherwise._
   * Checking if Patient ID is already in use, giving feedback to user (Win 7 TriagePic turns report fields orange and locks some of them.)  This guards against the most common source of field problems.
   * Allow correction of Patient ID during editing of already-sent record.
   * Continue any layout revisions for 8.1, with better support for 50% landscape views, narrow views wider than "snapped".
-  * Build out of staff roster system (limited in first release; later, may need additional web service).  [UPDATE: small UI improvement made.]
+  * Build out of staff roster system (limited in first release; later, may need additional web service).  [UPDATE: small UI improvement made.][TP7 roster system is more rigid and limited than TP8]
   * Test and/or document bar-coding of Patient ID (including its prefix) with external plug-in USB scanner (NLM has several models to test).
 
 #### Mid-Term
