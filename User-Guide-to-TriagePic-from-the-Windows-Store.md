@@ -112,6 +112,10 @@ In the first implementation, the roster will be quietly appended to the patient'
 ### New Report
 After Checklist, go to New Report, configure the first Patient ID number to use (if known), and await triage station arrivals.
 
+**Figure 3.  New Report**
+![new report](https://cloud.githubusercontent.com/assets/5719321/5602901/4d6413dc-933a-11e4-97e9-e805e1b7e6bb.png)
+
+
 _Patient ID aka Mass Casualty ID._  The allowed format of this number will be constrained by policy (see Settings/Policy Options...).  By default, it's numeric part will start with "1" (within the specified format).  Usually, you'll have to change it from the default, because, for example:
 
 * you are using your own paper triage forms with pre-printed mass casualty ID numbers, so the number in the app's Patient ID field must match your first paper form.
@@ -247,3 +251,6 @@ The final 3 are line graphs, with date as the X axis and daily count as the Y ax
 * Arrivals per Day, This Station, Current Event
 * Total Arrivals per Day, This Station, All Events
 * Arrivals per Day, This Station, All Events (Itemized).  This graph can have multiple lines.
+
+###Credits
+Contents of this document are by Glenn Pearson for NLM.  Screenshots are from winter 2014-15.
