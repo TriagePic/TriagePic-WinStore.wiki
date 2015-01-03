@@ -82,7 +82,7 @@ This pane also shows the URL of the TriageTrak web services to which TriagePic r
 
   triagetrak.nlm.nih.gov/?wsdl&api=33
 
-This is fine for evaluation, but once you get your own version of TriageTrak, you will need to point to it instead.  (The pane gives a hint how the install person should do that in the current release.)
+This is fine for evaluation, but once you get your own version of TriageTrak, you will need to point to it instead (e.g., through app customization).
 
 As for active controls in this pane, this is limited so far to a control that blocks web service communications, of interest mainly for app testing.
 
