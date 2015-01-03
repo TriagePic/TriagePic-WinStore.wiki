@@ -243,6 +243,9 @@ These may be sorted (using the same Sort method as with Outbox and All Stations 
 
 Tapping on a particular patient result will bring it up as a detail in flip view.  Flipping left or right horizontally will show its predecessors or successors in the list as ordered.  Use the back arrow icon to return to the results view.
 
+**Figure 6. Example Detail Record from Search Results**
+![search results detail](https://cloud.githubusercontent.com/assets/5719321/5603203/0b41509e-9346-11e4-813f-cd1e02690b18.png)
+
 For a given detail [and this is recommended only when within the Outbox group at this time), tap on the photo area, or use the bottom app bar's Edit icon button, to bring up appropriate the Edit Report page.  As discussed earlier, from there the report may be deleted as well.
 
 ### Statistics
