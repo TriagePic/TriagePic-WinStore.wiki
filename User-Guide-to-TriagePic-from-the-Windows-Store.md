@@ -98,7 +98,7 @@ _Permissions._  Unlike the above sections, this page has a standard Microsoft fo
 ### Checklist
 Start here when a disaster event occurs and you set up your triage station.  Choose the disaster event from the list known to TriageTrak.  (You may need to ask your hospital's TriageTrak admin to set up a new event.)
 
-**Figure 2. Checklist**
+**Figure 3. Checklist**
 ![checklist](https://cloud.githubusercontent.com/assets/5719321/5602934/853c2d9c-933c-11e4-85c7-ab15915c6597.png)
 
 IMPORTANT:  You will see only events visible with your role.  For instance, hospital staff can see hospital and public events.  Furthermore, at this time, the list will show ONLY events that are open for reporting from the app.  If you want to see previous events that are now closed, you must go to the TriageTrak web site.
@@ -118,7 +118,7 @@ In the first implementation, the roster will be quietly appended to the patient'
 ### New Report
 After Checklist, go to New Report, configure the first Patient ID number to use (if known), and await triage station arrivals.
 
-**Figure 3.  New Report**
+**Figure 4.  New Report**
 ![new report](https://cloud.githubusercontent.com/assets/5719321/5602901/4d6413dc-933a-11e4-97e9-e805e1b7e6bb.png)
 
 
@@ -235,6 +235,9 @@ When in TriagePic, swipe from the right edge to bring up the charm bar, and tap 
 Or leave this field blank to show all (but results may be large).
 
 Launching the search, by [Enter] or the button at the right of the entry field, returns the results. You may have no results, or results in the Outbox or All Stations groups (selectable in the subtitle).  Results for one of these groups is shown as a time, as small items that fill top-to-bottom, then wrap to the next column to the right.  If a large number, horizontal swiping may be needed to see them all.
+
+**Figure 5. Example Search Results**
+![search results](https://cloud.githubusercontent.com/assets/5719321/5603069/92103654-9340-11e4-9a9f-a177a74071be.png)
 
 These may be sorted (using the same Sort method as with Outbox and All Stations views).  In addition, there is a Filter icon button, not found with the Outbox and All Stations views.  This brings up a flyout with quite a few filter controls.  You can adjust what the search string denotes, filter on a particular event or subset of zones, and so on.  Such changes take effect when the flyout is dismissed (tap on the main page).
 
