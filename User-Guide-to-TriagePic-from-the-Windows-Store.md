@@ -134,7 +134,7 @@ The Patient ID can be adjusted by direct editing or by using the "+" or "-" butt
 [Note that the Win 7 version of TriagePic has additional features lacking in WinStore first release:
 
 * Patient ID bar coding reading.  Win 7 has a separate dialog tool to use with an external barcode reader.  It also has some experimental capability using the webcam.
-* Checking with TriageTrak to avoid duplicate Patient IDs.  This is a high-priority change, but may not make the first release.
+* Checking with TriageTrak to avoid duplicate Patient IDs.  This is a high-priority improvement, after the first release.
 * A separate "Practice" mode, that can use a separate enumeration for Patient ID with a "Practice-" prefix.
 ]
 
