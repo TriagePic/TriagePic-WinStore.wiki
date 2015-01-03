@@ -32,7 +32,7 @@ See "[[How To Get TriageTrak Credentials]]".
 
 ## Using TriagePic-WinStore
 ### Startup and "First Run" Wizard
-During startup, a splash screen will show while web service calls are made.  If this is the first time the app is run after installation, a "Welcome to TriagePic" dialog will overlay, asking you for your organization and TriageTrak credentials.
+During startup, a splash screen will show while web service calls are made.  If this is the first time the app is run after installation, a "Welcome to TriagePic" dialog will overlay, asking you for your TriageTrak credentials and (after credentials are accepted) organization.
 
 ### Main Pages and Navigation
 TriagePic can be use in landscape or portrait full-screen orientations.  It may also work adequately on some devices in partial-screen landscape modes, though testing to date has been more limited.
@@ -94,6 +94,9 @@ _Permissions._  Unlike the above sections, this page has a standard Microsoft fo
 
 ### Checklist
 Start here when a disaster event occurs and you set up your triage station.  Choose the disaster event from the list known to TriageTrak.  (You may need to ask your hospital's TriageTrak admin to set up a new event.)
+
+**Figure 2. Checklist**
+![checklist](https://cloud.githubusercontent.com/assets/5719321/5602934/853c2d9c-933c-11e4-85c7-ab15915c6597.png)
 
 IMPORTANT:  You will see only events visible with your role.  For instance, hospital staff can see hospital and public events.  Furthermore, at this time, the list will show ONLY events that are open for reporting from the app.  If you want to see previous events that are now closed, you must go to the TriageTrak web site.
 
