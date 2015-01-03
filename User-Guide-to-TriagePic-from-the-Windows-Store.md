@@ -137,7 +137,7 @@ The Patient ID can be adjusted by direct editing or by using the "+" or "-" butt
 
 _Patient First and Last Name_.  A name can be collected but is not required.
 
-_Photo By Webcam_.  To use the tablet webcam to take a photo, tap the New Report box.  (If you are in snapped mode, this will unsnap you.)  You'll then see the real-time image, where you can compose your shot.  (There are additional controls at the bottom, whose contents may change depending on the nature of your tablet hardware.)  Tap the screen anywhere to take the picture.  After capture, there are 3 round icon buttons:
+_Photo By Webcam_.  To use the device camera to take a photo, tap the New Report box.  (If the TriagePic app is in narrow mode, you will immediately see a message asking you to make it wider for photo-taking.)  You'll then see the real-time image, where you can compose your shot.  (There are additional controls at the bottom, whose contents may change depending on the nature of your tablet hardware.  In particular, if you have both front-facing and back-facing cameras, pick the desired one.)  Tap the screen anywhere to take the picture.  After capture, there are 3 round icon buttons:
 * "Crop" to manually crop it.
 * "OK" to complete.
 * "Retake" to try again
