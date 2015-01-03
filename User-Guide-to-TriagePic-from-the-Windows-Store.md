@@ -44,6 +44,9 @@ After starting the app, on the "Home" page, you will see 5 main tiles:
 * All Stations
 * Statistics
 
+**Figure 2. Home Page**
+![home](https://cloud.githubusercontent.com/assets/5719321/5603034/a89a57e8-933f-11e4-9bcd-eb8432ef2c89.png)
+
 Also, when you swipe up from the bottom or down from the top bottom, you will generally see top and bottom app bars appear.  In most cases, these will contain icons to jump quickly to these 5 main category pages.
 
 Many pages will have the usual back-arrow icon in the upper-left corner, to take you back to where you were.
