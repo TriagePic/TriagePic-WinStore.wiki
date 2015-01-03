@@ -1,3 +1,5 @@
+![squarecameralogo 150x150](https://cloud.githubusercontent.com/assets/5719321/5603302/f922186a-934c-11e4-8b14-2d1a0c37529c.png)
+
 ## Introduction
 This guide covers the main features of TriagePic-WinStore, **anticipated** for the first Windows Store release.  You will need Windows 8.1 running on a (non-RT) tablet, laptop, or PC.  (Note also there are additional TriagePic versions for Windows 7, Android, and iOS; details will vary.)
 
