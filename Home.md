@@ -32,6 +32,6 @@ The "Pre Release Notes" below are actively maintained and the best place to see 
   * [[Overview of Code Structure]] 
   * [[Potential Future Features]] 
   * [[Pre Release Notes]]
-  * [[Testing for App Store Certification]]
+  * [[Testing for Store App Certification]]
   * [[Handling Trademarks, Credits, Endorsements, Certificates, and End User Support]] 
   * [[Contacts]]
