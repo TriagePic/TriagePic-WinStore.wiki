@@ -1,5 +1,14 @@
 Prior to December, 2013, TriagePic Win Store was developed only by Glenn Pearson, a contract software developer working at NLM, and the Notes below should be read in that context.  Glenn retired January 10th, 2013, but will still be contributing to this project during 2014.  Also involved is Girish Lingappa, another contract software developer at NLM.  Other NLM people mentioned below are generally part of the Communications Engineering Branch (CEB), and specifically members of the Lost Person Finder (LPF) project, the FaceMatch offshoot project, or CEB technical support.
 
+## January, 2015
+  * Testing of Store App Certification is underway.  Testing failed on a "hang & crash" test.  Evidence points to this happening during suspend/resume of outbox and all-stations patient lists.  Alternative implementations will be investigated.
+ 
+Improvements to the public documentation (elsewhere in this wiki) include the following:
+  * In "Overview of Code Structure", addition of "Error Reporting" section;
+  * New "Testing for App Store Certification" page;
+  * In "User Guide to TriagePic from the Windows Store", addition of screenshots and other minor improvements;
+  * Updates to "How to Get TriageTrak Credentials" and "Contacts"
+
 ## December, 2014
 For TP8-WinStore, the following changes were made on the Surface 2 Pro, pushed to GitHub on December 10th, and then synchronized to Glenn's PC.
 * The app major version number [for first release] is changed to "3" from "1", to align with TP7.  Minor version numbers will not be aligned. 
