@@ -4,7 +4,7 @@ Note that the following are registered trademarks of NLM or its NIH parent organ
   * TriagePic name
   * People Locator name and logo
 
-Your version should clearly indicate that it is NOT supported or endorsed by the US government (see the license), unless a separate formal agreement to provide such support is established.  However, a "...based on..." formulation may be graceful.  Also, use of small-size NLM names and logos by reference in a "Powered by..." or other secondary reference is generally permitted.
+Your version should clearly indicate that it is NOT supported or endorsed by the US government (see the license), unless a separate formal agreement to provide such support is established.  However, a "...based on..." formulation may be graceful.  Also, use of small-size NLM names and logos by reference in a "Powered by..." or other secondary reference is generally permitted.  Within the app, and in supporting material, it is wise to spell how you would like your end users to get support.
 
 ### Additional Considerations for Developers
 This version of TriagePic is distributed through the Microsoft Store.  At the point you intend to distribute your version (outside running it in Visual Studio), you could consider doing likewise, or use a Microsoft-defined (and more expensive) Enterprise distribution method.
