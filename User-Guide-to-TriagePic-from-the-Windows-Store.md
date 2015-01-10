@@ -105,7 +105,7 @@ Start here when a disaster event occurs and you set up your triage station.  Cho
 
 IMPORTANT:  You will see only events visible with your role.  For instance, hospital staff can see hospital and public events.  Furthermore, at this time, the list will show ONLY events that are open for reporting from the app.  If you want to see previous events that are now closed, you must go to the TriageTrak web site.
 
-It is recommended that you choose a hospital event rather than a public event for reporting.  The default hospital event at this time is "Test with TriagePic", and there probably will be no open public event.
+It is recommended that you choose a hospital event rather than a public event for reporting.  The default hospital event is (usually) "Test with TriagePic", and there probably will be no open public event.
 
 Also, provide information about who is operating the triage station, and their role(s).  You may either:
 
