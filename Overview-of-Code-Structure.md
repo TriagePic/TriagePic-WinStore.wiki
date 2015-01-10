@@ -116,13 +116,13 @@ Currently, calls occur as follows:
   * "During TP_EventsDataSource.ProcessEventList", "Invalid empty disaster event list", false  
 _Paired with a dialog to user:_  
 Could not connect to TriageTrak web service.  Using previous information, cached locally, instead for:  
-  - Disaster event list (actually, got list from web service but it was empty)
+    Disaster event list (actually, got list from web service but it was empty)
 
   * In TP_PatientReport.cs:
      * "ERROR: [message from TriageTrak server]",  
        "On Send _or Resend_ - Patient report was not accepted by TriageTrak", true  
      * "On Prep for Resend - for event with short name [eventShortName]",  
-"TriageTrak can't find a record with Patient ID [whatever ID] associated with event [eventLongName]", true
+"TriageTrak can't find a record with Patient ID [id] associated with event [eventLongName]", true
 
   * "From TP_PatientReportsSource.LoadNewPatientReportImage" _or ".LoadNewPatientReportTextAndImage"_,  
 "Bad image uri: [path]\nPatient ID: [id]", false
