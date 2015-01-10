@@ -71,7 +71,7 @@ where the GUID is a long string that is relatively stable for a developer, and t
 The method used to serialize/deserialize data structures to local storage uses generic Read/Write routines in DataModel/LocalStorage.cs (The result is less-elegant XML than that used by TriagePic Win7, which is coded quite differently.  Thus the files are not designed to be interchangeable between TP7 and TP8, though conversion could be done with much manual effort).  Structures and files using this method are:
 
   * TP_OtherSettingsSource (OtherSettings.xml)
-  * TP_ErrorLogSource (ErrorLog.xml).  As the name suggests, this provides functions to log errors.  It is not yet called upon as much as the similar version in TriagePic Win7.  For historical reasons, TP uses this method of error logging rather than generate application errors to the Windows Error Log.
+  * TP_ErrorLogSource (ErrorLog.xml).  See "Error Reporting" below for more about this.
   * TP_FilterProfile (FilterProfiles.xml)
   * TP_OrgContactInfoSource (OrgContactInfo.xml)
   * TP_OrgDataSource (OrgDataList.xml)
@@ -92,12 +92,41 @@ As with TriagePic Win 7, the Service References/PLWS generates the client-side p
 
 Some functions involve JSON objects, and helper objects to serialize/deserialize these are in LPF_SOAP.cs.  Additional mapping may be found elsewhere, particularly in TP_PatientReport.cs.
 
-# Other Data Structures
+## Other Data Structures
 
   * TP_SendQueue represents an in-memory queue of reports waiting to be sent.  This is not persisted (but probably eventually will need to be in order to support suspend/resume optimally).
   * TP_SentCodeObj helps maintain, parse, and validate codes that indicate the send status of reports.
 
 The above two items will also be found in TriagePic Win 7, though implementation is somewhat different.
 
+## Error Reporting
 
+Among the data structures and their files listed above was:
+  * TP_ErrorLogSource (ErrorLog.xml)
+
+As the name suggests, this provides functions to log errors (or warnings or other information).  It is not yet called upon as much as the similar mechanism in TriagePic Win7; extend it as useful.  For historical reasons, TP uses this method of error logging rather than generate application errors to the Windows Error Log.  The code invokes it thusly:
+
+    await App.ErrorLog ReportToErrorLog(<message to log>,<message to user>, bool showToUser)
+
+Both the first and optional second parameters are logged.  The second parameter will also be shown in a popup dialog to the user if showToUser is true.  This popup technique is not always applicable.  Also, there may still be limitations in using this to report XML file handling errors, because of common code.
+
+Currently, calls occur as follows:
+  * _Informationally, during app startup:_ "FYI: Beginning _or Ending_ App.Launch", "", false
+
+  * "During TP_EventsDataSource.ProcessEventList", "Invalid empty disaster event list", false  
+_Paired with a dialog to user:_  
+Could not connect to TriageTrak web service.  Using previous information, cached locally, instead for:  
+  - Disaster event list (actually, got list from web service but it was empty)
+
+  * In TP_PatientReport.cs:
+     * "ERROR: [message from TriageTrak server]",  
+       "On Send _or Resend_ - Patient report was not accepted by TriageTrak", true  
+     * "On Prep for Resend - for event with short name [eventShortName]",  
+"TriageTrak can't find a record with Patient ID [whatever ID] associated with event [eventLongName]", true
+
+  * "From TP_PatientReportsSource.LoadNewPatientReportImage" _or ".LoadNewPatientReportTextAndImage"_,  
+"Bad image uri: [path]\nPatient ID: [id]", false
+
+  * "From SendQueue dequeuing", "X[number] as Send Status", false  
+  _where [number] is 1-4.  These are unexpected failure states._
 
