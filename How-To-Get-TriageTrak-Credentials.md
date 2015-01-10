@@ -45,7 +45,13 @@ Body...
 
 ...and a signature with any additional contact information you care to provide.
 
-This will allow you access to a group of pre-existing hospital/organization accounts, and pre-existing open disaster events that already contain "triage patient" data.  You can then add/edit/delete "patient" data, either directly at the web site, or through any available version of TriagePic you download.
+It is also suggested that you add the following postscript as a reminder to the person handling your request:
+
+"P.S.  When I submit new reports, would you have recommendations for the following:
+- Which pre-existing hospital or organization (e.g., NLM) I should pretend to be?
+- Which pre-existing disaster event I should use?"
+
+In any event, once you have your credentials elevated to "hospital staff", you will have access to a group of pre-existing hospital/organization accounts, and pre-existing open disaster events that already contain "triage patient" data.  You can then add/edit/delete "patient" data, either directly at the web site, or through any available version of TriagePic you download.
 
 ### Cautions about using Demo TriageTrak
 * Do not supply real patient data.
