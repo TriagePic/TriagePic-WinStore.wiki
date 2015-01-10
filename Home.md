@@ -32,5 +32,5 @@ The "Pre Release Notes" below are actively maintained and the best place to see 
   * [[Overview of Code Structure]] 
   * [[Potential Future Features]] 
   * [[Pre Release Notes]]
-  * [[Handling Trademarks, Credits, Endorsements, and End User Support]] 
+  * [[Handling Trademarks, Credits, Endorsements, Certificates, and End User Support]] 
   * [[Contacts]]
