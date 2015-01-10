@@ -29,7 +29,7 @@ Information in your "hospital staff" login profile, such as email address, will 
 The hosting organization should establish infrastructure, practices, and policies to provide appropriate data privacy, consistent with HIPAA or other jurisdictionally-appropriate regulatory regimes.
 
 ## Cryptography and ECCN
-The first release uses encryption for local caching of TriageTrak user name and password.  It is anticipated that further versions may offer additional levels of encryption, depending on hospital feedback.  For that reason, a US Export Commodity Control Number (ECCN) is specified.  The Microsoft Store requires that applications that use encryption beyond password and DRM protection have an ECCN; see
+The first release uses encryption for local caching of TriageTrak user name, password, and internal token for web services.  It is anticipated that further versions may offer additional levels of encryption, depending on hospital feedback.  For that reason, a US Export Commodity Control Number (ECCN) is specified.  The Microsoft Store requires that applications that use encryption beyond password and DRM protection have an ECCN; see
 
 [[http://msdn.microsoft.com/en-us/library/windows/apps/hh694069.aspx]]
 
