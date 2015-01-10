@@ -2,9 +2,9 @@ Before running any version of TriagePic for the first time, you will need to acq
 
 1. you will trying out the demo instance of TriageTrak provided by NLM; or
 
-2. you will using an instance of TriageTrak deployed by your organization.
+2. you will using an instance of TriageTrak (perhaps with a different name) deployed by your organization.
 
-The description next describes case (1).  Consult with your TriageTrak administrator for case (2).
+The remainder of this page describes case (1).  Consult with your organization's TriageTrak administrator for case (2).
 
 The general process is as follows:
 * First register at https://triagetrak.nlm.nih.gov .  This will give you an account with "public" privileges, which allows you to see and do almost nothing.
