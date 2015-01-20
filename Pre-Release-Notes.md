@@ -1,7 +1,11 @@
 Prior to December, 2013, TriagePic Win Store was developed only by Glenn Pearson, a contract software developer working at NLM, and the Notes below should be read in that context.  Glenn retired January 10th, 2013, but will still be contributing to this project during 2014.  Also involved is Girish Lingappa, another contract software developer at NLM.  Other NLM people mentioned below are generally part of the Communications Engineering Branch (CEB), and specifically members of the Lost Person Finder (LPF) project, the FaceMatch offshoot project, or CEB technical support.
 
 ## January, 2015
-  * Testing of Store App Certification is underway.  Testing failed on a "hang & crash" test.  Evidence points to this happening during suspend/resume of outbox and all-stations patient lists.  Alternative implementations will be investigated.
+[not yet pushed to GitHub from Glenn's PC:]
+  * More of the obsolete 8.0 code giving compiler warnings was updated with the newer approach from the "TriagePic-Win8.1" project.  Specifically, TryUnsnap() was replaced by a message to the user.
+  * Local testing for Store App Certification was undertaken.  Testing failed on a "hang & crash" test.  Direct forensic diagnosis proved difficult (see "Testing for Store App Certification" in this wiki for more).  Leading to eventual success was experimenting with alternative suspend-and-terminate/resume implementations, and bug fixes, of complex objects:
+    * the CurrentPatient report.  Ultimately, it was serialized using JSON instead of a data contract, and an initialization bug corrected.
+    * the PatientGroups object, that holds the outbox and all-stations patient lists and their filtered/sorted variants.  Saving PatientGroups during suspend-and-terminate was not working and causing problems.  Further, it appears to be redundant and so unnecessary, given startup processing elsewhere.
  
 Improvements to the public documentation (elsewhere in this wiki) include the following:
   * In "Overview of Code Structure", addition of "Error Reporting" section;
