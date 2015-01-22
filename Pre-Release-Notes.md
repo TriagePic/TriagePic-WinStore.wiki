@@ -9,7 +9,8 @@ Prior to December, 2013, TriagePic Win Store was developed only by Glenn Pearson
  
 Improvements to the public documentation (elsewhere in this wiki) include the following:
   * In "Overview of Code Structure", addition of "Error Reporting" section;
-  * New "Testing for Store App Certification" page;
+  * New "Testing for Store App Certification" page, updated several times;
+  * New "Retaining Local Data on Updating or Uninstalling then Reinstalling" page;
   * In "User Guide to TriagePic from the Windows Store", addition of screenshots and other minor improvements;
   * Updates to "How to Get TriageTrak Credentials" and "Contacts"
 
