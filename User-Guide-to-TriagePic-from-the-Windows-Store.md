@@ -1,7 +1,7 @@
 ![squarecameralogo 150x150](https://cloud.githubusercontent.com/assets/5719321/5603302/f922186a-934c-11e4-8b14-2d1a0c37529c.png)
 
 ## Introduction
-This guide covers the main features of TriagePic-WinStore, **anticipated** for the first Windows Store release.  You will need Windows 8.1 running on a (non-RT) tablet, laptop, or PC.  (Note also there are additional TriagePic versions for Windows 7, Android, and iOS; details will vary.)
+This guide covers the main features of TriagePic-WinStore, **anticipated** for the first Windows Store release.  You will need Windows 8.1 running on a (presumably non-RT) tablet, laptop, or PC.  (Note also there are additional TriagePic versions for Windows 7, Android, and iOS; details will vary.)  The first release is called version "3.0", to align its versioning with TriagePic for Windows 7.  However, the code of the latter is considerably more mature.  (TriagePic feature similarities and differences between these two platforms are discussed elsewhere.)
 
 TriagePic, a hospital-based Windows Store app, helps quickly gather photos and minimal information about disaster victims arriving at a perimeter triage station, particularly to assist with family reunification. Photos can be gathered using the tablet's webcam (or from your Pictures library if provided by other sources). TriagePic offers auto-incrementing of mass casualty ID numbers, and can be used with a hospital's preprinted triage forms. As each patient is routed to a color-coded zone for treatment, information about that patient is sent to your hospital's specific instance of the TriageTrak web site, where it may be accessed by hospital reunification counselors and emergency managers.
 
@@ -35,6 +35,12 @@ See "[[How To Get TriageTrak Credentials]]".
 ## Using TriagePic-WinStore
 ### Startup and "First Run" Wizard
 During startup, a splash screen will show while web service calls are made.  If this is the first time the app is run after installation, a "Welcome to TriagePic" dialog will overlay, asking you for your TriageTrak credentials and (after credentials are accepted) organization.
+
+**Caution.**  If TriagePic is uninstalled, all local app data is deleted.  If TriagePic is subsequently reinstalled, the first run wizard will appear again.  Be aware that:
+  * Updating the app from the Store will do an uninstall+reinstall, and thus delete local app data;
+  * Of particular note, local app data at this time includes the Outbox list of patient reports sent from your device.  So this list will be empty after update or reinstall.
+
+**Workaround for now:**  If you need to retain local app data, you must manually copy it BEFORE the update (or uninstall), and then copy it back (typically to a slightly different location) AFTER the update (or reinstall).
 
 ### Main Pages and Navigation
 TriagePic can be use in landscape or portrait full-screen orientations.  It may also work adequately on some devices in partial-screen landscape modes, though testing to date has been more limited.
