@@ -24,6 +24,7 @@ The "Pre Release Notes" below are actively maintained and the best place to see 
 ### More Info for Everyone
   * [[How To Get TriageTrak Credentials]]
   * [[User Guide to TriagePic from the Windows Store]]
+  * [[Retaining Local Data when Updating or Uninstalling then Reinstalling]]
   * [[App and System Permissions, Privacy, and Security]]
   * [[Operational Issues, including Device-Specific Notes]]
 
