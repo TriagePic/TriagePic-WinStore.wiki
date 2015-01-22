@@ -8,4 +8,4 @@ C:\Users\ [myLogin]\AppData\Local\Packages\ [GUID for TP8]\LocalState
 
 where the GUID is a long set of mostly-random letters that typically contains the string "TriagePic". After an update, the random letters may differ from before.  If you don't see "AppData" when browsing in File Explorer, find and checkmark the File Explorer top-ribbon setting View/Hidden Items.  Sorting items by "Date modified" can help quickly find the correct folder.
 
-You can selectively restore only certain XML files if you wish.  A list of the XML files and their purposes is found elsewhere.
+You can selectively restore only certain XML files if you wish.  A list of the XML files and their purposes is found in "[[Overview of Code Structure#Data Structures Persisted as XML Files]]"
