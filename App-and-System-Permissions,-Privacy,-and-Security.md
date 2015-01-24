@@ -1,4 +1,4 @@
-The following discusses **anticipated** features for the WinStore release.
+The following discusses features as of the WinStore release.
 
 ## Summary of Standard WinStore App Permissions
   * Cost: free
