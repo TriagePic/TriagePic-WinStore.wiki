@@ -15,3 +15,35 @@ You will get a "failed" html report, and there usually will be one or more minid
 Experience decoding minidumps generated during the App Cert Kit "hang and crash" test failures has been frustrating.  The top-level error is an opaque C000027b error.  How to attempt digging below that, using WinDbg, to the real error is detailed in the 2-part "Debugging a Windows 8.1 Store App Crash Dump" (on the msdn Ntdebugging blog) as well as several channel9 videos.  Following that procedure was unsuccessful, either because the minidump was ill-formed, or there was some mismatch of analytic tools.  Your mileage may vary.
 
 An ultimately more successful approach was to run the Debug version to TriagePic under VS, select the "Suspend and Terminate" toolbar option, then start the app again.  This revealed some assertion failures, uncaught exceptions, and other problems to fix.
+
+####For Reference:  Minidump Debugging
+[Channel 9 videos in the "Defrag Tools" Series.]
+(http://channel9.msdn.com/Shows/Defrag-Tools/)
+In particular, see those about Windows 8.1 hangs and crashes: #67 Background Task Cash, #68 HTTP Request Crash, #69 XML Load Crash  
+
+Debugging a Windows 8.1 Store App Crash Dump [Part 1]
+(http://blogs.msdn.com/b/ntdebugging/archive/2014/01/13/debugging-a-windows-8-1-store-app-crash-dump.aspx)
+ [Part 2]
+(http://blogs.msdn.com/b/ntdebugging/archive/2014/01/13/debugging-a-windows-8-1-store-app-crash-dump-part-2.aspx)
+
+[Analyzing a User-Mode Dump File with WinDbg]
+(https://msdn.microsoft.com/en-us/library/windows/hardware/ff538058%28v=vs.85%29.aspx)
+
+[Symbol path for Windows debuggers]
+(https://msdn.microsoft.com/en-us/library/windows/hardware/ff558829%28v=vs.85%29.aspx)
+
+[What are .ni.dll and .ni.exe files in a minidump?]
+(http://stackoverflow.com/questions/15894662/what-are-ni-dll-and-ni-exe-files-in-a-minidump)
+
+[SOS.dll (SOS Debugging Extension)]
+(https://msdn.microsoft.com/en-us/library/bb190764%28v=vs.110%29.aspx)
+
+[Force windbg to load symbols (old post)]
+(http://seclib.blogspot.com/2005/07/force-windbg-to-load-symbols.html)
+
+[Wintellect PowerShell Module
+(includes Add-NgenPdbs command to create pdbs for .ni. files)]
+(https://github.com/Wintellect/WintellectPowerShell)
+
+[STOWED_EXCEPTION_INFORMATION_V2 structure]
+(http://msdn.microsoft.com/en-us/library/windows/desktop/dn600343(v=vs.85).aspx)
