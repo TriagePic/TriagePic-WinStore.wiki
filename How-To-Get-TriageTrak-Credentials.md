@@ -1,6 +1,6 @@
 Before running any version of TriagePic for the first time, you will need to acquire a TriageTrak account with "hospital staff" privileges.  Either:
 
-1. you will trying out the demo instance of TriageTrak provided by NLM; or
+1. you will be trying out the demo instance of TriageTrak provided by NLM; or
 
 2. you will using an instance of TriageTrak (perhaps with a different name) deployed by your organization.
 
