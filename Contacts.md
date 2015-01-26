@@ -1,8 +1,8 @@
 ## For Credentials and Support for NLM's Demo TriageTrak Website
 ### As Well as TriagePic Apps that Report to It
-  * how to get credentials:
-  * documentation in this wiki (covers Windows Store TriagePic):
-  * documentation at NLM's website (covers TriagePics on other platforms):   
+  * how to get credentials: https://github.com/TriagePic/TriagePic-WinStore/wiki/How-To-Get-TriageTrak-Credentials
+  * documentation in this wiki (covers Windows Store TriagePic): https://github.com/TriagePic/TriagePic-WinStore/wiki/
+  * documentation at NLM's website (for more about TriagePics on other platforms): https://lpf.nlm.nih.gov
   * email: nlmlhcceblpfsupport@mail.nih.gov
 
 ## Other Contacts
