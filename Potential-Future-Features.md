@@ -1,45 +1,58 @@
+{TP7} _= Feature present in Win7 TriagePic in some form._
+
 ### High-Priority - Features Ideally Planned for Next Release or Two
 _See also the GitHub project "Issues" for more about many of these._
-  * After patient report "delete", need to make another report selection in Outbox & All Stations list.
+  * After patient report "delete", need to make another report selection in Outbox & All Stations list. {TP7}
   * Further testing of landscape, portrait, narrow modes (partial support) at various resolutions.  [UPDATE: snapped mode deprecated, need to recode for narrow window.  Most of this sort of work done in "TP8-Win8.1" fork, not yet integrated into TP8-WinStore.]
   * Further testing of Search (& its changed web service).  Are further adjustments needed to the following?
     * sort/filter functionality.
     * functions that map search web service results to TP8 structures.
-  * Update to v34 web service, with parameters in JSON form.  [Target date: before March 2015 deprecation of v33.][TP7 mostly done.]
+  * Update to v34 web service, with parameters in JSON form.  [Target date: before March 2015 deprecation of v33.] {TP7}: _v34 update mostly done._
 
-### Features Desirable for Subsequent Releases
-_All are found in Win7 TriagePic unless noted otherwise._
+### Ideas for Feature Improvements in Subsequent Releases
+_These provisional ideas are grouped by importance and priority, with Tier 1 being highest.  However, the ordering is subject to change over time based on the needs and interests of external and internal project participants._
 
-#### Short-Term - Most Important
-  * Checking if Patient ID is already in use, giving feedback to user (Win 7 TriagePic turns report fields orange and locks some of them.)  This guards against the most common source of field problems.
-  * Allow correction of Patient ID during editing of already-sent record.
-  * Continue any layout revisions for 8.1, with better support for 50% landscape views, narrow views wider than "snapped".
-  * Build out of staff roster system (limited in first release; later, may need additional web service).  [UPDATE: small UI improvement made.][TP7 roster system is more rigid and limited than TP8]
-  * Test and/or document bar-coding of Patient ID (including its prefix) with external plug-in USB scanner (NLM has several models to test).
+#### Tier 1
+  * Checking if Patient ID is already in use, giving feedback to user.  This guards against the most common source of field problems.  {TP7}: _Provides feedback by turning report fields orange and locks some of them.  Note that web service used by TP7 to do this is deprecated, so some complications._
+  * Allow correction of Patient ID during editing of already-sent record. {TP7}
+  * Continue any layout revisions for 8.1, with better support for 50% landscape views, narrow views wider than 8.0-style "snapped".  Involves completion of feature merge from TP-Win8.1 (and removal of latter project).
+  * Build out of staff roster system (limited in first release; later, may need additional web service).  {TP7}: _has roster system, but one that is more rigid and limited than TP8_.
+  * Test and/or document bar-coding of Patient ID (including its prefix) with external plug-in USB scanner (NLM has several models to test). {TP7}
+  * Test with Windows 10
 
-#### Mid-Term
-  * Further improvements to first-time startup "wizard" or dialog, e.g.: add event-chooser.  (This was dropped earlier because of problems, similar to problems with event-chooser on Checklist page.  But June fix to data lists behind Checklist event chooser probably also solved the wizard problem too.)
-  * All Stations fetch/SearchWithAuth - remove 250 report limits on fetch (requires more elaborate memory management)
-  * Preservation of XML data content across app uninstall/reinstall, including update from Store.  In particular, Outbox contents.  (We could use OneDrive, but then HIPAA problems unless remote files fully encrypted?  Or clone to MyDocuments folder?  Or selectively reconstruct Outbox from TriageTrak?)
-  * Preservation of queued-to-send items across suspend/resume or app close/open.
+#### Tier 2
+  * Further improvements to first-time startup "wizard", e.g.: add event-chooser.  (This was dropped earlier because of problems, similar to problems with event-chooser on Checklist page.  But June fix to data lists behind Checklist event chooser probably also solved the wizard problem too.) {TP7}
+  * All Stations fetch/search - remove 250-report limits on fetch (requires more elaborate memory management) {TP7}
+  * Preservation of XML data content across app uninstall/reinstall, including update from Store.  In particular, Outbox contents. {TP7}: _preserves XML files on update from TT web site using ClickOnce technology._  Possibilities:
+    * Selectively reconstruct Outbox from TriageTrak
+    * Use OneDrive, but then HIPAA problems unless remote files fully encrypted
+    * Clone to MyDocuments folder
+  * Preservation of queued-to-send items across suspend/resume or app close/open. {TP7}
+  * Allow deletion of more than one report at a time.  Possibilities:
+    * Multi-select in the Outbox list.  {TP7}
+    * Delete by event and/or date range.
   * Local storage of photos may need more consideration vis a vis HIPAA.
-  * Practice mode, with separate ID numeration.
-  * More flexible staff rostering [beyond existing TriagePic Win7].
+  * Practice mode, with separate ID numeration. {TP7}
   * Support new mode of patient ID [introduced for TP iOS] where TriageTrak assigns number and/or reservation is possible.
-  * Possibly make stats layout that works within narrow mode (instead of asking user to enlarge).  (Charting library has known problems if you try to make chart too small.)
-  * "Smart" photo send, don't resend photo if not changed, just send hash.
+  * "Smart" photo send, don't resend photo if not changed, just send hash.{TP7}
   * "Smart" photo search/all-stations retrieval... don't fetch photo if this station sent it originally.  (Make require change to web service, separate hashes for thumbnails & original photos).
   * Change UI allow search by photo, using new web service feature (which calls FaceMatch service).
+  * In a Windows 10 context, redevelop as "Universal" app, that has supported layouts for both tablets and Win 10 phones.
 
-#### Long-Term
+#### Tier 3
   * Support bar-coding of Patient ID (including its prefix)
-    * Implement software barcode scanning (Win 7 TriagePic has "hidden" experimental version).
+    * Implement software barcode scanning. {TP7}: _has "hidden" experimental version_.
     * Extend to "double barcode" used by some patient tracking systems & state drivers licenses (may require 
 licensing). [not in TP7]
   * Allow creating & saving "draft" reports, like ReUnite? [not in TP7]
-  * Support multiple photo
+  * Support multiple photo {TP7}
+  * Possibly make stats layout that works within narrow mode (instead of asking user to enlarge).  (Charting library has known problems if you try to make chart too small.)
+  * Improve stats charts, probably replace arrival line charts with vertical bar charts
+  * As another stat page, possibly show report counts as a table as in {TP7}, i.e., not just as decorations on bar charts.
+  * On Home page, add another stat category, for All Stations data, e.g., from TT.  Probably would require new/better web services.  Build out corresponding charts.
+  * Providing video mirroring controls {TP7}.  This would be helpful with monitor drivers that don't do auto-flipping.  (See closed-for-now Issue about this with Dell touch monitor.)  But, this is hard to do, because TP7 and TP8 use very different video-capture methodologies (which will also affect customization of bar-coding efforts).
 
-### Features in Win 7 TriagePic, Not Planned for Any Release of WinStore TriagePic
+### Features in Win 7 TriagePic, Not Planned for WinStore TriagePic
 
   * Ability to send patient reports _by email_ instead of web services to TriageTrak.
   * Auto-integration with external Bluetooth camera.
