@@ -51,9 +51,12 @@ It is also suggested that you add the following postscript as a reminder to the 
 - Which pre-existing hospital or organization (e.g., NLM) I should pretend to be?
 - Which pre-existing disaster event I should use?"
 
-In any event, once you have your credentials elevated to "hospital staff", you will have access to a group of pre-existing hospital/organization accounts, and pre-existing open disaster events that already contain "triage patient" data.  You can then add/edit/delete "patient" data, either directly at the web site, or through any available version of TriagePic you download.
+Then wait for the response.  This may in some cases take several days; response will be quickest during weekdays and during business hours on the US east coast.
 
-### Cautions about using Demo TriageTrak
+### Using Your "Hospital Staff" Credentials
+Once you have your credentials elevated to "hospital staff", you will have access to a group of pre-existing hospital/organization accounts, and pre-existing open disaster events that already contain "triage patient" data.  You can then add/edit/delete "patient" data, either directly at the web site, or through any available version of TriagePic (Win8, Win7, iOS, Android) you download.
+
+### Cautions about using Demo TriageTrak, and TriagPic Apps that Report to It.
 * Do not supply real patient data.
 * This site is shared among evaluators, and there is no isolation between them.
 * Data provided may persist for some time, and/or be changed or deleted without warning.
