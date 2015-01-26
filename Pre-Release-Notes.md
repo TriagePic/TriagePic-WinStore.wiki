@@ -1,4 +1,4 @@
-TriagePic Win Store has been developed mainly by Glenn Pearson, a contract software developer working at NLM.  Glenn retired in January, 2013, but is still building this project part-time since then. The Notes below should be read in that context.
+TriagePic Win Store has been developed mainly by Glenn Pearson, a contract software developer working at NLM.  Glenn retired in January, 2014, but is still building this project part-time since then. The Notes below should be read in that context.
 
 Also assisting at times are other contract software developers at NLM: Girish Lingappa, Tehseen Sabir, website/web-services developer Greg Miernicki, and tech support Joseph Chow, Kameil Natour, and Bill Neeriemer.  These and other NLM people mentioned below are generally part of the Communications Engineering Branch (CEB), and specifically members of the Lost Person Finder (LPF) project, the FaceMatch offshoot project, or CEB technical support.
 
