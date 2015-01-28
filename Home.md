@@ -63,10 +63,14 @@ This app has not been tested on ARM devices.  External USB or Bluetooth barcode 
   * More about TriageTrak, and TriagePic on other platforms: https://lpf.nlm.nih.gov
 
 ### Important Abbreviations
-  * NLM.  The National Library of Medicine, Bethesda, MD, USA.
-  * VS.  Visual Studio, the development environment.
+  * NLM. The National Library of Medicine, Bethesda, MD, USA.
+  * NIH. The U.S. National Institutes of Health, of which NLM is one.
+  * VS. Visual Studio, the development environment.
   * TP8. The VS name of this project, and an informal name for the software.  Also, "TP8" appears internally as a prefix to a number of C# classes.
-  * TT.  TriageTrak, the web site to which TP8 reports.
+  * TT. TriageTrak, the web site to which TP8 reports.
+  * LPF. The "Lost Person Finder" project, which includes TriagePic and TriageTrak.
+  * LHC or LHNCBC. Lister Hill National Center for Biomedical Communications, within NLM.
+  * CEB.  Communications Engineering Branch, within LHC.  LPF is a CEB project.
 
 ### Overview for Developers
 TP8 is under development, and will be submitted shortly to the Store.  Consider it a beta release, for which your patience is appreciated.
