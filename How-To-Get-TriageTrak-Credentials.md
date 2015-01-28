@@ -8,7 +8,7 @@ The remainder of this page describes case (1).  Consult with your organization's
 
 The general process is as follows:
 * First register at https://triagetrak.nlm.nih.gov .  This will give you an account with "public" privileges, which allows you to see and do almost nothing.
-* Then send an email with specific information to nlmlhcceblpfsupport@mail.nih.gov, and ask the TriageTrak admin to boost your role to "hospital staff".
+* Then send an email with specific information to lpfsupport@mail.nih.gov, and ask the TriageTrak admin to boost your role to "hospital staff".
 
 Details follow.
 
