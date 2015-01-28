@@ -21,21 +21,15 @@ Hit the Login or Register link in the upper right corner, then tap the "Register
 * Captcha verification
 
 ### Email Request to NLM for Hospital Staff Rights
-The email to nlmlhcceblpfsupport@mail.nih.gov goes to NLM LHC CEB LPF Support, which stands for
-* National Library of Medicine
-* Lister Hill Center (for Biomedical Communications)
-* Communications Engineering Branch
-* Lost Person Finder project (including TriagePic and TriageTrak)
-
-It will be seen by TriageTrak tech/admin support and project management.
+The email to lpfsupport@mail.nih.gov goes to support for the Lost Person Finder project, which includes TriagePic and TriageTrak.  The email will be seen by TriageTrak tech/admin support and project management.
 
 Please use the following structure or provide equivalent information:
 
-Subject...
+_Subject..._
 
 **Request TriageTrak hospital staff account**
 
-Body...
+_Body..._
 
 **User Name: [TriageTrak registration]**
 
