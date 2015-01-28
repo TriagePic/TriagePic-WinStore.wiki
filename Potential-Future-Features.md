@@ -51,6 +51,8 @@ licensing). [not in TP7]
   * As another stat page, possibly show report counts as a table as in {TP7}, i.e., not just as decorations on bar charts.
   * On Home page, add another stat category, for All Stations data, e.g., from TT.  Probably would require new/better web services.  Build out corresponding charts.
   * Providing video mirroring controls {TP7}.  This would be helpful with monitor drivers that don't do auto-flipping.  (See closed-for-now Issue about this with Dell touch monitor.)  But, this is hard to do, because TP7 and TP8 use very different video-capture methodologies (which will also affect customization of bar-coding efforts).
+  * Push notifications. {In some versions of TP}
+  * Exposure of event & stat information in live tiles.
 
 ### Features in Win 7 TriagePic, Not Planned for WinStore TriagePic
 
