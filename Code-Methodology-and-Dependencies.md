@@ -19,5 +19,25 @@ It should be noted that PopupHelpers was integrated long before Callisto, and ma
 ## About the Charting Package.
 As mentioned above, TP8 uses "WinRT Xaml Toolkit", and its "Data Visualization Controls" extension, for piecharts, bar charts, and line charts.  This is an OK library, chosen because it is both no-cost and open-source.  It was originally developed by a Microsoft Silverlight team, since disbanded when Silverlight development was stopped.  It was ported first to WFC, then (by a different developer) to RT. (It is vaguely recalled that there is a version of this in Callisto, but the stand-alone version integrated more easily.  In theory, if there's any further development of this library, it is more likely in Callisto.)
 
-A drawback of this library is that documentation for it is diffuse on the web, mainly taking the form of third-party developers posting examples.  When looking at the examples, one will need to determine whether they represent the Silverlight, WFC, or RT variants.  The non-RT examples will need to be adapted for RT (e.g. Win8.1) use. 
+A drawback of this library is that documentation for it is diffuse on the web, mainly taking the form of third-party developers posting examples.  When looking at the examples, one will need to determine whether they represent the Silverlight, WFC, or RT variants.  The non-RT examples will need to be adapted for RT (e.g. Win 8 and 8.1) use.  Below are some useful links, gathered before mid-2013 (so mostly pre-8.1), when the TP8 charting code was largely built.  
+
+_All Versions_
+* [Modern UI (Metro) Charts for Windows 8, WPF, Silverlight - Documentation](http://modernuicharts.codeplex.com/documentation)
+
+_WinRT, Win 8_
+* [Windows 8 Toolkit - Charts and More - Home](http://modernuitoolkit.codeplex.com/)
+* [windows 8 - How to change the palette colors of WinRT XAML Toolkit Chart controls? - Stack Overflow](http://stackoverflow.com/questions/14689031/how-to-change-the-palette-colors-of-winrt-xaml-toolkit-chart-controls)
+* [WinRT XAML Toolkit Charting: Styling Legend](http://stackoverflow.com/questions/14855075/winrt-xaml-toolkit-charting-controls-how-to-style-legend-items)
+
+_Silverlight_
+* [Solution For Multi Color BarChart depends on the Value Using WCF](http://social.msdn.microsoft.com/Forums/en-US/silverlightcontrols/thread/dd46b472-5bc3-4e14-a72a-9cd1aff6149d/)
+* [How to apply Multiple colours to the Bars in bar chart?](http://social.msdn.microsoft.com/Forums/en-US/silverlightnet/thread/a0c51534-1dd7-4c0d-8e99-8859b40d86e1/)
+
+_WPF_
+* [c# - Multiple Series Charts with WPFtoolkit - Stack Overflow](http://stackoverflow.com/questions/5002786/multiple-series-charts-with-wpftoolkit)
+
+_Miscellaneous_
+* [Databinding Multi-Series Charts | Beat Kiener's Blog](http://blog.thekieners.com/2010/02/07/databinding-multi-series-charts)
+* [Chart.Palette Property (System.Web.UI.DataVisualization.Charting)](http://msdn.microsoft.com/en-us/library/system.web.ui.datavisualization.charting.chart.palette.aspx)
+* [Chart Controls](http://msdn.microsoft.com/en-us/library/dd456632.aspx)
 
