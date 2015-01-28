@@ -37,11 +37,7 @@ _Silverlight_
 _WPF_
 * [c# - Multiple Series Charts with WPFtoolkit - Stack Overflow](http://stackoverflow.com/questions/5002786/multiple-series-charts-with-wpftoolkit)
 
-_Miscellaneous_
-
-
-Please use http://rnd.glauxsoft.ch/blogcontent/2010/MultiChartDemo2.zip
-instead of http://files.thekieners.com/blogcontent/2010/MultiChartDemo2.zip
+_Related ASP.Net Controls with Similar Properties_
 * [Chart.Palette Property (System.Web.UI.DataVisualization.Charting)](http://msdn.microsoft.com/en-us/library/system.web.ui.datavisualization.charting.chart.palette.aspx)
 * [Chart Controls](http://msdn.microsoft.com/en-us/library/dd456632.aspx)
 
