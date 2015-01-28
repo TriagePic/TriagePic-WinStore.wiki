@@ -21,9 +21,6 @@ As mentioned above, TP8 uses "WinRT Xaml Toolkit", and its "Data Visualization C
 
 A drawback of this library is that documentation for it is diffuse on the web, mainly taking the form of third-party developers posting examples.  When looking at the examples, one will need to determine whether they represent the Silverlight, WFC, or RT variants.  The non-RT examples will need to be adapted for RT (e.g. Win 8 and 8.1) use.  Below are some useful links, gathered before mid-2013 (so mostly pre-8.1), when the TP8 charting code was largely built.  
 
-_All Versions_
-* [Modern UI (Metro) Charts for Windows 8, WPF, Silverlight - Documentation](http://modernuicharts.codeplex.com/documentation)
-
 _WinRT, Win 8_
 * [Windows 8 Toolkit - Charts and More - Home](http://modernuitoolkit.codeplex.com/)
 * [windows 8 - How to change the palette colors of WinRT XAML Toolkit Chart controls? - Stack Overflow](http://stackoverflow.com/questions/14689031/how-to-change-the-palette-colors-of-winrt-xaml-toolkit-chart-controls)
@@ -37,7 +34,12 @@ _Silverlight_
 _WPF_
 * [c# - Multiple Series Charts with WPFtoolkit - Stack Overflow](http://stackoverflow.com/questions/5002786/multiple-series-charts-with-wpftoolkit)
 
-_Related ASP.Net Controls with Similar Properties_
+_Another Alternative?_
+
+This is claimed to be from-scratch code, but seems at the least inspired by WinRT Toolkit.
+* [Modern UI (Metro) Charts for Windows 8, WPF, Silverlight - Documentation](http://modernuicharts.codeplex.com/documentation)
+
+_Related ASP.Net Controls with Similar Properties to WinRT Toolkit Objects_
 * [Chart.Palette Property (System.Web.UI.DataVisualization.Charting)](http://msdn.microsoft.com/en-us/library/system.web.ui.datavisualization.charting.chart.palette.aspx)
 * [Chart Controls](http://msdn.microsoft.com/en-us/library/dd456632.aspx)
 
