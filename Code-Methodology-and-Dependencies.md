@@ -37,7 +37,7 @@ _WPF_
 * [c# - Multiple Series Charts with WPFtoolkit - Stack Overflow](http://stackoverflow.com/questions/5002786/multiple-series-charts-with-wpftoolkit)
 
 _Miscellaneous_
-* [Databinding Multi-Series Charts | Beat Kiener's Blog](http://blog.thekieners.com/2010/02/07/databinding-multi-series-charts)
+* [Databinding Multi-Series Charts | Beat Kiener's Blog](https://bkiener.wordpress.com/2010/02/07/databinding-multi-series-charts).  Note: In 2013, domain was blog.thekerners.com, is https bkiener.wordpress.com in 2015.
 * [Chart.Palette Property (System.Web.UI.DataVisualization.Charting)](http://msdn.microsoft.com/en-us/library/system.web.ui.datavisualization.charting.chart.palette.aspx)
 * [Chart Controls](http://msdn.microsoft.com/en-us/library/dd456632.aspx)
 
