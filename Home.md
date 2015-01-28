@@ -1,5 +1,65 @@
 Welcome to the TriagePic for Windows Store (TriagePic-WinStore) Wiki!
+
 ![squarecameralogo 150x150](https://cloud.githubusercontent.com/assets/5719321/5603302/f922186a-934c-11e4-8b14-2d1a0c37529c.png)
+
+### Overview for Everyone
+_Below is the main description from the Windows Store of the latest released version, slightly adapted for this wiki page._
+#### Description
+
+TriagePic® is meant to aid hospitals and other organizations handling disaster-response medical triage.  It helps quickly gather photos and minimal information about disaster victims arriving at a perimeter triage station, particularly to assist with family reunification.
+
+TriagePic is part of a system for that purpose developed by the U.S. National Library of Medicine (NLM) and available for adoption by your organization.  TriagePic as offered here (and for other platforms) allows you to test and evaluate that system, of which there are two main components:
+
+1) A “TriageTrak” web site (of which NLM provides a persistent demo instance), where
+  * User accounts are managed for hospital staff.
+  * Disaster events are defined and opened for reporting.
+  * Hospital staff, such as Emergency Operation Center personnel and family-reunification counselors, can perform searches for patients who have arrived or been reported to counselors by family members.
+  * Displays of reported people and of hospital-arrival statistics can be inspected.
+  * Staffers can report and edit arrivals.
+
+2) TriagePic, an app optimized to provide a quick first-report of disaster victims that arrive at triage station(s). Each arrival gets a picture taken, a mass-casualty ID assigned, and, based on severity, a triage zone for treatment decided. With time of the essence, little patient info is collected at this station, only:
+
+  * ID
+  * Optional picture and name
+  * Gender
+  * Pediatric versus adult patient
+  * Triage zone, designated by color (e.g., green, yellow, red, black) and name
+
+Each completed report is immediately sent to TriageTrak (specifically, the NLM demo instance), or queued for later if need be.
+
+Know Before You Download:  You will need to get “hospital staff” credentials to use and evaluate the demo system, including TriagePic.  For how, see "Support Contact Info" or "How To Get TriageTrak Credentials" below.
+
+NLM provides broadly-similar versions of no-cost TriagePic for Windows 7 and other platforms. The features listed next focus just on the Windows 8.1 Store App.  For more, see [[User Guide to TriagePic from the Windows Store]].
+
+#### App Features
+
+* TriagePic will play well with touch tablets and non-touch 8.1 laptops.
+* Reports specify the disaster event, date and time, and (optionally) who is manning the triage station.
+* Photos are captured by the device camera(s), or from your Pictures folder.
+* Mass-casualty IDs can be constrained to your desired format.
+* IDs can auto-increment, or be manually adjusted; alignable with pre-printed triage forms.
+* Browse, sort, or filter reports sent from this device (in Outbox)
+* Likewise with reports sent from other devices (in All Stations). 
+* Search by patient name or mass-casualty ID, or use more advanced filtering.
+* For a report of interest, view it in detail, edit, or delete.
+* Review statistics of sent reports as itemized charts.
+* Code for TriagePic for Windows 8.1 (only) is available under an open-source license.
+
+#### Details - Additional License Terms
+For the NLM-provided App in the Microsoft Windows Store, [“Standard Application License Terms” for the Store](https://appdev.microsoft.com/StorePortals/en-us/ADA/ViewAppDeveloperAgreement) apply.
+Source code in the repository here is [open-source licensed](https://github.com/TriagePic/TriagePic-WinStore/blob/master/LICENSE.md)
+
+#### Details - Recommended Hardware
+This app has not been tested on ARM devices.  External USB or Bluetooth barcode readers may work with this app but have not yet been tested.
+
+### More Info for Everyone
+  * Support Contact Info: [[Contacts]]
+  * [[How To Get TriageTrak Credentials]]
+  * [[User Guide to TriagePic from the Windows Store]]
+  * [[Retaining Local Data when Updating or Uninstalling then Reinstalling]]
+  * Privacy Policy: [[App and System Permissions, Privacy, and Security]]
+  * [[Operational Issues, including Device-Specific Notes]]
+  * More about TriageTrak, and TriagePic on other platforms: https://lpf.nlm.nih.gov
 
 ### Important Abbreviations
   * NLM.  The National Library of Medicine, Bethesda, MD, USA.
@@ -7,7 +67,7 @@ Welcome to the TriagePic for Windows Store (TriagePic-WinStore) Wiki!
   * TP8. The VS name of this project, and an informal name for the software.  Also, "TP8" appears internally as a prefix to a number of C# classes.
   * TT.  TriageTrak, the web site to which TP8 reports.
 
-### Overview
+### Overview for Developers
 TP8 is under development, and will be submitted shortly to the Store.  Consider it a beta release, for which your patience is appreciated.
 
 The code was first developed under Windows 8.0 on Intel devices, and conversion to 8.1 begun in mid-2014, under Visual Studio Express 2013. As of December, 2014, there are two forks under parallel development:
@@ -21,13 +81,6 @@ TriagePic is not a standalone product, although it can be used in offline mode. 
 TriageTrak (TT) is a customization of NLM's People Locator (PL), particularly focused on hospital support for mass-casualty events.  PL and TT are related to the Sahana Software Foundation's "Vesuvius" open-source project, but differences in the provided web services and architecture means that TriagePic Windows Store will not work with Vesuvius at this time.  Institutions that want to adopt their own instance of TT should contact and work with NLM to achieve this.
 
 The "Release Notes" (and predecessor "Pre Release Notes") below are actively maintained and the best place to see a chronological high-level overview of work in progress.  These are supplemented by the Github Issues tracker.
-
-### More Info for Everyone
-  * [[How To Get TriageTrak Credentials]]
-  * [[User Guide to TriagePic from the Windows Store]]
-  * [[Retaining Local Data when Updating or Uninstalling then Reinstalling]]
-  * [[App and System Permissions, Privacy, and Security]]
-  * [[Operational Issues, including Device-Specific Notes]]
 
 ### More Info for Developers
   * [[Code Methodology and Dependencies]]   
