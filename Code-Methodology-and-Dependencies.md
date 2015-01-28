@@ -21,5 +21,3 @@ As mentioned above, TP8 uses "WinRT Xaml Toolkit", and its "Data Visualization C
 
 A drawback of this library is that documentation for it is diffuse on the web, mainly taking the form of third-party developers posting examples.  When looking at the examples, one will need to determine whether they represent the Silverlight, WFC, or RT variants.  The non-RT examples will need to be adapted for RT (e.g. Win8.1) use. 
 
- WinRT Xaml Toolkit [WinRTXamlToolkit]  Silverlight XAML/C# controls ported first to WFC then RT.  Pre-requisite for next item.
-  * WinRT Xaml Toolkit - Data Visualization Controls [WinRTXamlToolkit.Controls.DataVisualization] Also ported.  Use in project: "Statistics" charting
