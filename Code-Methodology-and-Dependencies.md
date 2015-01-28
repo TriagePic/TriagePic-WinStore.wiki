@@ -36,7 +36,7 @@ _WPF_
 
 _Another Alternative?_
 
-This is claimed to be from-scratch code, but seems at the least inspired by WinRT Toolkit.
+This is claimed to be from-scratch code, but seems at the least inspired by WinRT XAML Toolkit.
 * [Modern UI (Metro) Charts for Windows 8, WPF, Silverlight - Documentation](http://modernuicharts.codeplex.com/documentation)
 
 _Related ASP.Net Controls with Similar Properties to WinRT Toolkit Objects_
