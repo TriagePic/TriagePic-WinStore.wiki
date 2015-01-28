@@ -1,3 +1,4 @@
+# TriagePic for Windows Store
 Welcome to the TriagePic for Windows Store (TriagePic-WinStore) Wiki!
 
 ![squarecameralogo 150x150](https://cloud.githubusercontent.com/assets/5719321/5603302/f922186a-934c-11e4-8b14-2d1a0c37529c.png)
