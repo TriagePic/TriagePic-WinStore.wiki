@@ -3,7 +3,7 @@
   * [[How To Get TriageTrak Credentials]]
   * Documentation in this Wiki (covers Windows Store TriagePic): [[Home]]
   * Documentation at NLM's Website (for more about TriagePics on other platforms): https://lpf.nlm.nih.gov
-  * E-mail: nlmlhcceblpfsupport@mail.nih.gov
+  * E-mail: lpfsupport@mail.nih.gov
 
 ## Other Contacts
 
@@ -13,7 +13,6 @@
   * Glenn Pearson -
     * Glenn_Pearson [at] nlm [dot] nih [dot] gov
     * glennp [at] fastmail [dot] net
-  * Girish Lingappa - glingappa [at] mail [dot] nih [dot] gov
 
 ### Project Management
   * Michael Gill - mgill [at] mail [dot] nih [dot] gov
