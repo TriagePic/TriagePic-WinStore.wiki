@@ -2,7 +2,7 @@
 ### As Well as TriagePic Apps that Report to It
   * [[How To Get TriageTrak Credentials]]
   * Documentation in this Wiki (covers Windows Store TriagePic): [[Home]]
-  * Documentation at NLM's Website (for more about TriagePics on other platforms): https://lpf.nlm.nih.gov
+  * Documentation at NLM's "Lost Person Finder" Website (for more about TriagePics on other platforms): https://lpf.nlm.nih.gov
   * E-mail: lpfsupport@mail.nih.gov
 
 ## Other Contacts
