@@ -1,4 +1,4 @@
-![squarecameralogo 150x150](https://cloud.githubusercontent.com/assets/5719321/5603302/f922186a-934c-11e4-8b14-2d1a0c37529c.png)
+![widetriagepiclogo 310x150](https://cloud.githubusercontent.com/assets/5719321/5965062/0f45a420-a7c7-11e4-9f91-bf4f0c6c9dd5.png)
 
 ## Introduction
 This guide covers the main features of TriagePic-WinStore, **anticipated** for the first Windows Store release.  You will need Windows 8.1 running on a (presumably non-RT) tablet, laptop, or PC.  (Note also there are additional TriagePic versions for Windows 7, Android, and iOS; details will vary.)  The first release is called version "3.0", to align its versioning with TriagePic for Windows 7.  However, the code of the latter is considerably more mature.  (For TriagePic feature similarities and differences between these two platforms, see "[[Potential Future Features]]".)
@@ -33,6 +33,7 @@ By Glenn Pearson, November, 2014.
 See "[[How To Get TriageTrak Credentials]]".
 
 ## Using TriagePic-WinStore
+![squarecameralogo 150x150](https://cloud.githubusercontent.com/assets/5719321/5603302/f922186a-934c-11e4-8b14-2d1a0c37529c.png)
 ### Startup and "First Run" Wizard
 During startup, a splash screen will show while web service calls are made.  If this is the first time the app is run after installation, a "Welcome to TriagePic" dialog will overlay, asking you for your TriageTrak credentials and (after credentials are accepted) organization.
 
