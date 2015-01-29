@@ -1,5 +1,5 @@
 # TriagePic for Windows Store
-Welcome to the TriagePic for Windows Store (TriagePic-WinStore) Wiki!
+Welcome to the TriagePic-WinStore Wiki!
 
 ![widetriagepiclogo 310x150](https://cloud.githubusercontent.com/assets/5719321/5965062/0f45a420-a7c7-11e4-9f91-bf4f0c6c9dd5.png)
 
