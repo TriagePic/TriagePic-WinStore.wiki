@@ -8,6 +8,8 @@ _See also the GitHub project "Issues" for more about many of these._
     * sort/filter functionality.
     * functions that map search web service results to TP8 structures.
   * Update to v34 web service, with parameters in JSON form.  [Target date: before March 2015 deprecation of v33.] {TP7}: _v34 update mostly done._
+  * Confirm that fonts are updated from 8.0 "Standard Style" fonts to 8.1.  (May have happened so far only in TriagePic-Win8.1.)
+  * In new report, entered text information is forgotten when you go to take a picture. (Possibly due to recent reworking of "Current Patient" object suspend/resume?)
 
 ### Ideas for Feature Improvements in Subsequent Releases
 _These provisional ideas are grouped by importance and priority, with Tier 1 being highest.  However, the ordering is subject to change over time based on the needs and interests of external and internal project participants._
@@ -19,6 +21,8 @@ _These provisional ideas are grouped by importance and priority, with Tier 1 bei
   * Build out of staff roster system (limited in first release; later, may need additional web service).  {TP7}: _has roster system, but one that is more rigid and limited than TP8_.
   * Test and/or document bar-coding of Patient ID (including its prefix) with external plug-in USB scanner (NLM has several models to test). {TP7}
   * Test with Windows 10
+  * Possibly replace all-brown body of camera in logo .jpgs with 4 primary color quadrants: (top row) red, black, (bottom row) yellow, green.
+  * Captions entered in New Report not appearing on web site. Probably problem with latter... deal with after v34 update.
 
 #### Tier 2
   * Further improvements to first-time startup "wizard", e.g.: add event-chooser.  (This was dropped earlier because of problems, similar to problems with event-chooser on Checklist page.  But June fix to data lists behind Checklist event chooser probably also solved the wizard problem too.) {TP7}
