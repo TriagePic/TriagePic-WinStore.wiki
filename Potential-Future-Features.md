@@ -28,9 +28,10 @@ _These provisional ideas are grouped by importance and priority, with Tier 1 bei
   * Further improvements to first-time startup "wizard", e.g.: add event-chooser.  (This was dropped earlier because of problems, similar to problems with event-chooser on Checklist page.  But June fix to data lists behind Checklist event chooser probably also solved the wizard problem too.) {TP7}
   * All Stations fetch/search - remove 250-report limits on fetch (requires more elaborate memory management) {TP7}
   * Preservation of XML data content across app uninstall/reinstall, including update from Store.  In particular, Outbox contents. {TP7}: _preserves XML files on update from TT web site using ClickOnce technology._  Possibilities:
-    * Selectively reconstruct Outbox from TriageTrak
-    * Use OneDrive, but then HIPAA problems unless remote files fully encrypted
+    * Selectively reconstruct Outbox from TriageTrak.  Selection by event, date-range.  Need new or changed web services, e.g. to know counts before asking to fetch?
+    * Use OneDrive, but then HIPAA problems as viewed by some pundits unless remote files fully encrypted
     * Clone to MyDocuments folder
+    * Store in Roaming app data (but severe limits on amount of data then... maybe just for credentials?)
   * Preservation of queued-to-send items across suspend/resume or app close/open. {TP7}
   * Allow deletion of more than one report at a time.  Possibilities:
     * Multi-select in the Outbox list.  {TP7}
