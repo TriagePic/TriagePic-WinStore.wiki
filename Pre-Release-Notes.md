@@ -14,7 +14,7 @@ Pushed to GitHub from Glenn's PC Jan 26:
   * Additional wide (310x150) and big square (310x310) logo images were created and added to manifest.  Also logo images versions created in promotional sizes: 414x180 and 414x468; these are not included in build but uploaded as part of submission
   * An app package was pushed to WinStore Jan 26 as part of submission.
   * The Store description was authored, existing screenshots marshaled, and logos in additional sizes prepared (e.g., for Store promotional purposes).
-  * Store submission was completed the evening of January 29th. Acceptance was faster than originally expected.
+  * Store submission was completed the evening of January 29th. Acceptance was faster than originally expected, just a hour.
  
 Improvements to the public documentation (elsewhere in this wiki) include the following:
   * In "Overview of Code Structure", addition of "Error Reporting" section;
