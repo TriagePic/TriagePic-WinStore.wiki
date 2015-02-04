@@ -2,6 +2,9 @@ TriagePic Win Store has been developed mainly by Glenn Pearson, a contract softw
 
 Also assisting at times are other contract software developers at NLM: Girish Lingappa, Tehseen Sabir, website/web-services developer Greg Miernicki, and tech support Joseph Chow, Kameil Natour, and Bill Neeriemer.  These and other NLM people mentioned below are generally part of the Communications Engineering Branch (CEB), and specifically members of the Lost Person Finder (LPF) project, the FaceMatch offshoot project, or CEB technical support.
 
+## After January, 2015
+App has been released. Please see separate "Release Notes"
+
 ## January, 2015
 Pushed to GitHub from Glenn's PC Jan 26:
   * More of the obsolete 8.0 code giving compiler warnings was updated with the newer approach from the "TriagePic-Win8.1" project.  Specifically, TryUnsnap() was replaced by a message to the user.
