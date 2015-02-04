@@ -21,7 +21,7 @@ _These provisional ideas are grouped by importance and priority, with Tier 1 bei
   * Build out of staff roster system (limited in first release; later, may need additional web service).  {TP7}: _has roster system, but one that is more rigid and limited than TP8_.
   * Test and/or document bar-coding of Patient ID (including its prefix) with external plug-in USB scanner (NLM has several models to test). {TP7}
   * Test with Windows 10
-  * Possibly replace all-brown body of camera in logo .jpgs with 4 primary color quadrants: (top row) red, black, (bottom row) yellow, green.
+  * Possibly replace all-brown body of camera in logo .jpgs with 4 primary color quadrants: (top row) red, black, (bottom row) yellow, green. {TP7}
   * Captions entered in New Report not appearing on web site. Probably problem with latter... deal with after v34 update.
 
 #### Tier 2
@@ -64,5 +64,7 @@ licensing). [not in TP7]
   * Auto-integration with external Bluetooth camera.
 
 ### Detailed Comparison of Existing and Planned Versions of TriagePic
+
+This is mainly useful for comparing TP7 and TP8, and is a bit dated.
 
   * [here](https://docs.google.com/spreadsheet/ccc?key=0App2v06LUs4UdGpHal90VnpoWmxzQlJKTUliaElkSVE&usp=drive_web#gid=0)
