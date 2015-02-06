@@ -23,6 +23,7 @@ _These provisional ideas are grouped by importance and priority, with Tier 1 bei
   * Test with Windows 10
   * Possibly replace all-brown body of camera in logo .jpgs with 4 primary color quadrants: (top row) red, black, (bottom row) yellow, green. {TP7}
   * Captions entered in New Report not appearing on web site. Probably problem with latter... deal with after v34 update.
+  * Add Help button in app, with link to browser-based help here on github.  Is there full-text search available for github content?
 
 #### Tier 2
   * Further improvements to first-time startup "wizard", e.g.: add event-chooser.  (This was dropped earlier because of problems, similar to problems with event-chooser on Checklist page.  But June fix to data lists behind Checklist event chooser probably also solved the wizard problem too.) {TP7}
