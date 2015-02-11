@@ -8,7 +8,7 @@ _See also the GitHub project "Issues" for more about many of these._
     * sort/filter functionality.
     * functions that map search web service results to TP8 structures.
   * Update to v34 web service, with parameters in JSON form.  [Target date: before March 2015 deprecation of v33.] {TP7}: _v34 update mostly done._
-  * Confirm that fonts are updated from 8.0 "Standard Style" fonts to 8.1.  (May have happened so far only in TriagePic-Win8.1.)
+  * Update fonts from 8.0 "Standard Style" fonts to 8.1.  (This was partially done already in the other TriagePic-Win8.1 project.)
   * In new report, entered text information is forgotten when you go to take a picture. (Possibly due to recent reworking of "Current Patient" object suspend/resume?)
 
 ### Ideas for Feature Improvements in Subsequent Releases
@@ -28,8 +28,9 @@ _These provisional ideas are grouped by importance and priority, with Tier 1 bei
 #### Tier 2
   * Further improvements to first-time startup "wizard", e.g.: add event-chooser.  (This was dropped earlier because of problems, similar to problems with event-chooser on Checklist page.  But June fix to data lists behind Checklist event chooser probably also solved the wizard problem too.) {TP7}
   * All Stations fetch/search - remove 250-report limits on fetch (requires more elaborate memory management) {TP7}
+  * Similarly, revisited Outbox fetch, that concatenates events and so can exceed 250 reports.
   * Preservation of XML data content across app uninstall/reinstall, including update from Store.  In particular, Outbox contents. {TP7}: _preserves XML files on update from TT web site using ClickOnce technology._  Possibilities:
-    * Selectively reconstruct Outbox from TriageTrak.  Selection by event, date-range.  Need new or changed web services, e.g. to know counts before asking to fetch?
+    * Selectively reconstruct Outbox from TriageTrak, beyond Release 2 work.  Selection by event, date-range.  Need new or changed calls to web services, e.g. to know counts before asking to fetch?
     * Use OneDrive, but then HIPAA problems as viewed by some pundits unless remote files fully encrypted
     * Clone to MyDocuments folder
     * Store in Roaming app data (but severe limits on amount of data then... maybe just for credentials?)
