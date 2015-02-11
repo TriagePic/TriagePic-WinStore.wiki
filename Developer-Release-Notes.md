@@ -4,7 +4,7 @@ TriagePic-WinStore has been developed mainly by Glenn Pearson, a contract softwa
 _Work on Release 2, not yet pushed to GitHub:_
   * PLUS v33 calls converted to v34.
   * Minor PLUS v34 server-side bugs detected & reported.
-  * Experimenting with more-complete reconstruction of Outbox if cache file is missing... not just current event.
+  * A more-complete reconstruction of Outbox is now done if cache file is missing... not just current event, but loop over all open events.  Tweaks to post-fetch report filtering too.  New section in "Retaining local data..." writeup about this filtering.
 
 _Released:_
 As of January 30th, Release 1 is in the Windows Store!  This is version # 3.0.
