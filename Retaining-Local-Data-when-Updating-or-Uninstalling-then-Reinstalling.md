@@ -10,7 +10,7 @@ where the GUID is a long set of mostly-random letters that typically contains th
 
 You can selectively restore only certain XML files if you wish.  A list of the XML files and their purposes is found in "[Data Structures Persisted as XML Files](Overview of Code Structure#data-structures-persisted-as-xml-files)"
 
-**If the Outbox list is repopulated from TriageTrak:** If PatientDataSent.xml is not present, TriagePic will rebuild it. Keep in mind that the Outbox list (as well as other cached XML data) is not intended to roam across devices.  It is specific to a given device and a given Win8 login account.
+**If the Outbox list is repopulated from TriageTrak:** If PatientReportsSent.xml is not present, TriagePic will rebuild it. Keep in mind that the Outbox list (as well as other cached XML data) is not intended to roam across devices.  It is specific to a given device and a given Win8 login account.
 
 When rebuilding the list, TP8 will first ask TriageTrak for all reports, with these restrictions:
   * Only disaster events seen in the Checklist pick list will be included. These are either hospital or public events, that are currently open for reporting by you. Thus, earlier events now closed will be excluded.
