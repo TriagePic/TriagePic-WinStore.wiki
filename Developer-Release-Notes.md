@@ -6,7 +6,7 @@ _Work on Release 2, not yet pushed to GitHub:_
   * Minor PLUS v34 server-side bugs detected & reported (to NLM Jira).
   * A more-complete reconstruction of Outbox is now done if cache file is missing... not just current event, but loop over all open events.  Tweaks to post-fetch report filtering too.  New section in "Retaining local data..." writeup about this filtering.
   * Timestamp of sent report is (newly) being changed at server; all-station fetches thus have changed timestamps. When the user tries to edit an item from the all-stations, the previous algorithm that finds the matching report in the outbox list by datetime alone now fails. A replacement algorithm that matches by salient part of mass casualty ID and date but not time is the ad hoc workaround.
-  * If you navigate away from an Edit Report page and then come back, this can cause problems. If so, a message to the user now appears. BUG report added for future work.
+  * If you navigate away from an Edit Report page and then come back, this can cause problems. If so, a message to the user now appears. BUG report (Issue #23 here) added for future work.
 
 _Released:_
 As of January 30th, Release 1 is in the Windows Store!  This is version # 3.0.
