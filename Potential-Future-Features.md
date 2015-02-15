@@ -45,6 +45,7 @@ _These provisional ideas are grouped by importance and priority, with Tier 1 bei
   * "Smart" photo search/all-stations retrieval... don't fetch photo if this station sent it originally.  (Make require change to web service, separate hashes for thumbnails & original photos).
   * Change UI allow search by photo, using new web service feature (which calls FaceMatch service).
   * In a Windows 10 context, redevelop as "Universal" app, that has supported layouts for both tablets and Win 10 phones.
+  * Internally, it would be desirable to refactor NewReport and ViewEditReport to use a common base page class, and with more consistent treatment of the patient data objects they manipulate.
 
 #### Tier 3
   * Support bar-coding of Patient ID (including its prefix)
