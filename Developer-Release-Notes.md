@@ -10,6 +10,9 @@ _Work on Release 2, not yet pushed to GitHub:_
   * App bars are (with a few exceptions) redone using newer "CommandBar" code prototyped in the TriagePic-8.1 project.
   * A bug invoking Statistics from the app bar was found and fixed.
   * The long-standing problem in NewReport and ViewEditReport, of entry fields not being retained if you go to take a webcam picture, has been addressed.
+  * Most of the Win8 "StandardStyles" text styles are now replaced with their Win8.1 framework equivalents.  (Some of this work was done earlier in TriagePic-8.1 project and copied over.  Some is fresh.)
+  * The version number is now seen in the "About+Support" flyout (first prototyped in TriagePic-8.1 project).
+  * New version number is "3.2"... let's see if we can make second value equal to Store Release count.
 
 _Released:_
 As of January 30th, Release 1 is in the Windows Store!  This is version # 3.0.
