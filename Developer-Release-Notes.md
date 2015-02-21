@@ -1,7 +1,7 @@
 TriagePic-WinStore has been developed mainly by Glenn Pearson, a contract software developer working at NLM.  Glenn retired in January, 2014, but is still building this project part-time since then. The Notes below should be read in that context.  Additional credits and definitions of acronyms are given at the bottom.
 
 ## February, 2015
-_Work on Release 2, not yet pushed to GitHub:_
+_Work on Release 2, pushed to GitHub on Feb 21:_
   * PLUS v33 calls converted to v34 and tested.
   * Minor PLUS v34 server-side bugs detected & reported (to NLM Jira).
   * A more-complete reconstruction of Outbox is now done if cache file is missing... not just current event, but loop over all open events.  Tweaks to post-fetch report filtering too.  New section in "Retaining local data..." writeup about this filtering.
@@ -10,9 +10,11 @@ _Work on Release 2, not yet pushed to GitHub:_
   * App bars are (with a few exceptions) redone using newer "CommandBar" code prototyped in the TriagePic-8.1 project.
   * A bug invoking Statistics from the app bar was found and fixed.
   * The long-standing problem in NewReport and ViewEditReport, of entry fields not being retained if you go to take a webcam picture, has been addressed.
-  * Most of the Win8 "StandardStyles" text styles are now replaced with their Win8.1 framework equivalents.  (Some of this work was done earlier in TriagePic-8.1 project and copied over.  Some is fresh.)
+  * The Win8 "StandardStyles" text and button styles are now largely replaced with their Win8.1 framework equivalents.  (Some of this work was done earlier in TriagePic-8.1 project and copied over.  Some is fresh.)  Any StandardStyles data template that is only used by one page now lives in that page.
   * The version number is now seen in the "About+Support" flyout (first prototyped in TriagePic-8.1 project).
   * New version number is "3.2"... let's see if we can make second value equal to Store Release count.
+
+_Additional work on Release 2, not yet pushed to GitHub:  Maybe_
 
 _Released:_
 As of January 30th, Release 1 is in the Windows Store!  This is version # 3.0.
