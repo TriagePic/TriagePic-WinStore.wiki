@@ -7,11 +7,11 @@ _Work on Release 2, pushed to GitHub on Feb 21:_
   * A more-complete reconstruction of Outbox is now done if cache file is missing... not just current event, but loop over all open events.  Tweaks to post-fetch report filtering too.  New section in "Retaining local data..." writeup about this filtering.
   * Timestamp of sent report is (newly) being changed at server; all-station fetches thus have changed timestamps. When the user tries to edit an item from the all-stations, the previous algorithm that finds the matching report in the outbox list by datetime alone now fails. A replacement algorithm that matches by salient part of mass casualty ID and date but not time is the ad hoc workaround.
   * If you navigate away from an Edit Report page and then come back, this can cause problems. If so, a message to the user now appears. BUG report (Issue #23 here) added for future work.
-  * App bars are (with a few exceptions) redone using newer "CommandBar" code prototyped in the TriagePic-8.1 project.
+  * App bars are redone using newer "CommandBar" code prototyped in the TriagePic-8.1 project.
   * A bug invoking Statistics from the app bar was found and fixed.
   * The long-standing problem in NewReport and ViewEditReport, of entry fields not being retained if you go to take a webcam picture, has been addressed.
   * The Win8 "StandardStyles" text and button styles are now largely replaced with their Win8.1 framework equivalents.  (Some of this work was done earlier in TriagePic-8.1 project and copied over.  Some is fresh.)  Any StandardStyles data template that is only used by one page now lives in that page.
-  * The version number is now seen in the "About+Support" flyout (first prototyped in TriagePic-8.1 project).
+  * The version number is now seen in the "About+Support" flyout (first prototyped in TriagePic-8.1 project), not just the MS-provided "Permissions" flyout.
   * New version number is "3.2"... let's see if we can make second value equal to Store Release count.
 
 _Additional work on Release 2, not yet pushed to GitHub:  Maybe_
