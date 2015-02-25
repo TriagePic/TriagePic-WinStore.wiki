@@ -4,8 +4,9 @@ General tools and methodologies to test an app prior to App Store submission are
 This is via top-menu Store/"Create App Packages..."
   * Be sure to first log into VS using the Windows Store account responsible for (your version of) this app, which is typically different than the Microsoft account you usually use during VS development. 
   * When a new app package is created and run locally, it will be a new install, which will wipe out all the "local app data" persistent XML files.  That means the TP8 startup wizard will fire, asking for TT credentials.  This is normally what you will observe during app certification testing (e.g., launched from VS/Store/"Create App Packages...").
+  * Be sure to close VS's simulator before trying to run the app certification test.  Otherwise, you'll immediately get an obscure error 80073D05, about failure to delete package's previously existing application data.
 
-If you would prefer to run the app certification test against TP8 already past the startup wizard: 
+If you would prefer to run the app certification test against TP8 already past the startup wizard (not required): 
   * Run TP8 from the VS debugger, and enter the TT credentials. When you get to, say, the TP8 main screen, stop the debug session.
   * run app cert test, but not from within VS (to avoid building a new app package and ending up at square 1 again).  Instead, run it from the standalone "Windows App Cert Kit", part of the Windows SDK Kit.  Within the latter app, after you choose "Validate Windows Store App", you may have to browse to find TriagePic to run.
 
