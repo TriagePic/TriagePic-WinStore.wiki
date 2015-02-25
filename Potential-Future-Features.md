@@ -16,14 +16,13 @@ _See also the GitHub project "Issues" for more about many of these._
 _These provisional ideas are grouped by importance and priority, with Tier 1 being highest.  However, the ordering is subject to change over time based on the needs and interests of external and internal project participants._
 
 #### Tier 1
-  * Caption below picture dropped at TriageTrak... probably problem with latter.
   * Checking if Patient ID is already in use, giving feedback to user.  This guards against the most common source of field problems.  {TP7}: _Provides feedback by turning report fields orange and locks some of them.  Note that web service used by TP7 to do this is deprecated, so some complications._
   * Allow correction of Patient ID during editing of already-sent record. {TP7}
   * Build out of staff roster system (limited in first release; later, may need additional web service).  {TP7}: _has roster system, but one that is more rigid and limited than TP8_.
   * Test and/or document bar-coding of Patient ID (including its prefix) with external plug-in USB scanner (NLM has several models to test). {TP7}
   * Test with Windows 10
   * Possibly replace all-brown body of camera in logo .jpgs with 4 primary color quadrants: (top row) red, black, (bottom row) yellow, green. {TP7}
-  * Captions entered in New Report not appearing on web site. Probably problem with latter... deal with after v34 update.
+  * Captions entered in New Report not appearing on web site. Probably problem with latter.
   * Add Help button in app, with link to browser-based help here on github.  Is there full-text search available for github content?
 
 #### Tier 2
