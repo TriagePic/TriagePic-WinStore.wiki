@@ -3,21 +3,22 @@
 ### High-Priority - Features Ideally Planned for Next Release or Two
 _See also the GitHub project "Issues" for more about many of these._
   * After patient report "delete", need to make another report selection in Outbox & All Stations list. {TP7}
-  * Further testing of landscape, portrait, narrow modes (partial support) at various resolutions.  [UPDATE: snapped mode deprecated, need to recode for narrow window.  Most of this sort of work done in "TP8-Win8.1" fork, not yet integrated into TP8-WinStore.]
+  * Last part of conversion to 8.1:  Incorporate NavigationHelper, remove remaining deprecated screen-mode code.  Most of this sort of work done in "TP8-Win8.1" fork, not yet integrated into TP8-WinStore.  Some aspects (e.g. split pages, use of dll to determine screen half-point) was problematic in latter, so revisit.
+  * Develop/refine and test layouts for narrow modes (wider than 8.0-style "snapped"), half mode, and various resolutions of portrait and landscape modes.  After completion of feature merge from TP-Win8.1, remove latter project.  Example problems (in portrait mode 10.6" 1366x768 rez):
+    * In Report, Send button is clipped at page bottom.
+    * In Statistics, line charts have too-large margins, headline clipped, too-narrow, too-tall.
   * Further testing of Search (& its changed web service).  Are further adjustments needed to the following?
     * sort/filter functionality.
     * functions that map search web service results to TP8 structures.
-  * Update to v34 web service, with parameters in JSON form.  [Target date: before March 2015 deprecation of v33.] {TP7}: _v34 update mostly done._
-  * Update fonts from 8.0 "Standard Style" fonts to 8.1.  (This was partially done already in the other TriagePic-Win8.1 project.)
-  * In new report, entered text information is forgotten when you go to take a picture. (Possibly due to recent reworking of "Current Patient" object suspend/resume?)
+    * Example minor problem: card lower boundary too tight, "Gray" reads as "Grav" because descender clipped.
 
 ### Ideas for Feature Improvements in Subsequent Releases
 _These provisional ideas are grouped by importance and priority, with Tier 1 being highest.  However, the ordering is subject to change over time based on the needs and interests of external and internal project participants._
 
 #### Tier 1
+  * Caption below picture dropped at TriageTrak... probably problem with latter.
   * Checking if Patient ID is already in use, giving feedback to user.  This guards against the most common source of field problems.  {TP7}: _Provides feedback by turning report fields orange and locks some of them.  Note that web service used by TP7 to do this is deprecated, so some complications._
   * Allow correction of Patient ID during editing of already-sent record. {TP7}
-  * Continue any layout revisions for 8.1, with better support for 50% landscape views, narrow views wider than 8.0-style "snapped".  Involves completion of feature merge from TP-Win8.1 (and removal of latter project).
   * Build out of staff roster system (limited in first release; later, may need additional web service).  {TP7}: _has roster system, but one that is more rigid and limited than TP8_.
   * Test and/or document bar-coding of Patient ID (including its prefix) with external plug-in USB scanner (NLM has several models to test). {TP7}
   * Test with Windows 10
