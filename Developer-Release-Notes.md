@@ -1,7 +1,10 @@
 TriagePic-WinStore has been developed mainly by Glenn Pearson, a contract software developer working at NLM.  Glenn retired in January, 2014, but is still building this project part-time since then. The Notes below should be read in that context.  Additional credits and definitions of acronyms are given at the bottom.
 
 ## February, 2015
-_Work on Release 2, pushed to GitHub on Feb 21, submitted to Store Feb 25:_
+_Work on Release 3, not yet pushed to GitHub:_
+  * Bug causing crash when loading patient report from TriageTrak with last name but no first name fixed (and name mapping generally improved).
+
+_Release 2, pushed to GitHub on Feb 21, submitted to Store Feb 25, accepted Feb 27:_
   * PLUS v33 calls converted to v34 and tested.
   * Minor PLUS v34 server-side bugs detected & reported (to NLM Jira).
   * A more-complete reconstruction of Outbox is now done if cache file is missing... not just current event, but loop over all open events.  Tweaks to post-fetch report filtering too.  New section in "Retaining local data..." writeup about this filtering.
