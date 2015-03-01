@@ -83,9 +83,9 @@ TP8 is under on-going development.  Consider what is in the Store a beta release
 
 The code was first developed under Windows 8.0 on Intel devices, and conversion to 8.1 began in mid-2014, under Visual Studio Express 2013. By December, 2014, there were two forks under parallel development:
 * The original fork, called "TriagePic-WinStore", which started as a "minimal port to 8.1".  This works and is the source of the Store releases, but (as of Release 2) still has compile-time warnings about deprecated functionality.
-* The alternative fork, called "TriagePic-8.1", which can be considered as " experimental maximal port to 8.1" (but is not fully working, particularly split screens).  It tries to handle partial-screen landscape mode better.  Some capabilities from this have been copied over to TriagePic-WinStore, a process expected to continue.
+* The alternative fork, called "TriagePic-8.1", which can be considered as "experimental maximal port to 8.1" (but is not fully working, particularly split screens).  It tries to handle partial-screen landscape mode better.  Some capabilities from this have been copied over to TriagePic-WinStore, a process expected to continue.
 
-At this time, it is not planned to test or certify for ARM devices prior to first Store release.
+At this time, it is not planned to test or certify for ARM devices.
 
 TriagePic is not a standalone product, although it can be used in offline mode.  To be useful, it must report using "PLUS" custom web services to an instance of NLM's "TriageTrak".  By default, the code reports to the demonstration instance https://triagetrak.nlm.nih.gov.  The TriagePic user will need "hospital staff" (or, if your own instance, "hospital administrator") credentials at TriageTrak in order to report there.
 
