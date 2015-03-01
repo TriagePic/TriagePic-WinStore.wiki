@@ -1,4 +1,6 @@
-_This page is an archive of information that appears under Details/Notes in the Store listing for each TriagePic update, except the first.  For more details, see the [[Developer Release Notes]] in the month of the Store release, and immediately preceding months. Copy marked as "Planned" is subject to change._
+_This page is an archive of information that appears under Details/Notes in the Store listing for each TriagePic update.  For more details, see the [[Developer Release Notes]] in the month of the Store release, and immediately preceding months. Copy marked as "Planned" is subject to change._
+
+##Release 3 (Planned)
 
 ##Release 2, February 2015
 This upgrade is required. It uses the latest version of TriageTrak's API (PLUS v34), which offers improved search-query flexibilities. Support for PLUS v33 used by Release 1 will end very soon.  Release 2 (aka version 3.2) also:
