@@ -89,7 +89,7 @@ _Policy Options, Set Centrally._  This shows the particular policy options for y
 _Options Set Here._ 
 This pane also shows the URL of the TriageTrak web services to which TriagePic reports.  By default, a new download of TriagePic-WinStore will report to the NLM demo location and the latest production version of web services, e.g.:
 
-  triagetrak.nlm.nih.gov/?wsdl&api=33
+  triagetrak.nlm.nih.gov/?wsdl&api=34
 
 This is fine for evaluation, but once you get your own version of TriageTrak, you will need to point to it instead (e.g., through app customization).
 
@@ -259,6 +259,8 @@ For a given detail [and this is recommended only when within the Outbox group at
 
 ### Statistics
 This provides graphical visualization of the Outbox data.  Tapping the Statistics tile will bring up a series of 7 pages, that are flipped through by horizontal swiping (or with a keyboard, left or right arrow).  We discuss them in appearance order.
+
+![statistics](https://cloud.githubusercontent.com/assets/5719321/6515940/48a6137a-c35c-11e4-94f1-4b048a32a44a.png)
 
 With 4 Pie Charts on a Page (percentages; also item counts shown next to keys)
 * Arrivals through this Station, All Events (with charts: By Assigned Triage Zone, By Gender, By Age Group, By Date)
