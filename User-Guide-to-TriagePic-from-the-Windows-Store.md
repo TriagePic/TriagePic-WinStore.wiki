@@ -263,8 +263,8 @@ This provides graphical visualization of the Outbox data.  Tapping the Statistic
 ![statistics](https://cloud.githubusercontent.com/assets/5719321/6515940/48a6137a-c35c-11e4-94f1-4b048a32a44a.png)
 
 With 4 Pie Charts on a Page (percentages; also item counts shown next to keys)
-* Arrivals through this Station, All Events (with charts: By Assigned Triage Zone, By Gender, By Age Group, By Date)
-* Arrivals through this Station, for _Current Event_ (with charts as previous)
+* Arrivals through this Station, All Events (shown above, with charts: By Assigned Triage Zone, By Gender, By Age Group, By Event)
+* Arrivals through this Station, for _Current Event_ (with charts as previous, except last is By Date)
 
 With 4 Horizontal Bar Charts on a Page (where the X axis shows counts)
 * Arrivals through this Station, All Events (with charts: By Assigned Triage Zone, By Gender, By Age Group, By Event)
