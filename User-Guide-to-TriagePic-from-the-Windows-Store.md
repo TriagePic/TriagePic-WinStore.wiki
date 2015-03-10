@@ -36,11 +36,13 @@ See "[[How To Get TriageTrak Credentials]]".
 ![squarecameralogo 150x150](https://cloud.githubusercontent.com/assets/5719321/5603302/f922186a-934c-11e4-8b14-2d1a0c37529c.png)
 ### Startup and "First Run" Wizard
 During startup, a splash screen will show while web service calls are made.  If this is the first time the app is run after installation, a "Welcome to TriagePic" dialog will overlay, asking you for your TriageTrak credentials and (after credentials are accepted) organization.
-**Figure 2a. Entering credentials.** During entry of password, touching the eye symbol will reveal it, and syntax feedback is provided corresponding to TriageTrak's rules.
+
+**Figure 2a. Entering credentials.** During password entry, touching the eye symbol will reveal it, and syntax feedback is provided corresponding to TriageTrak's rules.
+
 ![startup wiz - step 1 cropped 486w 490h](https://cloud.githubusercontent.com/assets/5719321/6585809/02d1a27c-c74b-11e4-8ff5-b38c2b56b912.png)
+
 **Figure 2b. Selecting your hospital (or organization or facility)**
 ![startup wiz - step 2 cropped 486w 490h](https://cloud.githubusercontent.com/assets/5719321/6586230/5b225144-c74e-11e4-9085-beec251efe09.png)
-
 
 **Caution.**  If TriagePic is uninstalled, all local app data is deleted.  If TriagePic is subsequently reinstalled, the first run wizard will appear again.  Be aware that:
   * Updating the app from the Store will do an uninstall+reinstall, and thus delete local app data;
@@ -58,9 +60,7 @@ After starting the app, on the "Home" page, you will see 5 main tiles:
 * All Stations
 * Statistics
 
-**Figure 2. Home Page**
-![home](https://cloud.githubusercontent.com/assets/5719321/5603034/a89a57e8-933f-11e4-9bcd-eb8432ef2c89.png)
-
+**Figure 3. Home Page**
 ![home cropped 719w 959h](https://cloud.githubusercontent.com/assets/5719321/6586270/a6ec6736-c74e-11e4-8a94-8e5d2b1060ed.png)
 
 Also, when you swipe up from the bottom or down from the top bottom, you will generally see top and bottom app bars appear.  In most cases, these will contain icons to jump quickly to these 5 main category pages.
@@ -114,7 +114,7 @@ _Permissions._  Unlike the above sections, this page has a standard Microsoft fo
 ### Checklist
 Start here when a disaster event occurs and you set up your triage station.  Choose the disaster event from the list known to TriageTrak.  (You may need to ask your hospital's TriageTrak admin to set up a new event.)
 
-**Figure 3. Checklist**
+**Figure 4. Checklist**
 ![checklist](https://cloud.githubusercontent.com/assets/5719321/5602934/853c2d9c-933c-11e4-85c7-ab15915c6597.png)
 
 IMPORTANT:  You will see only events visible with your role.  For instance, hospital staff can see hospital and public events.  Furthermore, at this time, the list will show ONLY events that are open for reporting from the app.  If you want to see previous events that are now closed, you must go to the TriageTrak web site.
@@ -134,7 +134,7 @@ In the first implementation, the roster will be quietly appended to the patient'
 ### New Report
 After Checklist, go to New Report, configure the first Patient ID number to use (if known), and await triage station arrivals.
 
-**Figure 4.  New Report**
+**Figure 5.  New Report**
 ![new report](https://cloud.githubusercontent.com/assets/5719321/5602901/4d6413dc-933a-11e4-97e9-e805e1b7e6bb.png)
 
 
@@ -252,14 +252,14 @@ Or leave this field blank to show all (but results may be large).
 
 Launching the search, by [Enter] or the button at the right of the entry field, returns the results. You may have no results, or results in the Outbox or All Stations groups (selectable in the subtitle).  Results for one of these groups is shown as a time, as small items that fill top-to-bottom, then wrap to the next column to the right.  If a large number, horizontal swiping may be needed to see them all.
 
-**Figure 5. Example Search Results**
+**Figure 6. Example Search Results**
 ![search results](https://cloud.githubusercontent.com/assets/5719321/5603069/92103654-9340-11e4-9a9f-a177a74071be.png)
 
 These may be sorted (using the same Sort method as with Outbox and All Stations views).  In addition, there is a Filter icon button, not found with the Outbox and All Stations views.  This brings up a flyout with quite a few filter controls.  You can adjust what the search string denotes, filter on a particular event or subset of zones, and so on.  Such changes take effect when the flyout is dismissed (tap on the main page).
 
 Tapping on a particular patient result will bring it up as a detail in flip view.  Flipping left or right horizontally will show its predecessors or successors in the list as ordered.  Use the back arrow icon to return to the results view.
 
-**Figure 6. Example Detail Record from Search Results**
+**Figure 7. Example Detail Record from Search Results**
 ![search results detail](https://cloud.githubusercontent.com/assets/5719321/5603203/0b41509e-9346-11e4-813f-cd1e02690b18.png)
 
 For a given detail [and this is recommended only when within the Outbox group at this time), tap on the photo area, or use the bottom app bar's Edit icon button, to bring up appropriate the Edit Report page.  As discussed earlier, from there the report may be deleted as well.
@@ -267,6 +267,7 @@ For a given detail [and this is recommended only when within the Outbox group at
 ### Statistics
 This provides graphical visualization of the Outbox data.  Tapping the Statistics tile will bring up a series of 7 pages, that are flipped through by horizontal swiping (or with a keyboard, left or right arrow).  We discuss them in appearance order.
 
+**Figure 8. First page of Statistics**
 ![statistics](https://cloud.githubusercontent.com/assets/5719321/6515940/48a6137a-c35c-11e4-94f1-4b048a32a44a.png)
 
 With 4 Pie Charts on a Page (percentages; also item counts shown next to keys)
