@@ -36,12 +36,17 @@ See "[[How To Get TriageTrak Credentials]]".
 ![squarecameralogo 150x150](https://cloud.githubusercontent.com/assets/5719321/5603302/f922186a-934c-11e4-8b14-2d1a0c37529c.png)
 ### Startup and "First Run" Wizard
 During startup, a splash screen will show while web service calls are made.  If this is the first time the app is run after installation, a "Welcome to TriagePic" dialog will overlay, asking you for your TriageTrak credentials and (after credentials are accepted) organization.
+**Figure 2a. Entering credentials.** During entry of password, touching the eye symbol will reveal it, and syntax feedback is provided corresponding to TriageTrak's rules.
+![startup wiz - step 1 cropped 486w 490h](https://cloud.githubusercontent.com/assets/5719321/6585809/02d1a27c-c74b-11e4-8ff5-b38c2b56b912.png)
+**Figure 2b. Selecting your hospital (or organization or facility)**
+![startup wiz - step 2 cropped 486w 490h](https://cloud.githubusercontent.com/assets/5719321/6586230/5b225144-c74e-11e4-9085-beec251efe09.png)
+
 
 **Caution.**  If TriagePic is uninstalled, all local app data is deleted.  If TriagePic is subsequently reinstalled, the first run wizard will appear again.  Be aware that:
   * Updating the app from the Store will do an uninstall+reinstall, and thus delete local app data;
-  * Of particular note, local app data at this time includes the Outbox list of patient reports sent from your device.  So this list will be empty after update or reinstall.
+  * Of particular note, local app data at this time includes the Outbox list of patient reports sent from your device.  So this list will be momentarily empty after update or reinstall.  TriagePic will then automatically re-instantiate the Outbox list from data at TriageTrak. However, this process may introduce changes.
 
-**Workaround for now:**  If you need to retain local app data, you must manually copy it BEFORE the update (or uninstall), and then copy it back AFTER the update (or reinstall).  See "[[Retaining Local Data when Updating or Uninstalling then Reinstalling]]" for details.
+**Workaround for now if you want to retain local app data UNCHANGED:** You must manually copy it BEFORE the update (or uninstall), and then copy it back AFTER the update (or reinstall).  See "[[Retaining Local Data when Updating or Uninstalling then Reinstalling]]" for details. This workaround implies that your Windows Store settings disable automatic updating.
 
 ### Main Pages and Navigation
 TriagePic can be use in landscape or portrait full-screen orientations.  It may also work adequately on some devices in partial-screen landscape modes, though testing to date has been more limited.
@@ -55,6 +60,8 @@ After starting the app, on the "Home" page, you will see 5 main tiles:
 
 **Figure 2. Home Page**
 ![home](https://cloud.githubusercontent.com/assets/5719321/5603034/a89a57e8-933f-11e4-9bcd-eb8432ef2c89.png)
+
+![home cropped 719w 959h](https://cloud.githubusercontent.com/assets/5719321/6586270/a6ec6736-c74e-11e4-8a94-8e5d2b1060ed.png)
 
 Also, when you swipe up from the bottom or down from the top bottom, you will generally see top and bottom app bars appear.  In most cases, these will contain icons to jump quickly to these 5 main category pages.
 
