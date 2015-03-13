@@ -16,6 +16,7 @@ _See also the GitHub project "Issues" for more about many of these._
 _These provisional ideas are grouped by importance and priority, with Tier 1 being highest.  However, the ordering is subject to change over time based on the needs and interests of external and internal project participants._
 
 #### Tier 1
+  * Maybe give up on "first name" "last name" distinction, go over to "given name" "family name", as API has it?
   * Checking if Patient ID is already in use, giving feedback to user.  This guards against the most common source of field problems.  {TP7}: _Provides feedback by turning report fields orange and locks some of them.  Note that web service used by TP7 to do this is deprecated, so some complications._
   * Allow correction of Patient ID during editing of already-sent record. {TP7}
   * Build out of staff roster system (limited in first release; later, may need additional web service).  {TP7}: _has roster system, but one that is more rigid and limited than TP8_.
