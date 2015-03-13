@@ -8,7 +8,7 @@ _Work towards Release 3, not yet pushed to GitHub:_
 _Work towards Release 3, pushed to GitHub March 13:_
   * Bug causing crash when loading patient report from TriageTrak with last name but no first name fixed (and name mapping generally improved).
   * 4 files in "Common" folder of TP-8.1 project moved to TP-WinStore: BasicLayoutPage.cs, NavigationHelper.cs, ObservableDictionary.cs, RelayCommand.cs. Latter 3 are 8.1 standards. BasicLayoutPage class will be replacing LayoutAwarePage class as base for app pages.
-  * BasicLayoutPage in TP-WinStore further revised to use simplified method of visual state determination, instead of more sophisticated TP-8.1 approach requiring C++ dll "Metro...".  Defined: PortraitFullScreen, LandscapeFullScreen, Filled, Half, Narrow, Snapped
+  * BasicLayoutPage in TP-WinStore further revised to use simplified method of visual state determination, instead of more sophisticated TP-8.1 approach requiring C++ dll "Metro...".  Defined: FullScreenPortrait, FullScreenLandscape, Filled, Half, Narrow, Snapped
   * Work started on HomeItemPage to use BasicLayoutPage
 
 ## February, 2015
