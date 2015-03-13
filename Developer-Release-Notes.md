@@ -1,8 +1,18 @@
 TriagePic-WinStore has been developed mainly by Glenn Pearson, a contract software developer working at NLM.  Glenn retired in January, 2014, but is still building this project part-time since then. The Notes below should be read in that context.  Additional credits and definitions of acronyms are given at the bottom.
 
-## February, 2015
-_Work on Release 3, not yet pushed to GitHub:_
+## March, 2015
+_Work towards Release 3, not yet pushed to GitHub:_
+  * Complete HomeItemPage visual state work.
+  * Change manifest to allow 320px size (= visual state "Snapped").
+
+_Work towards Release 3, pushed to GitHub March 13:_
   * Bug causing crash when loading patient report from TriageTrak with last name but no first name fixed (and name mapping generally improved).
+  * 4 files in "Common" folder of TP-8.1 project moved to TP-WinStore: BasicLayoutPage.cs, NavigationHelper.cs, ObservableDictionary.cs, RelayCommand.cs. Latter 3 are 8.1 standards. BasicLayoutPage class will be replacing LayoutAwarePage class as base for app pages.
+  * BasicLayoutPage in TP-WinStore further revised to use simplified method of visual state determination, instead of more sophisticated TP-8.1 approach requiring C++ dll "Metro...".  Defined: PortraitFullScreen, LandscapeFullScreen, Filled, Half, Narrow, Snapped
+  * Work started on HomeItemPage to use BasicLayoutPage
+
+## February, 2015
+(First item of March 13 push described above was done in February)
 
 _Release 2, pushed to GitHub on Feb 21, submitted to Store Feb 25, accepted Feb 27:_
   * PLUS v33 calls converted to v34 and tested.
