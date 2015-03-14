@@ -2,8 +2,9 @@ TriagePic-WinStore has been developed mainly by Glenn Pearson, a contract softwa
 
 ## March, 2015
 _Work towards Release 3, not yet pushed to GitHub:_
-  * Complete HomeItemPage visual state work.
+  * Completed visual state update (merge with TP-8.1 project) for: HomeItemPage, NewReportPage (Does not include layout optimization for partial-width screens).
   * Change manifest to allow 320px size (= visual state "Snapped").
+  * Fixed bug: if server down, locally cached values of zone choices weren't being propagated, causing problem for NewReportPage.
 
 _Work towards Release 3, pushed to GitHub March 13:_
   * Bug causing crash when loading patient report from TriageTrak with last name but no first name fixed (and name mapping generally improved).
