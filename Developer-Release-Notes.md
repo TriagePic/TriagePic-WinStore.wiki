@@ -2,8 +2,9 @@ TriagePic-WinStore has been developed mainly by Glenn Pearson, a contract softwa
 
 ## March, 2015
 _Work towards Release 3, not yet pushed to GitHub:_
-  * Completed visual state update (merge with TP-8.1 project) for: HomeItemPage, NewReportPage (Does not include layout optimization for partial-width screens).
+  * Completed visual state update (merge with TP-8.1 project) for: HomeItemPage, NewReportPage, ViewEditReportPage, WebcamPage. (Does not include layout optimization for partial-width screens).
   * Change manifest to allow 320px size (= visual state "Snapped").
+  * Fixed bugs in View Edit Report, Checklist when resized (due to obsolete names for target controls during visual state change)
   * Fixed bug: if server down, locally cached values of zone choices weren't being propagated, causing problem for NewReportPage.
 
 _Work towards Release 3, pushed to GitHub March 13:_
