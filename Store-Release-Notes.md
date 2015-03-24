@@ -6,7 +6,7 @@ _This page is an archive of information that appears under Details/Notes in the 
 This upgrade is required, fixing potentially fatal bugs in:
   * Edit Report and Checklist pages when resized.
   * New Report page, if TriageTrak server is down.
-  * "All Stations" page, if reports include patients with first name and no last name.
+  * "All Stations" page, if reports include any patients with last name and no first name entered.
 
 ##Release 2, February 2015
 This upgrade is required. It uses the latest version of TriageTrak's API (PLUS v34), which offers improved search-query flexibilities. Support for PLUS v33 used by Release 1 will end very soon.  Release 2 (aka version 3.2) also:
