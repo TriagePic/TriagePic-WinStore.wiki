@@ -5,7 +5,7 @@ _Work towards Release 4, not yet pushed to GitHub:_
   * Completed visual state update (merge with TP-8.1 project) for: HomeItemPage, NewReportPage, ViewEditReportPage, WebcamPage. (Does not include layout optimization for partial-width screens).
   * Change manifest to allow 320px size (= visual state "Snapped").
 
-_Release 3, pushed to GitHub March 24:_
+_Release 3, pushed to GitHub and submitted to Store March 24:_
   * Includes items mentioned under March 13 push, except changes to HomeItemPage; latter is reverted to Release 2 content (and changes are postponed to Release 4).
   * Fixed bugs in View Edit Report, Checklist when resized (due to obsolete names for target controls during visual state change)
   * Fixed bug: if server down, locally cached values of zone choices weren't being propagated, causing problem for NewReportPage.
