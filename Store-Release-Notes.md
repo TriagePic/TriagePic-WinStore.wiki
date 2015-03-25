@@ -2,7 +2,7 @@ _This page is an archive of information that appears under Details/Notes in the 
 
 ##Release 4 (Planned)
 
-##Release 3 (In Progress)
+##Release 3, March 2015
 This upgrade is required, fixing potentially fatal bugs:
   * In Edit Report and Checklist pages when resized.
   * In New Report page, if TriageTrak server is down.
