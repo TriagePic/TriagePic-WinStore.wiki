@@ -4,7 +4,7 @@ Welcome to the TriagePic-WinStore Wiki!
 ![widetriagepiclogo 310x150](https://cloud.githubusercontent.com/assets/5719321/5965062/0f45a420-a7c7-11e4-9f91-bf4f0c6c9dd5.png)
 
 ### Latest Release in Windows Store
-  * Release 2, February 26, 2015.  Software version 3.2
+  * Release 3, March, 2015.  Software version 3.3
   * [App Listing in Windows Store](http://apps.microsoft.com/windows/app/triagepic/1043b4f8-ea54-41e2-9361-7dc1aa9ed847)
 
 ### Overview for Everyone
