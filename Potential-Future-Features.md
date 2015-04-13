@@ -11,6 +11,7 @@ _See also the GitHub project "Issues" for more about many of these._
     * sort/filter functionality.
     * functions that map search web service results to TP8 structures.
     * Example minor problem: card lower boundary too tight, "Gray" reads as "Grav" because descender clipped.
+  * Bug: when reports are fetched into All Stations, if their mass-casualty IDs have a prefix from an organization other than app's current organization, the latter is prepended, ending up with two prefixes.
 
 ### Ideas for Feature Improvements in Subsequent Releases
 _These provisional ideas are grouped by importance and priority, with Tier 1 being highest.  However, the ordering is subject to change over time based on the needs and interests of external and internal project participants._
