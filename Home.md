@@ -55,8 +55,8 @@ NLM provides broadly-similar versions of no-cost TriagePic for Windows 7 and oth
 For the NLM-provided App in the Microsoft Windows Store, [“Standard Application License Terms” for the Store](https://appdev.microsoft.com/StorePortals/en-us/ADA/ViewAppDeveloperAgreement) apply.
 Source code in the repository here is [open-source licensed](https://github.com/TriagePic/TriagePic-WinStore/blob/master/LICENSE.md)
 
-#### Details - Recommended Hardware
-This app has not been tested on ARM devices.  External USB or Bluetooth barcode readers may work with this app but have not yet been tested.
+#### Details - Recommended Hardware (revised statement below will be released with Release 4)
+This app has not been tested on ARM devices (i.e., RT) at NLM, but a field tester with a Surface Pro 2 used it to report successful.  External USB or Bluetooth barcode readers may work with this app but have not yet been tested.
 
 ### More Info for Everyone
   * Support Contact Info: [[Contacts]]
@@ -85,7 +85,7 @@ The code was first developed under Windows 8.0 on Intel devices, and conversion 
 * The original fork, called "TriagePic-WinStore", which started as a "minimal port to 8.1".  This works and is the source of the Store releases, but (as of Release 2) still has compile-time warnings about deprecated functionality.
 * The alternative fork, called "TriagePic-8.1", which can be considered as "experimental maximal port to 8.1" (but is not fully working, particularly split screens).  It tries to handle partial-screen landscape mode better.  Some capabilities from this have been copied over to TriagePic-WinStore, a process expected to continue.
 
-At this time, it is not planned to test or certify for ARM devices.
+At this time, it is not planned to test or certify for ARM devices at NLM. However, a field tester with a Surface Pro 2 tablet was able to successfully send in a patient report.
 
 TriagePic is not a standalone product, although it can be used in offline mode.  To be useful, it must report using "PLUS" custom web services to an instance of NLM's "TriageTrak".  By default, the code reports to the demonstration instance https://triagetrak.nlm.nih.gov.  The TriagePic user will need "hospital staff" (or, if your own instance, "hospital administrator") credentials at TriageTrak in order to report there.
 
