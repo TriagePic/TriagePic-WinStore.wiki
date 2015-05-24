@@ -6,7 +6,10 @@ _Work towards Release 4 [as of May 20], not yet pushed to GitHub:_
   * Completed transfer and adaptation of needed features from deprecated base LayoutAwarePage.cs to my base BasicLayoutPage.cs, particularly those features needed to support "logical view" split screen layouts.
   * Completed visual state & load/save updates (from scratch, not from failed attempt in TP-8.1 project) for remaining cases: SplitPage, SearchResultsPage, ItemDetailFlipViewPage.
   * Dropped LayoutAwarePage.cs, and replaced with BasicLayoutPage in remaining pages that had used it: SortNonFlyout, FilterNonFlyout, ChartsFlipPage.
-  * Still to do: layout optimizations for partial-width screens.
+  * Some improvements to layout for landscape partial-width screens on large display:
+    * Checklist page, for narrow & snapped sizes: fixed back button margins & alignment; adjusted width of main box to avoid right-side clipping of event viewer (& roster box).
+    * New Report & ViewEditReport: Built out "Half" state. Now has narrower gird margins, tighter line of PatientID & +/- buttons, and smaller image-box (same as Snapped state; still some minor clipping though at some widths). Fixed code for "Half" to set image-box source, and to change zone control width (as in "Filled" state).
+  * Still to do: other pages; layout optimizations for partial-width screens on tablet-sized screens.
 
 ## March, 2015
 _Work towards Release 4, not yet pushed to GitHub:_
