@@ -1,11 +1,12 @@
 TriagePic-WinStore has been developed mainly by Glenn Pearson, a contract software developer working at NLM.  Glenn retired in January, 2014, but is still building this project part-time since then. The Notes below should be read in that context.  Additional credits and definitions of acronyms are given at the bottom.
+
 ## June, 2015
 _More work towards Release 4, not yet pushed to GitHub:_
-
+  * Every couple of seconds, TP8 pings TT, to update the TP8 green/yellow/red connectivity indicator. It sends device info when it does so, which gets added to the TT log file. Added more info so that its clearer to the TT admin which device/app/platform is doing the pinging.
 
 ## May, 2015
 _Work towards Release 4 [as of May 20], not yet pushed to GitHub:_
-  * Rename "StandardStyles.xaml" (reflecting original MS name before massive surgery, and now misleading) to "SharedStyles.xaml". This has layout template styles that are shared among page classes.
+  * Renamed "StandardStyles.xaml" (reflecting original MS name before massive surgery, and now misleading) to "SharedStyles.xaml". This has layout template styles that are shared among page classes.
   * Completed transfer and adaptation of needed features from deprecated base LayoutAwarePage.cs to my base BasicLayoutPage.cs, particularly those features needed to support "logical view" split screen layouts.
   * Completed visual state & load/save updates (from scratch, not from failed attempt in TP-8.1 project) for remaining cases: SplitPage, SearchResultsPage, ItemDetailFlipViewPage.
   * Dropped LayoutAwarePage.cs, and replaced with BasicLayoutPage in remaining pages that had used it: SortNonFlyout, FilterNonFlyout, ChartsFlipPage.
