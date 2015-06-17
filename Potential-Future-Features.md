@@ -29,6 +29,7 @@ _These provisional ideas are grouped by importance and priority, with Tier 1 bei
   * Add Help button in app, with link to browser-based help here on github.  Is there full-text search available for github content?
 
 #### Tier 2
+  * For split screens, the Sort flyout (using an iPopup control) didn't appear for partial-width landscape. As a workaround, these now use the non-flyout version first developed for Snapped size. Drawback: app background content is made black, and dispatch of Sort pane is only by its back button, not tap on app background.  Suggestion: experiment by replacing iPopup with newer Win8.1 flyout controls (maybe change to menu style for Sort). Also applies to Filter.
   * Further improvements to first-time startup "wizard", e.g.: add event-chooser.  (This was dropped earlier because of problems, similar to problems with event-chooser on Checklist page.  But June fix to data lists behind Checklist event chooser probably also solved the wizard problem too.) {TP7}
   * All Stations fetch/search - remove 250-report limits on fetch (requires more elaborate memory management) {TP7}
   * Similarly, revisited Outbox fetch, that concatenates events and so can exceed 250 reports.
