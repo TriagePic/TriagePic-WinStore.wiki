@@ -3,6 +3,8 @@ TriagePic-WinStore has been developed mainly by Glenn Pearson, a contract softwa
 ## June, 2015
 _More work towards Release 4, not yet pushed to GitHub:_
   * Every couple of seconds, TP8 pings TT, to update the TP8 green/yellow/red connectivity indicator. It sends device info when it does so, which gets added to the TT log file. Added more info so that its clearer to the TT admin which device/app/platform is doing the pinging.
+  * Layout of controls for split screen pages (e.g., All Stations) were adjusted for partial-width landscape visual states.[in progress]
+  * For split screens, the Sort flyout (using an iPopup control) doesn't appear for partial-width landscape. As a workaround, these now use the non-flyout version first developed for Snapped size. Drawback: app background content is made black, and dispatch of Sort pane is only by its back button, not tap on app background.
 
 ## May, 2015
 _Work towards Release 4 [as of May 20], not yet pushed to GitHub:_
