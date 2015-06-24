@@ -59,22 +59,23 @@ Many of these come in "Flyout" and "NonFlyout" flavors.  The content is meant to
   * ZoneCheckBox.  Similar to ZoneButton, but used in Filter.
 
 ## UI Visual States
+
 XAML works with a visual state manager, to allow layouts to adapt to available app real estate, a process known as "responsive design". The original 3.0 version of the app supported the four Windows 8.0 visual states:
-    * "FullScreenPortrait"
-    * "FullScreenLandscape"
-    * "Snapped" (landscape 320 pixels wide)
-    * "Filled" (landscape with remainder if another app is snapped)
+  * "FullScreenPortrait"
+  * "FullScreenLandscape"
+  * "Snapped" (landscape 320 pixels wide)
+  * "Filled" (landscape with remainder if another app is snapped)
 
 In addition, within SplitPage (i.e., Outbox, All Stations), two "logical" visual states were defined.  These were used when both the casualty person list and a selected record were presented side-by-side, rather than on separate pages.  The two states represented either a loose or tight layout of those two columns.
 
 During the move to Windows 8.1, it was decided to continue with the app-wide categorization of visual state (rather than categorize each screen independently), but with more categories. It was also decided to continue supporting 320 pixels as the minimum width, rather than 500. By TriagePic version 3.4, the categories (whose names can't start with a digit) are:
-    * "vs320Wide" (previously "Snapped")
-    * "vs321To500Wide" (narrow)
-    * "vs501To672Wide" (roughly half on a small screen)
-    * "vs673To1025Wide" (roughly filled on a small screen)
-    * "vs1026To1365Wide" (wide)
-    * "Over1365Wide" (wider)
-    * "FullScreenLandscape" and "FullScreenPortrait" (as before)
+  * "vs320Wide" (previously "Snapped")
+  * "vs321To500Wide" (narrow)
+  * "vs501To672Wide" (roughly half on a small screen)
+  * "vs673To1025Wide" (roughly filled on a small screen)
+  * "vs1026To1365Wide" (wide)
+  * "Over1365Wide" (wider)
+  * "FullScreenLandscape" and "FullScreenPortrait" (as before)
 
 plus for SplitPage renamed logical states TwoColumnsLoose and TwoColumnsTight
 
