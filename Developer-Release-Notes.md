@@ -3,20 +3,28 @@ TriagePic-WinStore has been developed mainly by Glenn Pearson, a contract softwa
 ## June, 2015
 _More work towards Release 4, not yet pushed to GitHub:_
   * Every couple of seconds, TP8 pings TT, to update the TP8 green/yellow/red connectivity indicator. It sends device info when it does so, which gets added to the TT log file. Added more info so that its clearer to the TT admin which device/app/platform is doing the pinging.
-  * Throughout the app, visual states are renamed and more numerous, to now support partial-width landscape modes. (See developer code page for more).
+  * Throughout the app, visual states are renamed and more numerous, to now support partial-width landscape modes. (See "Overview of Code Structure/UI Visual States" for details.)
   * When viewing Outbox, All Stations, or search results pages, and running a debug build, the current visual state will be shown in tiny font at the top screen edge.
   * For the New and Edit Report pages, when in portrait or narrow-landscape mode, the connectivity indicator, queue count, and sending messages had not been implemented. Fixed, with layout tweaks. Also fixed for narrow-landscape, which uses zone combo control: Send button not getting enabled.
   * Layout of controls for split screen pages (i.e., Outbox, All Stations) were adjusted for partial-width landscape visual states.  In particular, visible changes are:
-    * For the back navigation button, the MS-provided small version is used when appropriate;
+    * for the back navigation button, the MS-provided small version is used when appropriate;
     * a new smaller Sort button (somewhat faked) is used when appropriate.
     * the sort button is now always in the list column, not in the details column;
     * page title and sort description are shortened to fit when appropriate;
   * ... and internal changes are:
     * Button and Textblock "Styles" specific for SplitPage were devised or redone.
-    * Within SplitPage, logical visual states (used when the app is wide enought to show both casualty list and selected casualty record together) are renamed (to "TwoColumnsTight" and "TwoColumnsLoose") and shown in tiny font at top when in debug mode.
+    * renamed logical visual states (used when the app is wide enough to show both casualty list and selected casualty record together) are shown in tiny font at top when in debug mode.
   * For split screens, the Sort flyout (using an iPopup control) didn't appear for partial-width landscape. As a workaround, these now use the non-flyout version first developed for Snapped size. Drawback: app background content is made black, and dispatch of Sort pane is only by its back button, not tap on app background.
   * Also, sort choices that were never made functional (by reporting station; by People Locator Status) are no longer visible in the sort picker.
-  * The search results page was also adjusted for partial-width landscape mode.  [MORE]
+  * The search results page was also adjusted for partial-width landscape mode. Visible changes are:
+    * for the small version of the back navigation button is used when appropriate;
+    * new smaller Sort and Filter buttons (somewhat faked) are used when appropriate;
+    * "TriagePic" page title is resized, or dropped entirely, as need be;
+    * the sort description is shortened when appropriate;
+    * event, organization, sort, and filter descriptions are resized to fit when appropriate;
+  * ... and internal changes are:
+    * Button and Textblock "Styles" specific for SearchResultPage were devised or redone.
+  * A bug in narrow landscape mode, with the thumbnail list not responding to tapping a specific casualty, was fixed.
 
 ## May, 2015
 _Work towards Release 4 [as of May 20], not yet pushed to GitHub:_
