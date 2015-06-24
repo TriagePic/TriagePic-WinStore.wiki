@@ -3,23 +3,32 @@ TriagePic-WinStore has been developed mainly by Glenn Pearson, a contract softwa
 ## June, 2015
 _More work towards Release 4, not yet pushed to GitHub:_
   * Every couple of seconds, TP8 pings TT, to update the TP8 green/yellow/red connectivity indicator. It sends device info when it does so, which gets added to the TT log file. Added more info so that its clearer to the TT admin which device/app/platform is doing the pinging.
+  * Throughout the app, visual states are more numerous, to now support partial-width landscape modes, and given less-misleading internal names:
+    * "vs320Wide" (previously "Snapped")
+    * "vs321To500Wide" (narrow)
+    * "vs501To672Wide" (typically or roughly half)
+    * "vs673To1025Wide" (filled)
+    * "vs1026To1365Wide" (wide)
+    * "Over1365Wide" (wider)
+    * "FullScreenLandscape" and "FullScreenPortrait" (as before)
+  * When viewing Outbox, All Stations, or search results pages, and running a debug build, the current visual state will be shown in tiny font at the top screen edge.
   * For the New and Edit Report pages, when in portrait or narrow-landscape mode, the connectivity indicator, queue count, and sending messages had not been implemented. Fixed, with layout tweaks. Also fixed for narrow-landscape, which uses zone combo control: Send button not getting enabled.
-  * Layout of controls for split screen pages (e.g., All Stations) were adjusted for partial-width landscape visual states.  In particular, visible changes are:
+  * Layout of controls for split screen pages (i.e., Outbox, All Stations) were adjusted for partial-width landscape visual states.  In particular, visible changes are:
     * For the back navigation button, the MS-provided small version is used when appropriate;
     * a new smaller Sort button (somewhat faked) is used when appropriate.
     * the sort button is now always in the list column, not in the details column;
     * page title and sort description are shortened to fit when appropriate;
   * ... and internal changes are:
     * Button and Textblock "Styles" specific for SplitPage were devised or redone.
-    * Throughout the app, visual states are more numerous and given more meaningful names;
-    * Within SplitPage, logical visual states are likewise renamed.
+    * Within SplitPage, logical visual states (used when the app is wide enought to show both casualty list and selected casualty record together) are renamed (to "TwoColumnsTight" and "TwoColumnsLoose") and shown in tiny font at top when in debug mode.
   * For split screens, the Sort flyout (using an iPopup control) didn't appear for partial-width landscape. As a workaround, these now use the non-flyout version first developed for Snapped size. Drawback: app background content is made black, and dispatch of Sort pane is only by its back button, not tap on app background.
   * Also, sort choices that were never made functional (by reporting station; by People Locator Status) are no longer visible in the sort picker.
+  * The search results page was also adjusted for partial-width landscape mode.  [MORE]
 
 ## May, 2015
 _Work towards Release 4 [as of May 20], not yet pushed to GitHub:_
   * Renamed "StandardStyles.xaml" (reflecting original MS name before massive surgery, and now misleading) to "SharedStyles.xaml". This has layout template styles that are shared among page classes.
-  * Completed transfer and adaptation of needed features from deprecated base LayoutAwarePage.cs to my base BasicLayoutPage.cs, particularly those features needed to support "logical view" split screen layouts.
+  * Completed transfer and adaptation of needed features fromtideprecated base LayoutAwarePage.cs to my base BasicLayoutPage.cs, particularly those features needed to support "logical view" split screen layouts.
   * Completed visual state & load/save updates (from scratch, not from failed attempt in TP-8.1 project) for remaining cases: SplitPage, SearchResultsPage, ItemDetailFlipViewPage.
   * Dropped LayoutAwarePage.cs, and replaced with BasicLayoutPage in remaining pages that had used it: SortNonFlyout, FilterNonFlyout, ChartsFlipPage.
   * Some improvements to layout for landscape partial-width screens on large display:
