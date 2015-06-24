@@ -3,14 +3,7 @@ TriagePic-WinStore has been developed mainly by Glenn Pearson, a contract softwa
 ## June, 2015
 _More work towards Release 4, not yet pushed to GitHub:_
   * Every couple of seconds, TP8 pings TT, to update the TP8 green/yellow/red connectivity indicator. It sends device info when it does so, which gets added to the TT log file. Added more info so that its clearer to the TT admin which device/app/platform is doing the pinging.
-  * Throughout the app, visual states are more numerous, to now support partial-width landscape modes, and given less-misleading internal names:
-    * "vs320Wide" (previously "Snapped")
-    * "vs321To500Wide" (narrow)
-    * "vs501To672Wide" (typically or roughly half)
-    * "vs673To1025Wide" (filled)
-    * "vs1026To1365Wide" (wide)
-    * "Over1365Wide" (wider)
-    * "FullScreenLandscape" and "FullScreenPortrait" (as before)
+  * Throughout the app, visual states are renamed and more numerous, to now support partial-width landscape modes. (See developer code page for more).
   * When viewing Outbox, All Stations, or search results pages, and running a debug build, the current visual state will be shown in tiny font at the top screen edge.
   * For the New and Edit Report pages, when in portrait or narrow-landscape mode, the connectivity indicator, queue count, and sending messages had not been implemented. Fixed, with layout tweaks. Also fixed for narrow-landscape, which uses zone combo control: Send button not getting enabled.
   * Layout of controls for split screen pages (i.e., Outbox, All Stations) were adjusted for partial-width landscape visual states.  In particular, visible changes are:
