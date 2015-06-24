@@ -1,7 +1,7 @@
 Each user-interface page in a WinStore app is represented as a XAML (.xaml) and  corresponding C# (.cs) file.  These together define an object class for each page and its layout.  The XAML is mostly but not exclusively about layout; the C# is mostly but not exclusively about behavior.
 
-Suggested reading for new WinStore developers:
-  * Charles Petzold, "Programming Windows, Sixth Edition", Microsoft Press
+Suggested reference for new WinStore developers:
+  * Charles Petzold, "Programming Windows, Sixth Edition" (or later), Microsoft Press
 
 ## During Startup
   * Splash screen defined by manifest.
@@ -22,9 +22,9 @@ Suggested reading for new WinStore developers:
 
   * "ChecklistPage".   A simple page to choose which disaster event to report to, and a file picker to associate people with triage station roles.
 
-  * "NewReportPage".  The workhorse page for new patient reports.  The most tuned in terms of layouts for landscape, portrait, and snapped modes.
+  * "NewReportPage".  The workhorse page for new patient reports, with layouts tuned for portrait and various landscape modes.
 
-  * "SplitPage".  Used to display Outbox and All Stations results.  In landscape mode, there is vertically scrollable list to the left, with selected item details shown at right.  In portrait mode, these are 2 different pages.
+  * "SplitPage".  Used to display Outbox and All Stations results.  In full-screen or less-narrow landscape modes, there is vertically scrollable list to the left, with selected item details shown at right.  In portrait mode or narrow landscape modes, these are 2 different pages.
 
   * "ChartsFlipPage".  Invoked by the "Statistics" tile on the home page.  Can be flipped left/right to show 7 different pages, each of which has either 4 or 1 chart.
 
