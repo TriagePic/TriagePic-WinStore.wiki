@@ -30,13 +30,14 @@ _More work towards Release 4, not yet pushed to GitHub:_
 ## May, 2015
 _Work towards Release 4 [as of May 20], not yet pushed to GitHub:_
   * Renamed "StandardStyles.xaml" (reflecting original MS name before massive surgery, and now misleading) to "SharedStyles.xaml". This has layout template styles that are shared among page classes.
-  * Completed transfer and adaptation of needed features fromtideprecated base LayoutAwarePage.cs to my base BasicLayoutPage.cs, particularly those features needed to support "logical view" split screen layouts.
+  * Completed transfer and adaptation of needed features from the deprecated base LayoutAwarePage.cs to my base BasicLayoutPage.cs, particularly those features needed to support "logical view" split screen layouts.
   * Completed visual state & load/save updates (from scratch, not from failed attempt in TP-8.1 project) for remaining cases: SplitPage, SearchResultsPage, ItemDetailFlipViewPage.
   * Dropped LayoutAwarePage.cs, and replaced with BasicLayoutPage in remaining pages that had used it: SortNonFlyout, FilterNonFlyout, ChartsFlipPage.
   * Some improvements to layout for landscape partial-width screens on large display:
     * Checklist page, for narrow & snapped sizes: fixed back button margins & alignment; adjusted width of main box to avoid right-side clipping of event viewer (& roster box).
-    * New Report & ViewEditReport: Built out "Half" state. Now has narrower gird margins, tighter line of PatientID & +/- buttons, and smaller image-box (same as Snapped state; still some minor clipping though at some widths). Fixed code for "Half" to set image-box source, and to change zone control width (as in "Filled" state).
+    * New Report & ViewEditReport: Built out "Half" state. Now has narrower gird margins, tighter line of PatientID & +/- buttons, and smaller image-box (same as Snapped state; still some minor clipping though at some widths). Fixed code for "Half" to set image-box source, and to change zone control width (as in "Filled" state). [Note that these visual state names will be further changed in June.]
   * Still to do: other pages; layout optimizations for partial-width screens on tablet-sized screens.
+  * In summary, conversion to 8.1 is well in hand, incorporating NavigationHelper, and removing remaining deprecated screen-mode code.  Useful work done in "TP8-Win8.1" fork is now integrated into "TP8-WinStore"P.  Some aspects that were problematic in TP8-Win8.1 are either dropped (e.g., use of a dll to determine screen half-point) or will be revisited in June (e.g., split screen pages).
 
 ## March, 2015
 _Work towards Release 4, not yet pushed to GitHub:_
