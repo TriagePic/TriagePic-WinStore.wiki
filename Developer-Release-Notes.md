@@ -26,6 +26,8 @@ _More work towards Release 4, not yet pushed to GitHub:_
     * Button and Textblock "Styles" specific for SearchResultPage were devised or redone.
   * A bug in narrow landscape mode, with the thumbnail list not responding to tapping a specific casualty, was fixed.
   * A bug on startup due to a stale token being used for web services was fixed. If the server rejects the token, a new one is now sought using saved credentials; if that request is rejected, the startup wizard will solicit new credentials. (Note that this fix affects only app startup, not conjectural token expiration during prolonged app sessions... which would be more difficult to handle.)
+  * In summary, conversion to 8.1 is complete. Release 3.4 will offer reasonable layouts for average- and large- size tablets and screens, in portrait and variable-landscape modes.
+  * The "TP8-8.1" project is marked as "OBSOLETE".
 
 ## May, 2015
 _Work towards Release 4 [as of May 20], not yet pushed to GitHub:_
