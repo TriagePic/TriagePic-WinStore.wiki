@@ -3,7 +3,6 @@
 ### High-Priority - Features Ideally Planned for Next Release or Two
 _See also the GitHub project "Issues" for more about many of these._
   * After patient report "delete", need to make another report selection in Outbox & All Stations list. {TP7}
-  * Every couple of seconds, TP8 pings TT, to update the TP8 green/yellow/red connectivity indicator. It sends device info when it does so, which gets added to the TT log file. Add more info so that its clearer to the TT admin which device/app/platform is doing the pinging.
   * Last part of conversion to 8.1:  Incorporate NavigationHelper, remove remaining deprecated screen-mode code.  Most of this sort of work done in "TP8-Win8.1" fork, not yet integrated into TP8-WinStore.  Some aspects (e.g. split pages, use of dll to determine screen half-point) was problematic in latter, so revisit.
   * Develop/refine and test layouts for narrow modes (wider than 8.0-style "snapped"), half mode, and various resolutions of portrait and landscape modes.  After completion of feature merge from TP-Win8.1, remove latter project.  Example problems (in portrait mode 10.6" 1366x768 rez):
     * In Report, Send button is clipped at page bottom.
@@ -52,12 +51,13 @@ _These provisional ideas are grouped by importance and priority, with Tier 1 bei
   * Internally, it would be desirable to refactor NewReport and ViewEditReport to use a common base page class, and with more consistent treatment of the patient data objects they manipulate.
 
 #### Tier 3
+  * If no disaster event was earlier selected, order events shown in list not just by newest, but by proximity to user (using GPS) within some radius, then newest outside that radius.
   * Support bar-coding of Patient ID (including its prefix)
     * Implement software barcode scanning. {TP7}: _has "hidden" experimental version_.
     * Extend to "double barcode" used by some patient tracking systems & state drivers licenses (may require 
 licensing). [not in TP7]
   * Allow creating & saving "draft" reports, like ReUnite? [not in TP7]
-  * Support multiple photo {TP7}
+  * Support multiple photos {TP7}
   * Possibly make stats layout that works within narrow mode (instead of asking user to enlarge).  (Charting library has known problems if you try to make chart too small.)
   * Improve stats charts, probably replace arrival line charts with vertical bar charts
   * As another stat page, possibly show report counts as a table as in {TP7}, i.e., not just as decorations on bar charts.
