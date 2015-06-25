@@ -27,7 +27,7 @@ _More work towards Release 4, not yet pushed to GitHub:_
   * A bug in narrow landscape mode, with the thumbnail list not responding to tapping a specific casualty, was fixed.
   * A bug on startup due to a stale token being used for web services was fixed. If the server rejects the token, a new one is now sought using saved credentials; if that request is rejected, the startup wizard will solicit new credentials. (Note that this fix affects only app startup, not conjectural token expiration during prolonged app sessions... which would be more difficult to handle.)
   * In summary, conversion to 8.1 is complete. Release 3.4 will offer reasonable layouts for average- and large- size tablets and screens, in portrait and variable-landscape modes.
-  * The "TP8-8.1" project is marked as "OBSOLETE".
+  * The "TriagePic-Win8.1" project is marked as "OBSOLETE".
 
 ## May, 2015
 _Work towards Release 4 [as of May 20], not yet pushed to GitHub:_
@@ -39,7 +39,7 @@ _Work towards Release 4 [as of May 20], not yet pushed to GitHub:_
     * Checklist page, for narrow & snapped sizes: fixed back button margins & alignment; adjusted width of main box to avoid right-side clipping of event viewer (& roster box).
     * New Report & ViewEditReport: Built out "Half" state. Now has narrower gird margins, tighter line of PatientID & +/- buttons, and smaller image-box (same as Snapped state; still some minor clipping though at some widths). Fixed code for "Half" to set image-box source, and to change zone control width (as in "Filled" state). [Note that these visual state names will be further changed in June.]
   * Still to do: other pages; layout optimizations for partial-width screens on tablet-sized screens.
-  * In summary, conversion to 8.1 is well in hand, incorporating NavigationHelper, and removing remaining deprecated screen-mode code.  Useful work done in "TP8-Win8.1" fork is now integrated into "TP8-WinStore"P.  Some aspects that were problematic in TP8-Win8.1 are either dropped (e.g., use of a dll to determine screen half-point) or will be revisited in June (e.g., split screen pages).
+  * In summary, conversion to 8.1 is well in hand, incorporating NavigationHelper, and removing remaining deprecated screen-mode code.  Useful work done in the "TriagePic-Win8.1" fork is now integrated into "TriagePic-WinStore".  Some aspects that were problematic in TriagePic-Win8.1 are either dropped (e.g., use of a dll to determine screen half-point... we now just use pixel ranges) or will be revisited in June (e.g., split screen pages).
 
 ## March, 2015
 _Work towards Release 4, not yet pushed to GitHub:_
