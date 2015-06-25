@@ -3,7 +3,6 @@
 ### High-Priority - Features Ideally Planned for Next Release or Two
 _See also the GitHub project "Issues" for more about many of these._
   * After patient report "delete", need to make another report selection in Outbox & All Stations list. {TP7}
-  * Last part of conversion to 8.1:  Incorporate NavigationHelper, remove remaining deprecated screen-mode code.  Most of this sort of work done in "TP8-Win8.1" fork, not yet integrated into TP8-WinStore.  Some aspects (e.g. split pages, use of dll to determine screen half-point) was problematic in latter, so revisit.
   * Develop/refine and test layouts for narrow modes (wider than 8.0-style "snapped"), half mode, and various resolutions of portrait and landscape modes.  After completion of feature merge from TP-Win8.1, remove latter project.  Example problems (in portrait mode 10.6" 1366x768 rez):
     * In Report, Send button is clipped at page bottom.
     * In Statistics, line charts have too-large margins, headline clipped, too-narrow, too-tall.
