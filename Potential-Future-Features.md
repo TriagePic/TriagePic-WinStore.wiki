@@ -3,9 +3,11 @@
 ### High-Priority - Features Ideally Planned for Next Release or Two
 _See also the GitHub project "Issues" for more about many of these._
   * After patient report "delete", need to make another report selection in Outbox & All Stations list. {TP7}
-  * Develop/refine and test layouts for narrow modes (wider than 8.0-style "snapped"), half mode, and various resolutions of portrait and landscape modes.  After completion of feature merge from TP-Win8.1, remove latter project.  Example problems (in portrait mode 10.6" 1366x768 rez):
-    * In Report, Send button is clipped at page bottom.
-    * In Statistics, line charts have too-large margins, headline clipped, too-narrow, too-tall.
+  * Test & refine layouts for smaller tablets, lower-than-average resolutions.
+  * Statistics needs more work. For landscape partial width modes, only works well with larger widths. The line charts in particular are problems:
+    * The horizontal axis needs to be constrained to integer days, instead of auto-expanding to hourly (with unuseful labeling).
+    * bug in algorithm or drawing: from rightmost data point at 1 arrival, line continues right at "1", instead of going to zero arrivals.
+    * Still a bit too tall in portrait mode/10.6"/1366x768 rez.
   * Further testing of Search (& its changed web service).  Are further adjustments needed to the following?
     * sort/filter functionality.
     * functions that map search web service results to TP8 structures.
