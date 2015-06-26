@@ -5,13 +5,11 @@ _See also the GitHub project "Issues" for more about many of these._
   * After patient report "delete", need to make another report selection in Outbox & All Stations list. {TP7}
   * Test & refine layouts for smaller tablets, lower-than-average resolutions.
   * Statistics needs more work. For landscape partial width modes, only works well with larger widths. The line charts in particular are problems:
-    * The horizontal axis needs to be constrained to integer days, instead of auto-expanding to hourly (with unuseful labeling).
-    * bug in algorithm or drawing: from rightmost data point at 1 arrival, line continues right at "1", instead of going to zero arrivals.
+    * The horizontal axis has been mostly constrained to integer days, instead of auto-expanding to hourly (with unuseful labeling), by padding with days before and after. But not yet handling changes to visual state, to recalculate padding and redisplay.
     * Still a bit too tall in portrait mode/10.6"/1366x768 rez.
   * Further testing of Search (& its changed web service).  Are further adjustments needed to the following?
     * sort/filter functionality.
     * functions that map search web service results to TP8 structures.
-    * Example minor problem: card lower boundary too tight, "Gray" reads as "Grav" because descender clipped.
   * Bug: when reports are fetched into All Stations, if their mass-casualty IDs have a prefix from an organization other than app's current organization, the latter is prepended, ending up with two prefixes.
 
 ### Ideas for Feature Improvements in Subsequent Releases
