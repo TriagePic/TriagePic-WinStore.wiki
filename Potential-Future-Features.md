@@ -7,6 +7,9 @@ _See also the GitHub project "Issues" for more about many of these._
   * Statistics needs more work. For landscape partial width modes, only works well with larger widths. The line charts in particular are problems:
     * The horizontal axis has been mostly constrained to integer days, instead of auto-expanding to hourly (with unuseful labeling), by padding with days before and after. But not yet handling changes to visual state, to recalculate padding and redisplay.  And ad hoc padding calculation may need refinement.
     * Chart still a bit too tall in portrait mode/10.6"/1366x768 rez.
+  * The Statistics algorithms remove the UTC offset from the WhenLocalTime field of Outfield records. This is not meant to be a persistent revision, but there is evidence it unfortunately is.
+  * After a message is resent, evidently an empty record gets added to Outbox. This was crashing Statistics. The latter now has guard statements to skip such records, but investigation is needed to avoid generating such in the first place.
+  * If a message is resent (possibly multiple times), Statistics will categorize a casualty record as the datetime of last resend. This is misleading, in that the charts purport to show when the casualty arrived. Data exists in the Outbox to do the right thing, but it will take more programming.
   * Further testing of Search (& its changed web service).  Are further adjustments needed to the following?
     * sort/filter functionality.
     * functions that map search web service results to TP8 structures.
