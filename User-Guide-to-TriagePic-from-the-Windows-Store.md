@@ -51,7 +51,7 @@ During startup, a splash screen will show while web service calls are made.  If 
 **Workaround for now if you want to retain local app data UNCHANGED:** You must manually copy it BEFORE the update (or uninstall), and then copy it back AFTER the update (or reinstall).  See "[[Retaining Local Data when Updating or Uninstalling then Reinstalling]]" for details. This workaround implies that your Windows Store settings disable automatic updating.
 
 ### Main Pages and Navigation
-TriagePic can be use in landscape or portrait full-screen orientations.  It may also work adequately on some devices in partial-screen landscape modes, though testing to date has been more limited.
+TriagePic can be use in landscape or portrait full-screen orientations.  As of version 3.4, It should also work well in partial-screen landscape modes, on tablets or other screens of average-to-large size and resolution. Testing to date on small tablets or low-resolution devices has been more limited. The appearance of the app can mutate with screen mode, and so differ from representative screenshots shown below.
 
 After starting the app, on the "Home" page, you will see 5 main tiles:
 * Checklist
@@ -265,23 +265,24 @@ Tapping on a particular patient result will bring it up as a detail in flip view
 For a given detail [and this is recommended only when within the Outbox group at this time), tap on the photo area, or use the bottom app bar's Edit icon button, to bring up appropriate the Edit Report page.  As discussed earlier, from there the report may be deleted as well.
 
 ### Statistics
-This provides graphical visualization of the Outbox data.  Tapping the Statistics tile will bring up a series of 7 pages, that are flipped through by horizontal swiping (or with a keyboard, left or right arrow).  We discuss them in appearance order.
+This provides graphical visualization of the Outbox data.  Tapping the Statistics tile will bring up a series of 7 pages, that are flipped through by horizontal swiping (or with a keyboard, left or right arrow).  We discuss them in appearance order. In some cases (e.g., wedges of pie charts), one can mouse-hover or touch-and-hold to see additional information about a datum. Data is grouped using the local date at the time and place of report (not UTC date). (Be aware that editing and re-sending a report will currently use the re-send date in Statistics. This should be changed to the original send date in a future release.) 
 
 **Figure 8. First page of Statistics**
+As of version 3.4, the layout is different than shown here... a new top subtitle is "Arrivals through this Station (in Outbox)", and the above-chart titles are a bit shorter but more meaningful.
 ![statistics](https://cloud.githubusercontent.com/assets/5719321/6515940/48a6137a-c35c-11e4-94f1-4b048a32a44a.png)
 
 With 4 Pie Charts on a Page (percentages; also item counts shown next to keys)
-* Arrivals through this Station, All Events (shown above, with charts: By Assigned Triage Zone, By Gender, By Age Group, By Event)
-* Arrivals through this Station, for _Current Event_ (with charts as previous, except last is By Date)
+* For All Open or Closed Events (shown above, with charts: By Assigned Triage Zone, By Gender, By Age Group, By Event)
+* For _Current Event_ (with charts as previous, except last is By Date)
 
 With 4 Horizontal Bar Charts on a Page (where the X axis shows counts)
-* Arrivals through this Station, All Events (with charts: By Assigned Triage Zone, By Gender, By Age Group, By Event)
-* Arrivals through this Station, for _Current Event_ (with charts as previous, except last is By Date)
+* For All Open or Closed Events (with charts: By Assigned Triage Zone, By Gender, By Age Group, By Event)
+* For _Current Event_ (with charts as previous, except last is By Date)
 
-The final 3 are line graphs, with date as the X axis and daily count as the Y axis.  They will look like spike graphs when the date interval spanned is long.
-* Arrivals per Day, This Station, Current Event
-* Total Arrivals per Day, This Station, All Events
-* Arrivals per Day, This Station, All Events (Itemized).  This graph can have multiple lines.
+The final 3 are line graphs, with date as the X axis and daily count as the Y axis.  They will look like spike graphs when the date interval spanned is long. More typical short spans will be centered within a somewhat larger date range.
+* Per Day, for Current Event
+* Per Day, for All Open and Closed Events
+* Per Day, Itemized by Event (Open Only).  This graph can have multiple lines.
 
 ###Credits
 Contents of this document are by Glenn Pearson for NLM.  Screenshots are from winter 2014-15.
