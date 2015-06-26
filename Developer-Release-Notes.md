@@ -26,11 +26,15 @@ _More work towards Release 4, not yet pushed to GitHub:_
     * Button and Textblock "Styles" specific for SearchResultPage were devised or redone.
   * A bug in narrow landscape mode, with the thumbnail list not responding to tapping a specific casualty, was fixed.
   * A bug on startup due to a stale token being used for web services was fixed. If the server rejects the token, a new one is now sought using saved credentials; if that request is rejected, the startup wizard will solicit new credentials. (Note that this fix affects only app startup, not conjectural token expiration during prolonged app sessions... which would be more difficult to handle.)
-    * Develop/refine and test layouts for narrow modes (wider than 8.0-style "snapped"), half mode, and various resolutions of portrait and landscape modes.  After completion of feature merge from TP-Win8.1, remove latter
   * Problems seen in portrait mode (with 10.6" 1366 x 768 resolution) were improved (but may be addressed further in a future release):
     * In Report, clipping of Send button at page bottom was eased by shrinking vertical margins around the gender and age checkboxes.
     * In Statistics, clipping of chart headers was improved by shrinking left and right margins, moving "Arrivals through this Station" part of chart titles to page subheader, and changing font to normal instead of bold.
     * The margin shrinkage improved the appearance of line charts, which had been too narrow in portrait mode.
+  * More generally in Statistics:
+    * chart titles were made more precise
+    * a minor bug was fixed in the pie and bar charts that always reported pediatric arrivals as 0.
+    * the line chart algorithms assumed the Outbox data was sorted in datetime order, but this assumption is not always warranted, resulting in bad lines. A freshly sorted data copy is now used for drawing.
+    * the x-axis of the line charts should show just days, but would auto-expand unhelpfully to hours if the data's day range was narrow. Setting minimum and maximum days, with day padding, was added avoid this. (This works best if the app size is set before entering the Statistics pages. Statistics does not yet catch app-resizing events. And narrow landscape modes remain unsupported for Statistics.)
   * In summary, conversion to 8.1 is complete. Release 3.4 will offer reasonable layouts for average- and large- size tablets and screens, in portrait and variable-landscape modes.
   * The "TriagePic-Win8.1" project is marked as "OBSOLETE" and may eventually be removed.
 
