@@ -13,7 +13,7 @@ _More work towards Release 4, not yet pushed to GitHub:_
     * page title and sort description are shortened to fit when appropriate;
   * ... and internal changes are:
     * Button and Textblock "Styles" specific for SplitPage were devised or redone.
-    * renamed logical visual states (used when the app is wide enough to show both casualty list and selected casualty record together) are shown in tiny font at top when in debug mode.
+    * the renamed logical visual states (used when the app is wide enough to show both casualty list and selected casualty record together) are shown in tiny font at top when in debug mode.
   * For split screens, the Sort flyout (using an iPopup control) didn't appear for partial-width landscape. As a workaround, these now use the non-flyout version first developed for Snapped size. Drawback: app background content is made black, and dispatch of Sort pane is only by its back button, not tap on app background.
   * Also, sort choices that were never made functional (by reporting station; by People Locator Status) are no longer visible in the sort picker.
   * The search results page was also adjusted for partial-width landscape mode. Visible changes are:
@@ -22,6 +22,7 @@ _More work towards Release 4, not yet pushed to GitHub:_
     * "TriagePic" page title is resized, or dropped entirely, as need be;
     * the sort description is shortened when appropriate;
     * event, organization, sort, and filter descriptions are resized to fit when appropriate;
+    * the person card layout was adjusted so that clipping of the lower text line no longer occurs.  (Before, zone "Gray" read as "Grav" because of descender clipping.)
   * ... and internal changes are:
     * Button and Textblock "Styles" specific for SearchResultPage were devised or redone.
   * A bug in narrow landscape mode, with the thumbnail list not responding to tapping a specific casualty, was fixed.
