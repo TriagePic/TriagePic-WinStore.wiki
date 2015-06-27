@@ -187,8 +187,8 @@ Other choices are:
 If you leave the gender unchecked, when you hit the Send button, there will be a confirmation dialog.
 
 _Age Group._  Given the two checkboxes, obvious choices are:
-* "Adult" (interpreted at TriageTrak as 18+)
-* "Peds" (Pediatric/Youth, interpreted at TriageTrak as 0-17.)
+* "Adult" (interpreted at TriageTrak as age of 18+)
+* "Peds" (Pediatric/Youth, interpreted at TriageTrak as age of 0-17.)
 Other choices are:
 * "Unknown" (neither checked)
 * "Other (e.g., Expectant)" (both checked).
