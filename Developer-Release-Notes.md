@@ -36,6 +36,8 @@ _More work towards Release 4, not yet pushed to GitHub:_
     * a minor bug was fixed in the pie and bar charts that always reported pediatric arrivals as 0.
     * the line chart algorithms assumed the Outbox data was sorted in datetime order, but this assumption is not always warranted, resulting in bad lines. A freshly sorted data copy is now used for drawing.
     * the x-axis of the line charts should show just days, but would auto-expand unhelpfully to hours if the data's day range was narrow. Setting minimum and maximum days, with day padding, was added avoid this. (This works best if the app size is set before entering the Statistics pages. Statistics does not yet catch app-resizing events. And narrow landscape modes remain unsupported for Statistics.)
+    * By design, the algorithms removed the time-portion and UTC offset from the WhenLocalTime field of Outfield records. This is not meant to be a persistent revision, but it unfortunately was. This surgery is now contained to a new list object PatientDataSources.OutboxForStatistics, leaving Outbox unchanged.
+    * After a message is resent, evidently an empty record gets added to Outbox. This was crashing Statistics.  Updating of OutboxForStatistics avoids copying such records (but future investigation is needed to avoid generating such in the first place.)
   * In summary, conversion to 8.1 is complete. Release 3.4 will offer reasonable layouts for average- and large- size tablets and screens, in portrait and variable-landscape modes.
   * The "TriagePic-Win8.1" project is marked as "OBSOLETE" and may eventually be removed.
 
