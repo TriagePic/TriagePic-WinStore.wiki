@@ -56,8 +56,8 @@ NLM provides broadly-similar versions of no-cost TriagePic for Windows 7 and oth
 For the NLM-provided App in the Microsoft Windows Store, [“Standard Application License Terms” for the Store](https://appdev.microsoft.com/StorePortals/en-us/ADA/ViewAppDeveloperAgreement) apply.
 Source code in the repository here is [open-source licensed](https://github.com/TriagePic/TriagePic-WinStore/blob/master/LICENSE.md)
 
-#### Details - Recommended Hardware (revised statement below will be released with Release 4)
-This app has not been tested on ARM devices (i.e., RT) at NLM, but a field tester with a Surface Pro 2 used it to report successful.  External USB or Bluetooth barcode readers may work with this app but have not yet been tested.
+#### Details - Recommended Hardware
+This app has not been tested on ARM devices (i.e., RT) at NLM, but a field tester with a Surface Pro 2 used v3.3 to report successful.  External USB or Bluetooth barcode readers may work with this app but have not yet been tested.
 
 ### More Info for Everyone
   * Support Contact Info: [[Contacts]]
