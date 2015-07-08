@@ -47,7 +47,7 @@ _These provisional ideas are grouped by importance and priority, with Tier 1 bei
   * Support new mode of patient ID [introduced for TP iOS] where TriageTrak assigns number and/or reservation is possible.
   * "Smart" photo send, don't resend photo if not changed, just send hash.{TP7}
   * "Smart" photo search/all-stations retrieval... don't fetch photo if this station sent it originally.  (Make require change to web service, separate hashes for thumbnails & original photos).
-  * Change UI allow search by photo, using new web service feature (which calls FaceMatch service).
+  * Change UI allow search by photo, using new web service feature (which calls FaceMatch service). {TP7 as of July 2015}
   * In a Windows 10 context, redevelop as "Universal" app, that has supported layouts for both tablets and Win 10 phones.
   * Internally, it would be desirable to refactor NewReport and ViewEditReport to use a common base page class, and with more consistent treatment of the patient data objects they manipulate.
 
@@ -64,7 +64,10 @@ licensing). [not in TP7]
   * As another stat page, possibly show report counts as a table as in {TP7}, i.e., not just as decorations on bar charts.
   * On Home page, add another stat category, for All Stations data, e.g., from TT.  Probably would require new/better web services.  Build out corresponding charts.
   * Providing video mirroring controls {TP7}.  This would be helpful with monitor drivers that don't do auto-flipping.  (See closed-for-now Issue #10 about this with Dell touch monitor.)  But, this is hard to do, because TP7 and TP8 use very different video-capture methodologies (which will also affect customization of bar-coding efforts).
-  * Push notifications, e.g., when TriageTrak sets up a new event. {In some versions of TP}
+  * Push notifications {In some versions of TP}, e.g.,
+    * when TriageTrak sets up a new open event
+    * when someone other than us edits casualty record (at TT or another TP).
+    * maybe when someone other than us creates casualty record
   * Exposure of event & stat information in live tiles.
 
 ### Features in Win 7 TriagePic, Not Planned for WinStore TriagePic
