@@ -1,7 +1,7 @@
 TriagePic-WinStore has been developed mainly by Glenn Pearson, a contract software developer working at NLM.  Glenn retired in January, 2014, but is still building this project part-time since then. The Notes below should be read in that context.  Additional credits and definitions of acronyms are given at the bottom.
 
 ## June, 2015
-_Final work on Release 4 (version 3.4), pushed to GitHub on June 27th and on the Store soon after:_
+_Final work on Release 4 (version 3.4), pushed to GitHub on June 27th and on the Store later the same day:_
   * Every couple of seconds, TP8 pings TT, to update the TP8 green/yellow/red connectivity indicator. It sends device info when it does so, which gets added to the TT log file. Added more info so that its clearer to the TT admin which device/app/platform is doing the pinging.
   * Throughout the app, visual states are renamed and more numerous, to now support partial-width landscape modes. (See "Overview of Code Structure/UI Visual States" for details.)
   * When viewing Outbox, All Stations, or search results pages, and running a debug build, the current visual state will be shown in tiny font at the top screen edge.
