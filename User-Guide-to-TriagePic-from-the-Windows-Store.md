@@ -1,7 +1,10 @@
 ![widetriagepiclogo 310x150](https://cloud.githubusercontent.com/assets/5719321/5965062/0f45a420-a7c7-11e4-9f91-bf4f0c6c9dd5.png)
 
+## Updated July 2015
+* Applies to TriagePic-WinStore Version 3.5, which is [forthcoming] Release 5 in the Windows Store 
+
 ## Introduction
-This guide covers the main features of TriagePic-WinStore for the first Windows Store release.  You will need Windows 8.1 running on a (likely non-RT) tablet, laptop, or PC.  (Note also there are additional TriagePic versions for Windows 7, Android, and iOS; details will vary.)  The first release was called version "3.0", to align its versioning with TriagePic for Windows 7.  However, the code of the latter is more mature.  (For TriagePic feature similarities and differences between these two platforms, see "[[Potential Future Features]]".)
+This guide covers the main features of TriagePic for the Windows Store.  You will need Windows 8.1 (or later) running on a (likely non-RT) tablet, laptop, or PC.  (Note also there are additional TriagePic versions for Windows 7, Android, and iOS; details will vary.)  Versions are called version "3.x", to align its versioning with the separate TriagePic for Windows 7.  (For TriagePic feature similarities and differences between these two platforms, see "[[Potential Future Features]]".)
 
 TriagePic, a hospital-based Windows Store app, helps quickly gather photos and minimal information about disaster victims arriving at a perimeter triage station, particularly to assist with family reunification. Photos can be gathered using the tablet's webcam (or from your Pictures library if provided by other sources). TriagePic offers auto-incrementing of mass casualty ID numbers, and can be used with a hospital's preprinted triage forms. As each patient is routed to a color-coded zone for treatment, information about that patient is sent to your hospital's specific instance of the TriageTrak web site, where it may be accessed by hospital reunification counselors and emergency managers.
 
@@ -127,7 +130,7 @@ Also, provide information about who is operating the triage station, and their r
   * Using "Pick", select one or more staffer names from any other apps on your device that supports the standard Win8 Person Contact Picker feature.  These will be separated by semicolons, and then you may optionally edit them further, e.g., to indicate roles; or
   * Type name(s) and optional role(s) as free text.
 
-In the first implementation, the roster will be quietly appended to the patient's Notes field upon Send (but not ReSend), where it will be seen whenever you re-inspect the record.
+In the current implementation, the roster will be quietly appended to the patient's Notes field upon Send (but not ReSend), where it will be seen whenever you re-inspect the record.
 
 [In the future, it would be desirable to allow you to pick multiple known people from other people lists, e.g., provided by your hospital, and associate them with known roles chosen by your hospital.  The Win7 version of TriagePic defines 4 fixed roles.]
 
@@ -138,19 +141,20 @@ After Checklist, go to New Report, configure the first Patient ID number to use 
 ![new report](https://cloud.githubusercontent.com/assets/5719321/5602901/4d6413dc-933a-11e4-97e9-e805e1b7e6bb.png)
 
 
-_Patient ID aka Mass Casualty ID._  The allowed format of this number will be constrained by policy (see Settings/Policy Options...).  By default, it's numeric part will start with "1" (within the specified format).  Usually, you'll have to change it from the default, because, for example:
+_Mass Casualty ID aka Patient ID._  The allowed format of this number will be constrained by policy (see Settings/Policy Options...).  By default, it's numeric part will start with "1" (within the specified format).  Usually, you'll have to change it from the default, because, for example:
 
-* you are using your own paper triage forms with pre-printed mass casualty ID numbers, so the number in the app's Patient ID field must match your first paper form.
-* there are multiple triage stations pre-assigned to different ranges of patient IDs.
-* Patient IDs are assigned to the patients before they get to the station; out-of-numeric-order arrivals are expected.
+* you are using your own paper triage forms with pre-printed mass casualty ID numbers, so the number in the app's Mass Casualty ID field must match your first paper form.
+* there are multiple triage stations pre-assigned to different ranges of mass casualty IDs.
+* Mass casualty IDs are assigned to the individuals before they get to the station; out-of-numeric-order arrivals are expected.
 * You are continuing patient ingest that was started by an earlier station or staffer for this disaster event.
 
-The Patient ID can be adjusted by direct editing or by using the "+" or "-" buttons, which may be tapped or (to run up or down) held.  This field will auto-increment after a new report is sent.
+The Mass Casualty ID can be adjusted by direct editing or by using the "+" or "-" buttons, which may be tapped or (to run up or down) held.  This field will auto-increment after a new report is sent.
 
-[Note that the Win 7 version of TriagePic has additional features lacking in WinStore first release:
+New in version 3.5, whenever the value in the Mass Casualty ID field changes, a check is made with the Outbox and TriageTrak to see if the candidate ID has already been reported for this event, in order to avoid duplicate IDs.  If there is a conflict, the text and checkbox fields will turn orange and you will see a message in orange above the ID field, e.g. "Used - in Outbox" or "Used - TriageTrak".
 
-* Patient ID bar coding reading.  Win 7 has a separate dialog tool to use with an external barcode reader.  It also has some experimental capability using the webcam.
-* Checking with TriageTrak to avoid duplicate Patient IDs.  This is a high-priority improvement, after the first release.
+[Note that the Win 7 version of TriagePic (TP7) has additional features lacking in the current TP8 release:
+
+* Patient ID bar coding reading.  TP7 has a separate dialog tool to use with an external barcode reader. This is less necessary in TP8. TP7 also has some experimental capability using the webcam, not present in TP8.
 * A separate "Practice" mode, that can use a separate enumeration for Patient ID with a "Practice-" prefix.
 ]
 
@@ -212,8 +216,8 @@ It differs in these ways from "New Report":
 * If you decide not to send the changed report, navigate away the "Edit Report" page, e.g., to Home.  You'll get a confirmation dialog warning you that if you do so, you'll lose the edit.
 * You can discard a report, as discussed next.
 
-[Unlike Win 7 TriagePic, the first release for WinStore:
-* does not support editing the Patient ID;
+[Unlike Win 7 TriagePic, the current release for WinStore:
+* does not support editing the Mass Casualty ID;
 * does not prevent resending of an unchanged photo to conserve bandwidth.
 ]
 
