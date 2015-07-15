@@ -7,12 +7,14 @@ _Begin work on Release 5 (version 3.5), not yet pushed to GitHub:_
   * Work started on Issue #21, "Checking if Patient ID is already in use, giving feedback to user", to guard against the most common source of field problems. So far:
     * Added new low-level function LPF_SOAP.IsPatientIdAlreadyInUseForCurrentEvent(string patientID)
     * Did first pass of colorizing text fields & checkboxes in New Report: orange if already in use (& in theory yellow if problem.
-    * Did first pass on checking Outbox and TriageTrak for patient ID in use for this event.
+    * Did first pass on checking Outbox and TriageTrak (both remote and All Stations cache) for patient ID in use for this event.
+    * Add "status" message about why conflict occurred. This is with shorter text than with TP7 and next to Mass Casualty ID, NOT at page bottom. Messages if conflict are: "Used - in Outbox", "Used - TriageTrak", and (if can't determine) "Used? Assume not".
   * Still to do:
-    * lock/disable entry when orange
+    * lock/disable entry and/or prohibit send when orange
     * check first value when page loads
-    * Maybe look at image filenames like TP7 does, for more hits
-    * Add "status" message about why hit occurred [probably NOT at page bottom]
+    * Maybe look at image filenames like TP7 does, for more hits [but may be sandbox'd file issues for access]
+    * Somewhat different functionality in ViewEditPage
+
 
 ## June, 2015
 _Final work on Release 4 (version 3.4), pushed to GitHub on June 27th and on the Store later the same day:_
