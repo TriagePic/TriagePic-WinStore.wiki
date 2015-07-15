@@ -4,6 +4,7 @@ TriagePic-WinStore has been developed mainly by Glenn Pearson, a contract softwa
 _Begin work on Release 5 (version 3.5), not yet pushed to GitHub:_
   * Bug (Issue #25): when reports are fetched into All Stations, if their mass-casualty IDs have a prefix from an organization other than app's current organization, the latter is prepended, ending up with two prefixes. Also a problem with "AUTO" prefixes. Fixed.
   * Dangling binding associated with LastSentMessage fixed (just compiler warning, no real effect).
+  * UI and User Manual is being revised to prefer "Mass Casualty ID" over "Patient ID".  (Revising other documentation and internal variable names will await a future release.)
   * Work started on Issue #21, "Checking if Patient ID is already in use, giving feedback to user", to guard against the most common source of field problems. So far:
     * Added new low-level function LPF_SOAP.IsPatientIdAlreadyInUseForCurrentEvent(string patientID)
     * Did first pass of colorizing text fields & checkboxes in New Report: orange if already in use (& in theory yellow if problem.
