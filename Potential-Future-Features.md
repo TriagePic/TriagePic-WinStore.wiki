@@ -2,6 +2,7 @@
 
 ### High-Priority - Features Ideally Planned for Next Release or Two
 _See also the GitHub project "Issues" for more about many of these._
+  * Bug: If you change your org, the default patient ID prefix in New Report’s textbox doesn’t change to reflect it.
   * After patient report "delete", need to make another report selection in Outbox & All Stations list. {TP7}
   * Test & refine layouts for smaller tablets, lower-than-average resolutions.
   * Statistics needs more work. For landscape partial width modes, only works well with larger widths. The line charts in particular are problems:
