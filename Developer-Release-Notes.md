@@ -5,17 +5,16 @@ _Begin work on Release 5 (version 3.5), not yet pushed to GitHub:_
   * Bug (Issue #25): when reports are fetched into All Stations, if their mass-casualty IDs have a prefix from an organization other than app's current organization, the latter is prepended, ending up with two prefixes. Also a problem with "AUTO" prefixes. Fixed.
   * Dangling binding associated with LastSentMessage fixed (just compiler warning, no real effect).
   * UI and User Manual is being revised to prefer "Mass Casualty ID" over "Patient ID" (Issue #28; revising other documentation and internal variable names will await a future release.)
-  * In narrow layouts, Mass Casualty ID field doesn't show enough digits, and [-] button (to right of [+] button disappears due to clipping. Solve mainly by reducing text fontsize.
+  * In narrow layouts, Mass Casualty ID field doesn't show enough digits (unless you scroll horizontally), and [-] button (to right of [+] button disappears due to clipping. Solved for these layouts by reducing text fontsize and width of Mass Casualty ID, and reducing button left margins.  (New button styles also introduced for this.)
   * Work started on Issue #21, "Checking if Patient ID is already in use, giving feedback to user", to guard against the most common source of field problems. So far:
     * Added new low-level function LPF_SOAP.IsPatientIdAlreadyInUseForCurrentEvent(string patientID)
-    * Did first pass of colorizing text fields & checkboxes in New Report: orange if already in use (& in theory yellow if problem.
-    * Did first pass on checking Outbox and TriageTrak (both remote and All Stations cache) for patient ID in use for this event.
+    * Did first pass of colorizing text fields & checkboxes in New Report: orange if already in use (& in theory yellow if problem). This check occurs when page loads and whenever the Mass Casualty ID field changes.
+    * Did first pass on checking Outbox and TriageTrak (both remote and, if remote not accessible, All Stations cache) for patient ID in use for this event.
     * Add "status" message about why conflict occurred. This is with shorter text than with TP7 and next to Mass Casualty ID, NOT at page bottom. Messages if conflict are: "Used - in Outbox", "Used - TriageTrak", and (if can't determine) "Used? Assume not".
   * Still to do:
-    * lock/disable entry and/or prohibit send when orange
-    * check first value when page loads
-    * Maybe look at image filenames like TP7 does, for more hits [but may be sandbox'd file issues for access]
-    * Somewhat different functionality in ViewEditPage
+    * lock/disable entry and/or prohibit send when orange.
+    * Maybe look at image filenames like TP7 does, for more hits [but may be sandbox'd file issues for access].
+  * Most of the foregoing layout changes to NewReport were copied to ViewEditReport, but generally not the functions, because of the anticipated different functionality in ViewEditPage.
 
 
 ## June, 2015
