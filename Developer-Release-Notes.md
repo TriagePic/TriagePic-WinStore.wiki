@@ -16,14 +16,15 @@ _Begin work on Release 5 (version 3.5), not yet pushed to GitHub:_
     * Maybe look at image filenames like TP7 does, for more hits [but may be sandbox'd file issues for access].
   * Most of the foregoing layout changes to NewReport were copied to ViewEditReport, but generally not the functions, because of the anticipated different functionality in ViewEditPage.
   * Changes were made to "All Stations" functionality. In particular, a fresh fetch from TT is done (if connectivity allows) for the current event:
-    1. on app startup, as before;
-    2. on changing the event on the Checklist page, as before;
-    3. on visiting the All Stations page (this is new)
-    4. on changing the state of the "My Org Only" checkbox, as before.
-  * For case 1, there was a bug where visiting All Stations immediately after app startup could cause duplicate report items to be displayed (because of multiple concurrent fetch attempts). Fixed.
-  * For case 2, the transient message about data uploading now has 5 steps instead of 4 (and is better structured internally).
-  * Case 3 now implies that the user may have to wait a few seconds to see the data; but now its fresh, not stale as before.  (As before, by design this is limited to at most 250 of the most recent reports from all orgs for this event. A "My Org Only" selection may reduce that count further.)
-  * When viewing the All Stations page (cases 3 & 4), there is more consistent use of "(...)" in the count field to indicate that data is being loaded. There were also substantial internal changes, mainly in SplitPage.cs and TP_PatientRecordSource.cs.
+     1. on app startup, as before;
+     2. on changing the event on the Checklist page, as before;
+     3. on visiting the All Stations page (this is new)
+     4. on changing the state of the "My Org Only" checkbox, or changing the sort order, as before.
+  * For case i, there was a bug where visiting All Stations immediately after app startup could cause duplicate report items to be displayed (because of multiple concurrent fetch attempts). Fixed (but lingering problem with list not displaying automatically).
+  * For case ii, the transient message about data uploading now has 5 steps instead of 4 (and is better structured internally).
+  * Case iii now implies that the user may have to wait a few seconds to see the data; but now its fresh, not stale as before.  (As before, by design this is limited to at most 250 of the most recent reports from all orgs for this event. A "My Org Only" selection may reduce that count further.)
+  * When viewing the All Stations page (cases iii & iv), there is more consistent use of "(...)" in the count field to indicate that data is being loaded. The subtitle showing the sort order is temporarily replaced by a process message, e.g., "Get reports for this event [step 1 of 5]"; this is a variant of the message shown on the Checklist page during case ii.
+  * There were also substantial internal changes, mainly in SplitPage.cs and TP_PatientRecordSource.cs.
   * Also, to support the evaluation of connectivity when considering an All Station fetch (versus using cached data), ping testing against TT now occurs (in SendQueue.cs) whenever the app is running, not just during viewing of New Report or Edit Report.
 
 
