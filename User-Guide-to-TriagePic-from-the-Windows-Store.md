@@ -154,7 +154,7 @@ New in version 3.5, whenever the value in the Mass Casualty ID field changes, a 
 
 [Note that the Win 7 version of TriagePic (TP7) has additional features lacking in the current TP8 release:
 
-* Patient ID bar coding reading.  TP7 has a separate dialog tool to use with an external barcode reader. This is less necessary in TP8. TP7 also has some experimental capability using the webcam, not present in TP8.
+* Patient ID bar coding reading.  TP7 has a separate dialog tool to use with an external barcode reader. This is less necessary in TP8. TP7 also has some experimental barcode capability using the webcam, not present in TP8.
 * A separate "Practice" mode, that can use a separate enumeration for Patient ID with a "Practice-" prefix.
 ]
 
@@ -172,7 +172,7 @@ After "OK", check the image again (which will now be enlarged if you cropped it)
 
 An alternative way to invoke this process is to swipe to reveal the bottom app bar and its "Webcam" icon button.
 
-[Note that the Win 7 version of TriagePic supports multiple photos+captions per report.]
+[Note that TriagePic on Win 7, iOS, and Android devices support multiple photos+captions per report.]
 
 _Photo By Browsing._  Swipe to reveal the bottom app bar, and tap the "Pictures" icon button.  This goes to the standard Modern UI file-picking method, starting with the Files/Pictures folder and any subdirectories from which to pick.
 
@@ -241,12 +241,20 @@ If you want to edit (or delete) the selected item, swipe to get the bottom app b
 
 If you need more advanced filtering, including by patient name or ID, use the Search charm instead.
 ### All Stations
-The "All Stations" view is broadly similar to "Outbox", but the reports are potentially more voluminous, and are fetched from TriageTrak.  To make this tractable, in the current release:
+The "All Stations" view is broadly similar to "Outbox", but the reports are potentially more numerous, and are fetched from TriageTrak. To make this tractable, in the current release:
   * The view is always limited to the current event. That is, unlike the Outbox, there is no "Current Event Only" checkbox that could be unchecked, only "My Org Only".
-  * At most 250 reports will be fetched and shown; these will be the most recently sent or updated.  As the app matures, more sophisticated memory handling should overcome such limits.
-  * A fresh fetch is performed, if possible, when the app starts and then whenever the All Stations view is visited from another page (or the All Stations page resumed after Windows suspends it).  By "if possible", we mean if connectivity is adequate, not "red".  If a fetch is in progress, the report count in the All Stations title sometimes will show "(...)".  If a fresh fetch is not possible, the last successful fetch will be shown instead.
+  * At most 250 reports will be fetched and shown; these will be the most recently sent or updated.  This is to minimize user wait time and the effects of memory loading.
+
+To minimize stale data, a fresh fetch is performed, if possible, taking a few seconds, whenever
+  * the app starts;
+  * the All Stations view is visited from another page;
+  * the app is on the All Stations page, then Windows suspends and later resumes it;
+  * the sort option is changed, or the "My Org Only" checkbox toggled.
+
+By "if possible", we mean if connectivity is adequate, not "red". If a fresh fetch is not possible, the last successful fetch will be shown instead. Other aspects:
+  * If a fetch is in progress, the report count in the All Stations title usually will show "(...)".  Also (new to version 3.5), the subtitle that ordinarily shows the sort order will momentarily give you a progress message about the fetch, e.g., "Get reports for this event [step 2 of 5]".  
   * There is local disk caching of all-station reports for the current event.  If you change the current event, the cache will be flushed.
-  * For now, you are not allowed to edit and resend an item found in All Stations.  If it is not available in the Outbox, go to the TriageTrak web site to alter it. 
+  * For now, you are not allowed to edit and resend a report item found in All Stations.  If it is not available in the Outbox, go to the TriageTrak web site to alter it. 
   * Be aware that TriageTrak does not dynamically notify TriagePic when a new or updated report occurs; nor does TriagePic constantly poll for such updates.  
 
 ### Search
