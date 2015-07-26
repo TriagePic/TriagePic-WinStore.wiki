@@ -3,6 +3,25 @@
 ## Updated July 2015
 * Applies to TriagePic-WinStore Version 3.5, which is [forthcoming] Release 5 in the Windows Store 
 
+## Table of Contents for this User Manual
+_Tip: For other related documents, see the "Pages" box to the right. In particular within that alphabetic listing, the wiki "Home" page is a great place to start. This document is "User Manual..."_
+* Introduction
+* Before Running TriagePic for the First Time
+  * Getting Username and Password
+* Using TriagePic-WinStore
+  * Startup and "First Run" Wizard
+  * Main Pages and Navigation
+  * Settings
+  * Checklist
+  * New Report
+  * Edit Report - Viewing, Changing, Resending
+  * Edit Report - Discarding a Previously-Sent Report
+  * Outbox
+  * All Stations
+  * Search
+  * Statistics
+  * Credits
+
 ## Introduction
 This guide covers the main features of TriagePic for the Windows Store. You will need Windows 8.1 (or later) running on a (likely non-RT) tablet, laptop, or PC.  (Note also there are additional TriagePic versions for Windows 7, Android, and iOS; details will vary.)  Versions are called version "3.x", to align its versioning with the separate TriagePic for Windows 7.  (For TriagePic feature similarities and differences between these two platforms, see "[[Potential Future Features]]".)
 
@@ -83,7 +102,7 @@ When you tap the "Settings" charm, there appears the standard narrow flyout pane
 * Options Set Here
 * My Organization
 * Data Privacy
-* Help and Support
+* About + Support
 * Permissions
 
 Tap on any of these to get the related topic panel, which can then be dismissed with the left-arrow icon next to the title.  Or tap outside the panel area to close Settings.
@@ -110,7 +129,7 @@ _My Organization_.  Here you can select your organization (or hospital or facili
 
 _Data Privacy._  This informational text is an abbreviated version of a longer version available in the Store's description.
 
-_Help and Support._ Here is another place to find a link to this User Manual, and other resources.
+_About + Support._ You'll find here to find a link to the GitHub Wiki's Home page, which in turn will have links to this User Manual and other documents.
 
 _Permissions._  Unlike the above sections, this page has a standard Microsoft format.  The app needs 3 permissions at this time:
 * Webcam - to take patient pictures.  (This is selectable as an on/off control.)
@@ -245,6 +264,7 @@ The choice for filters and sort will be indicated in abbreviated form in the sub
 If you want to edit (or delete) the selected item, swipe to get the bottom app bar.  You will see the Edit icon button, that takes you to the "Edit Report" page.  A faster way to go to "Edit Report" is to tap the photo area, whether or not a real photo is present.
 
 If you need more advanced filtering, including by patient name or ID, use the Search charm instead.
+
 ### All Stations
 The "All Stations" view is broadly similar to "Outbox", but the reports are potentially more numerous, and are fetched from TriageTrak. To make this tractable, in the current release:
   * The view is always limited to the current event. That is, unlike the Outbox, there is no "Current Event Only" checkbox that could be unchecked, only "My Org Only".
