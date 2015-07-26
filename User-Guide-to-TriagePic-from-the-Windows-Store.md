@@ -9,12 +9,12 @@ _Tip: For other related documents, see the "Pages" box to the right. In particul
 * [Before Running TriagePic for the First Time](#before-running-triagepic-for-the-first-time)
   * Getting Username and Password
 * Using TriagePic-WinStore
-  * [Startup and "First Run" Wizard](#startup-and-"first-run"-wizard)
+  * [Startup and "First Run" Wizard](#startup-and--first-run--wizard)
   * [Main Pages and Navigation](#main-pages-and-navigation)
   * [Settings](#settings)
   * [Checklist](#checklist)
   * [New Report](#new-report)
-  * [Edit Report - Viewing, Changing, Resending](#edit-report---viewing,-changing,-resending)
+  * [Edit Report - Viewing, Changing, Resending](#edit-report---viewing--changing--resending)
   * [Edit Report - Discarding a Previously-Sent Report](#edit-report---discarding-a-previously-sent-report)
   * [Outbox](#outbox)
   * [All Stations](#all-stations)
