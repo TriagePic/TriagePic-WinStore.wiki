@@ -158,6 +158,8 @@ New in version 3.5, whenever the value in the Mass Casualty ID field changes, a 
 * A separate "Practice" mode, that can use a separate enumeration for Patient ID with a "Practice-" prefix.
 ]
 
+[Also, TriagePic versions on other platforms are taking the lead on an alternative method, in cases where it's preferable to ask TriageTrak to generate a block (e.g., 32) of Mass Casualty IDs in advance. These are reserved for use by the requesting app, which remembers them and subsequently doles them out. They start with the string "AUTO", followed by the organization-assigned prefix and a number guaranteeing uniqueness within the event. Such numbers are chosen by TriageTrak and cannot be specified by the app user. While the current version of TP8 does not support this method, you may see "AUTO" IDs in the All Stations list, if your hospital uses the other platforms with TriagePic.]
+
 _Patient First and Last Name_.  A name can be collected but is not required.
 
 _Photo By Webcam_.  To use the device camera to take a photo, tap the New Report box.  (If the TriagePic app is in narrow mode, you will immediately see a message asking you to make it wider for photo-taking.)  You'll then see the real-time image, where you can compose your shot.  (There are additional controls at the bottom, whose contents may change depending on the nature of your tablet hardware.  In particular, if you have both front-facing and back-facing cameras, pick the desired one.)  Tap the screen anywhere to take the picture.  After capture, there are 3 round icon buttons:
