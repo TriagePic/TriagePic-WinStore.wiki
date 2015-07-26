@@ -27,6 +27,7 @@ _These provisional ideas are grouped by importance and priority, with Tier 1 bei
   * Possibly replace all-brown body of camera in logo .jpgs with 4 primary color quadrants: (top row) red, black, (bottom row) yellow, green. {TP7}
   * Captions entered in New Report not appearing on web site. Probably problem with latter.
   * Add Help button in app, with link to browser-based help here on github.  Is there full-text search available for github content?
+  * Need to understand "Reserved PID" system better. Is "AUTO<Prefix>001" and "<Prefix>001" a conflict, or are these considered 2 different address spaces?
 
 #### Tier 2
   * For split screens, the Sort flyout (using an iPopup control) didn't appear for partial-width landscape. As a workaround, these now use the non-flyout version first developed for Snapped size. Drawback: app background content is made black, and dispatch of Sort pane is only by its back button, not tap on app background.  Suggestion: experiment by replacing iPopup with newer Win8.1 flyout controls (maybe change to menu style for Sort). Also applies to Filter.
