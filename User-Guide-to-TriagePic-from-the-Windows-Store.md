@@ -158,7 +158,7 @@ New in version 3.5, whenever the value in the Mass Casualty ID field changes, a 
 * A separate "Practice" mode, that can use a separate enumeration for Patient ID with a "Practice-" prefix.
 ]
 
-[Also, TriagePic versions on other platforms are taking the lead on an alternative method, in cases where it's preferable to ask TriageTrak to generate a block (e.g., 32) of Mass Casualty IDs in advance. These are reserved for use by the requesting app, which remembers them and subsequently doles them out. They start with the string "AUTO", followed by the organization-assigned prefix and a number guaranteeing uniqueness within the event. Such numbers are chosen by TriageTrak and cannot be specified by the app user. While the current version of TP8 does not support this method, you may see "AUTO" IDs in the All Stations list, if your hospital uses the other platforms with TriagePic.]
+[Also, TriagePic versions on other platforms are taking the lead on an alternative method, in cases where it's preferable to ask TriageTrak to generate a block (e.g., 32) of Mass Casualty IDs in advance. These are reserved for use by the requesting app, which remembers them and subsequently doles them out. They start with the string "AUTO", followed by the organization-assigned prefix and a number guaranteeing uniqueness within the event. Such numbers are chosen by TriageTrak and cannot be specified by the app user. While the current version of TP8 does not support this method, you may see "AUTO" IDs in the All Stations list or Search results, if your hospital uses the other platforms with TriagePic.]
 
 _Patient First and Last Name_.  A name can be collected but is not required.
 
