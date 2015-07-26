@@ -4,7 +4,7 @@
 * Applies to TriagePic-WinStore Version 3.5, which is [forthcoming] Release 5 in the Windows Store 
 
 ## Introduction
-This guide covers the main features of TriagePic for the Windows Store.  You will need Windows 8.1 (or later) running on a (likely non-RT) tablet, laptop, or PC.  (Note also there are additional TriagePic versions for Windows 7, Android, and iOS; details will vary.)  Versions are called version "3.x", to align its versioning with the separate TriagePic for Windows 7.  (For TriagePic feature similarities and differences between these two platforms, see "[[Potential Future Features]]".)
+This guide covers the main features of TriagePic for the Windows Store. You will need Windows 8.1 (or later) running on a (likely non-RT) tablet, laptop, or PC.  (Note also there are additional TriagePic versions for Windows 7, Android, and iOS; details will vary.)  Versions are called version "3.x", to align its versioning with the separate TriagePic for Windows 7.  (For TriagePic feature similarities and differences between these two platforms, see "[[Potential Future Features]]".)
 
 TriagePic, a hospital-based Windows Store app, helps quickly gather photos and minimal information about disaster victims arriving at a perimeter triage station, particularly to assist with family reunification. Photos can be gathered using the tablet's webcam (or from your Pictures library if provided by other sources). TriagePic offers auto-incrementing of mass casualty ID numbers, and can be used with a hospital's preprinted triage forms. As each patient is routed to a color-coded zone for treatment, information about that patient is sent to your hospital's specific instance of the TriageTrak web site, where it may be accessed by hospital reunification counselors and emergency managers.
 
@@ -66,9 +66,9 @@ After starting the app, on the "Home" page, you will see 5 main tiles:
 **Figure 3. Home Page**
 ![home cropped 719w 959h](https://cloud.githubusercontent.com/assets/5719321/6586270/a6ec6736-c74e-11e4-8a94-8e5d2b1060ed.png)
 
-Also, when you swipe up from the bottom or down from the top bottom, you will generally see top and bottom app bars appear.  In most cases, these will contain icons to jump quickly to these 5 main category pages.
+Also, when you swipe up from the bottom or down from the top bottom, you will generally see top and bottom app bars appear.  In most cases throughout the app, these will contain icons to jump quickly to these 5 main category pages. In addition, the Home Page's bottom app bar has a Help (?) button that opens your browser with this User Manual.
 
-Many pages will have the usual back-arrow icon in the upper-left corner, to take you back to where you were.
+Many pages throughout the app will have the usual back-arrow icon in the upper-left corner, to take you back to where you were.
 
 There are also 2 Modern UI "charms" supported, visible with a leftward swipe from the right edge:
 * Search
@@ -83,6 +83,7 @@ When you tap the "Settings" charm, there appears the standard narrow flyout pane
 * Options Set Here
 * My Organization
 * Data Privacy
+* Help and Support
 * Permissions
 
 Tap on any of these to get the related topic panel, which can then be dismissed with the left-arrow icon next to the title.  Or tap outside the panel area to close Settings.
@@ -108,6 +109,8 @@ As for active controls in this pane, this is limited so far to a control that bl
 _My Organization_.  Here you can select your organization (or hospital or facility) from those known to TriageTrak.  This will be the organization of record on reports you submit.  For the selected organization, also shown is related contact and organization ID information, as known to TriageTrak.  It is read-only here.
 
 _Data Privacy._  This informational text is an abbreviated version of a longer version available in the Store's description.
+
+_Help and Support._ Here is another place to find a link to this User Manual, and other resources.
 
 _Permissions._  Unlike the above sections, this page has a standard Microsoft format.  The app needs 3 permissions at this time:
 * Webcam - to take patient pictures.  (This is selectable as an on/off control.)
