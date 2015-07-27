@@ -13,7 +13,7 @@ _See also the GitHub project "Issues" for more about many of these._
   * Further testing of Search (& its changed web service).  Are further adjustments needed to the following?
     * sort/filter functionality.
     * functions that map search web service results to TP8 structures.
-  * Checking if Patient ID is already in use, giving feedback to user (Issue #21).  This guards against the most common source of field problems.  {TP7}: _Provides feedback by turning report fields orange and locks some of them.  Note that web service used by TP7 to do this is deprecated, so some complications._
+  * Finish checking if Patient ID is already in use, giving feedback to user (Issue #21).  This guards against the most common source of field problems.  {TP7}: _Provides feedback by turning report fields orange and locks some of them.  Note that web service used by TP7 to do this is deprecated, so some complications._
 
 ### Ideas for Feature Improvements in Subsequent Releases
 _These provisional ideas are grouped by importance and priority, with Tier 1 being highest.  However, the ordering is subject to change over time based on the needs and interests of external and internal project participants._
@@ -26,7 +26,6 @@ _These provisional ideas are grouped by importance and priority, with Tier 1 bei
   * Test with Windows 10
   * Possibly replace all-brown body of camera in logo .jpgs with 4 primary color quadrants: (top row) red, black, (bottom row) yellow, green. {TP7}
   * Captions entered in New Report not appearing on web site. Probably problem with latter.
-  * Add Help button in app, with link to browser-based help here on github.  Is there full-text search available for github content?
   * Need to understand "Reserved PID" system better. Is "AUTO<Prefix>001" and "<Prefix>001" a conflict, or are these considered 2 different address spaces?
 
 #### Tier 2
