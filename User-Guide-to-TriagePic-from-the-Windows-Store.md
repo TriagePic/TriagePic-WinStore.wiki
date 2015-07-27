@@ -9,13 +9,14 @@ _Tip: For other related documents, see the "Pages" box to the right. In particul
 * [Before Running TriagePic for the First Time](#before-running-triagepic-for-the-first-time)
   * Getting Username and Password
 * Using TriagePic-WinStore
-  * [Startup and "First Run" Wizard](#startup-and--first-run--wizard)
+  * [Startup and First-Run Wizard](#startup-and-first-run-wizard)
   * [Main Pages and Navigation](#main-pages-and-navigation)
   * [Settings](#settings)
   * [Checklist](#checklist)
   * [New Report](#new-report)
-  * [Edit Report - Viewing, Changing, Resending](#edit-report---viewing--changing--resending)
-  * [Edit Report - Discarding a Previously-Sent Report](#edit-report---discarding-a-previously-sent-report)
+  * [Edit Report](#edit-report)
+    * Viewing, Changing, Resending
+    * Discarding a Previously-Sent Report
   * [Outbox](#outbox)
   * [All Stations](#all-stations)
   * [Search](#search)
@@ -56,7 +57,7 @@ See "[[How To Get TriageTrak Credentials]]".
 
 ## Using TriagePic-WinStore
 ![squarecameralogo 150x150](https://cloud.githubusercontent.com/assets/5719321/5603302/f922186a-934c-11e4-8b14-2d1a0c37529c.png)
-### Startup and "First Run" Wizard
+### Startup and First-Run Wizard
 During startup, a splash screen will show while web service calls are made.  If this is the first time the app is run after installation, a "Welcome to TriagePic" dialog will overlay, asking you for your TriageTrak credentials and (after credentials are accepted) organization.
 
 **Figure 2a. Entering credentials.** During password entry, touching the eye symbol will reveal it, and syntax feedback is provided corresponding to TriageTrak's rules.
@@ -180,7 +181,7 @@ New in version 3.5, whenever the value in the Mass Casualty ID field changes, a 
 * A separate "Practice" mode, that can use a separate enumeration for Patient ID with a "Practice-" prefix.
 ]
 
-[Also, TriagePic versions on other platforms are taking the lead on an alternative method, in cases where it's preferable to ask TriageTrak to generate a block (e.g., 32) of Mass Casualty IDs in advance. These are reserved for use by the requesting app, which remembers them and subsequently doles them out. They start with the string "AUTO", followed by the organization-assigned prefix and a number guaranteeing uniqueness within the event. Such numbers are chosen by TriageTrak and cannot be specified by the app user. While the current version of TP8 does not support this method, you may see "AUTO" IDs in the All Stations list or Search results, if your hospital uses the other platforms with TriagePic.]
+[Also, TriagePic versions on other platforms are taking the lead on an alternative method, in cases where it's preferable to ask TriageTrak to generate a block (e.g., 32) of Mass Casualty IDs in advance. These are reserved for use by the requesting app, which remembers them and subsequently doles them out. They start with the string "AUTO", followed by the organization-assigned prefix and a number guaranteeing uniqueness within the event. At this time, such numbers are chosen by TriageTrak and cannot be specified by the app user. While the current version of TP8 does not support this method, you may see "AUTO" IDs in the All Stations list or Search results, if your hospital uses the other platforms with TriagePic. Also, a particular ID without AUTO and with it are considered to be the same patient. So when New Report checks to see if an ID is already in use, and colors fields accordingly, it checks both with and without "AUTO".]
 
 _Patient First and Last Name_.  A name can be collected but is not required.
 
@@ -230,7 +231,8 @@ _Traffic Light._  Next to the Send button is a column of 3 colored squares, abst
 
 _Abandoning an Unsent Report._  Swipe to reveal the bottom app bar, and choose "Delete".  This will clear fields except for Patient ID.
 
-### Edit Report - Viewing, Changing, Resending
+### Edit Report
+#### Viewing, Changing, Resending
 Further below, we will discuss how to find a particular report to edit.  Once it is found, you will be back in a page that appears much like "New Report", titled "Edit Report" (though maybe all you want to do is view it.)
 
 It differs in these ways from "New Report":
@@ -245,7 +247,7 @@ It differs in these ways from "New Report":
 * does not prevent resending of an unchanged photo to conserve bandwidth.
 ]
 
-### Edit Report - Discarding a Previously-Sent Report
+#### Discarding a Previously-Sent Report
 [This feature can be used at this time only with records found in the Outbox view, or the Outbox category of Search results.  Use with All Stations will be blocked.][Hmmm, still true? Maybe not]
 
 Swipe to reveal the bottom app bar, and choose "Discard".  This will bring up a small dialog menu right above the button, with choices:
