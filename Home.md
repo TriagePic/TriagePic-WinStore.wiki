@@ -91,13 +91,13 @@ TriagePic is not a standalone product, although it can be used in offline mode. 
 
 TriageTrak (TT) is a customization of NLM's People Locator (PL), particularly focused on hospital support for mass-casualty events.  PL and TT are related to the Sahana Software Foundation's "Vesuvius" open-source project, but differences in the provided web services and architecture means that TriagePic Windows Store will not work with Vesuvius at this time.  Institutions that want to adopt their own instance of TT should contact and work with NLM to achieve this.
 
-The "Developer Release Notes" (and predecessor "Pre Release Notes") below are actively maintained and the best place to see a chronological high-level overview of work in progress.  These are supplemented by the Github Issues tracker.
+The "Developer Release Notes" below are actively maintained and the best place to see a chronological high-level overview of past work and that in progress.  These notes are supplemented by the Github Issues tracker. "Potential Future Features", also actively revised, offers insight to a larger universe of desirable improvements.
 
 ### More Info for Developers
   * [[Code Methodology and Dependencies]]   
   * [[Overview of Code Structure]] 
   * [[Potential Future Features]] 
-  * [[Developer Release Notes]] and [[Pre Release Notes]]
+  * [[Developer Release Notes]] and the predecessor [[Pre Release Notes]]
   * [[Testing for Store App Certification]]
   * [[Handling Trademarks, Credits, Endorsements, Certificates, and End User Support]] 
   * [[Contacts]]
