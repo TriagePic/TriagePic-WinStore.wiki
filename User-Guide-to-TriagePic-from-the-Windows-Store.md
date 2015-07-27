@@ -4,7 +4,7 @@
 * Applies to TriagePic-WinStore Version 3.5, which is [forthcoming] Release 5 in the Windows Store 
 
 ## Table of Contents for this User Guide
-_Tip: For other related documents, see the "Pages" box to the right. In particular within that alphabetic listing, the wiki "Home" page is a great place to start. This document is "User Guid..."_
+_Tip: For other related documents, see the "Pages" box to the right. In particular within that alphabetic listing, the wiki "Home" page is a great place to start. This document is "User Guide..."_
 * [Introduction](#introduction)
 * [Before Running TriagePic for the First Time](#before-running-triagepic-for-the-first-time)
   * Getting Username and Password
