@@ -12,8 +12,9 @@ _Begin work on Release 5 (version 3.5), not yet pushed to GitHub:_
     * Did first pass on checking Outbox and TriageTrak (both remote and, if remote not accessible, All Stations cache) for patient ID in use for this event.
     * Given that an ID without and with "AUTO" prefix is considered the same patient, 2 calls to above function are made, with both forms of ID.
     * Add "status" message about why conflict occurred. This is with shorter text than with TP7 and next to Mass Casualty ID, NOT at page bottom. Messages if conflict are: "Used - in Outbox", "Used - TriageTrak", and (if can't determine) "Used? Assume not".
+    * The Send button cannot be enabled if ID conflict.
   * Still to do:
-    * lock/disable entry and/or prohibit send when orange.
+    * lock/disable entry when orange.
   * Most of the foregoing layout changes to NewReport were copied to ViewEditReport, but generally not the functions, because of the anticipated different functionality in ViewEditPage.
   * Changes were made to "All Stations" functionality. In particular, a fresh fetch from TT is done (if connectivity allows) for the current event:
      1. on app startup, as before;
