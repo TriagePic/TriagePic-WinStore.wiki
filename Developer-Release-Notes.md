@@ -26,7 +26,7 @@ _Begin work on Release 5 (version 3.5), not yet pushed to GitHub:_
   * When viewing the All Stations page (cases iii & iv), there is more consistent use of "(...)" in the count field to indicate that data is being loaded. The subtitle showing the sort order is temporarily replaced by a process message, e.g., "Get reports for this event [step 1 of 5]"; this is a variant of the message shown on the Checklist page during case ii.
   * There were also substantial internal changes, mainly in SplitPage.cs and TP_PatientRecordSource.cs.
   * Also, to support the evaluation of connectivity when considering an All Station fetch (versus using cached data), ping testing against TT now occurs (in SendQueue.cs) whenever the app is running, not just during viewing of New Report or Edit Report.
-
+  * On the Home page, in the bottom app bar, there is now a Help button (?), which if pressed will bring up the default browser with the User Guide (e.g., here on the github wiki). To find a particular topic, the browser full-text search can be used, or the newly-provided table of contents.
 
 ## June, 2015
 _Final work on Release 4 (version 3.4), pushed to GitHub on June 27th and on the Store later the same day:_
