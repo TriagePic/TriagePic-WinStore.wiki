@@ -3,7 +3,7 @@
 ### High-Priority - Features Ideally Planned for Next Release or Two
 _See also the GitHub project "Issues" for more about many of these._
   * Bug: If you change your org, the default patient ID prefix in New Report’s textbox doesn’t change to reflect it.
-  * Further work on Issue #21, check if Patient ID already in use":
+  * Further work on Issue #21, "Check if Patient ID already in use":
     * Need new web service function to check on whether AUTO ID is reserved by someone but not yet used. When available, use it.
     * Maybe look at image filenames like TP7 does, for more hits [but may be sandbox'd file issues for access].
   * After patient report "delete", need to make another report selection in Outbox & All Stations list. {TP7}
