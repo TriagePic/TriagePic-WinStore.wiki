@@ -45,12 +45,12 @@ Many of these come in "Flyout" and "NonFlyout" flavors.  The content is meant to
   * "SortFlyout", "SortNonFlyout".  Sets sort method (fields and direction) for Search Results, Outbox, and All Stations.
 
   * Settings Charm Subpages
-    * "SettingsAbout".  Just text.
-    * "SettingsCredentials".  Enter and validate TriageTrak hospital staff username and password.
-    * "SettingsMyOrg".  Select your hospital/organization/facility from those defined at TriageTrak, and show additional contact information.
-    * "SettingsOptionsCentral".  Shows policy options fetched from TriageTrak, that are read-only at TriagePic.
-    * "SettingsOptionsLocal".  Mostly a placeholder so far.
-    * "SettingsPrivacy".  Mostly a placeholder so far.
+    * "SettingsFlyoutAbout".  Just text and links.
+    * "SettingsFlyoutCredentials".  Enter and validate TriageTrak hospital staff username and password.
+    * "SettingsFlyoutMyOrg".  Select your hospital/organization/facility from those defined at TriageTrak, and show additional contact information.
+    * "SettingsFlyoutOptionsCentral".  Shows policy options fetched from TriageTrak, that are read-only at TriagePic.
+    * "SettingsFlyoutOptionsLocal".  Not many local options.
+    * "SettingsFlyoutPrivacy".  Just text and links.
 
 ## Custom Controls
 
