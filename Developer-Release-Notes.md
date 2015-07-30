@@ -28,6 +28,8 @@ _Begin work on Release 5 (version 3.5), not yet pushed to GitHub:_
   * There were also substantial internal changes, mainly in SplitPage.cs and TP_PatientRecordSource.cs.
   * Also, to support the evaluation of connectivity when considering an All Station fetch (versus using cached data), ping testing against TT now occurs (in SendQueue.cs) whenever the app is running, not just during viewing of New Report or Edit Report.
   * On the Home page, in the bottom app bar, there is now a Help button (?), which if pressed will bring up the default browser with the User Guide (e.g., here on the github wiki). To find a particular topic, the browser full-text search can be used, or the newly-provided table of contents.
+  * Parallel but obsolete project TriagePic/TriagePic-WinStore is now entirely deleted from github.com.
+  * Old copies of files not meant to be propagated to github.com (i.e., more recently listed in .gitignore) are deleted from latter.
 
 ## June, 2015
 _Final work on Release 4 (version 3.4), pushed to GitHub on June 27th and on the Store later the same day:_
