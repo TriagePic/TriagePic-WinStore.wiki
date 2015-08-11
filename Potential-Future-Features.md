@@ -6,6 +6,7 @@ _See also the GitHub project "Issues" for more about many of these._
   * Further work on Issue #21, "Check if Patient ID already in use":
     * Need new web service function to check on whether AUTO ID is reserved by someone but not yet used. When available, use it.
     * Maybe look at image filenames like TP7 does, for more hits [but may be sandbox'd file issues for access].
+    * When there is an ID conflict, the fields turn orange, and the Send button is disabled. TP7 takes the additional step of disabling most entry fields, selection of zone, etc. Do likewise?
   * After patient report "delete", need to make another report selection in Outbox & All Stations list. {TP7}
   * Test & refine layouts for smaller tablets, lower-than-average resolutions.
   * Statistics needs more work. For landscape partial width modes, only works well with larger widths. The line charts in particular are problems:
@@ -16,7 +17,6 @@ _See also the GitHub project "Issues" for more about many of these._
   * Further testing of Search (& its changed web service).  Are further adjustments needed to the following?
     * sort/filter functionality.
     * functions that map search web service results to TP8 structures.
-  * Finish checking if Patient ID is already in use, giving feedback to user (Issue #21).  This guards against the most common source of field problems.  {TP7}: _Provides feedback by turning report fields orange and locks some of them.  Note that web service used by TP7 to do this is deprecated, so some complications._
 
 ### Ideas for Feature Improvements in Subsequent Releases
 _These provisional ideas are grouped by importance and priority, with Tier 1 being highest.  However, the ordering is subject to change over time based on the needs and interests of external and internal project participants._
