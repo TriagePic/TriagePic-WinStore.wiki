@@ -1,6 +1,9 @@
 _This page is an archive of information that appears under Details/Notes in the Store listing for each TriagePic update.  For more details, see the [[Developer Release Notes]] in the month of the Store release, and immediately preceding months. Copy marked as "Planned" is subject to change._
 
-##Release 4, July 2015 [Soon]
+##Release 5, August 2015
+Software Version 3.5. This upgrade is required. The app now prefers the wording "Mass Casualty ID" over "Patient ID". For a New Report, a check is now made if a Mass Casualty ID has already been reported; if so, a message appears (e.g., "Used - TriageTrak"), all entry fields turn orange, and Send is disabled. In New Report and Edit Report pages, buggy layouts in narrow landscape modes are fixed.  A fresh fetch of "All Stations" reports is done whenever you visit that page (connectivity allowing).  During such a fetch, you'll see "(...)" in the count field, and a progress subtitle, e.g., "Get reports for this event [step 1 of 5]". Some "All Stations" bugs were fixed too. The User Guide can be reached faster through a Help button in the lower app bar of the Home page.
+
+##Release 4, July 2015
 Software Version 3.4. This upgrade is required. Encompassing a major restructuring, from legacy 8.0 to 8.1 code, there are now page layouts for partial-width landscape modes, targeting tablets and other screens of average to large sizes and resolutions. A number of bugs were also squashed. 
 
 ##Release 3, March 2015
