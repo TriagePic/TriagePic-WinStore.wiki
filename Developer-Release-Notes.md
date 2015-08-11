@@ -1,7 +1,10 @@
 TriagePic-WinStore has been developed mainly by Glenn Pearson, a contract software developer working at NLM.  Glenn retired in January, 2014, but is still building this project part-time since then. The Notes below should be read in that context.  Additional credits and definitions of acronyms are given at the bottom.
 
+## August, 2015
+_Release 5 (aka version 3.5) was pushed to GitHub on Aug. 11 and submitted to Store_
+
 ## July, 2015
-_Begin work on Release 5 (version 3.5), not yet pushed to GitHub:_
+_Work on Release 5 (version 3.5), which is not pushed to GitHub until August:_
   * Bug (Issue #25): when reports are fetched into All Stations, if their mass-casualty IDs have a prefix from an organization other than app's current organization, the latter is prepended, ending up with two prefixes. Also a problem with "AUTO" prefixes. Fixed.
   * Dangling binding associated with LastSentMessage fixed (just compiler warning, no real effect).
   * UI and User Manual is being revised to prefer "Mass Casualty ID" over "Patient ID" (Issue #28; revising other documentation and internal variable names will await a future release.)
@@ -30,6 +33,7 @@ _Begin work on Release 5 (version 3.5), not yet pushed to GitHub:_
   * On the Home page, in the bottom app bar, there is now a Help button (?), which if pressed will bring up the default browser with the User Guide (e.g., here on the github wiki). To find a particular topic, the browser full-text search can be used, or the newly-provided table of contents.
   * Parallel but obsolete project TriagePic/TriagePic-WinStore is now entirely deleted from github.com.
   * Old copies of files not meant to be propagated to github.com (i.e., more recently listed in .gitignore) are deleted from latter.
+  * NLM projects were again pen tested. As part of this, the obsolete "TriagePic-Win8.1" side project was dropped and other files excluded from the distribution.
 
 ## June, 2015
 _Final work on Release 4 (version 3.4), pushed to GitHub on June 27th and on the Store later the same day:_
