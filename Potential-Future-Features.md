@@ -1,5 +1,8 @@
 {TP7} _= Feature present in Win7 TriagePic in some form._
 
+_These provisional ideas are grouped by importance and priority, with High-Priority being highest, Tier 1 next highest, and so on.  However, the ordering is subject to change over time based on the needs and interests of external and internal project participants._
+
+
 ### High-Priority - Features Ideally Planned for Next Release or Two
 _See also the GitHub project "Issues" for more about many of these._
   * Bug: If you change your org, the default patient ID prefix in New Report’s textbox doesn’t change to reflect it.
@@ -19,7 +22,6 @@ _See also the GitHub project "Issues" for more about many of these._
     * functions that map search web service results to TP8 structures.
 
 ### Ideas for Feature Improvements in Subsequent Releases
-_These provisional ideas are grouped by importance and priority, with Tier 1 being highest.  However, the ordering is subject to change over time based on the needs and interests of external and internal project participants._
 
 #### Tier 1
   * Maybe give up on "first name" "last name" distinction, go over to "given name" "family name", as API has it?
