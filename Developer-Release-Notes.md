@@ -16,8 +16,6 @@ _Work on Release 5 (version 3.5), which is not pushed to GitHub until August:_
     * Given that an ID without and with "AUTO" prefix is considered the same patient, 2 calls to above function are made, with both forms of ID.
     * Add "status" message about why conflict occurred. This is with shorter text than with TP7 and next to Mass Casualty ID, NOT at page bottom. Messages if conflict are: "Used - in Outbox", "Used - TriageTrak", and (if can't determine) "Used? Assume not".
     * The Send button cannot be enabled if ID conflict.
-  * Still to do:
-    * lock/disable entry when orange.
   * Most of the foregoing layout changes to NewReport were copied to ViewEditReport, but generally not the functions, because of the anticipated different functionality in ViewEditPage.
   * Changes were made to "All Stations" functionality. In particular, a fresh fetch from TT is done (if connectivity allows) for the current event:
      1. on app startup, as before;
@@ -33,7 +31,6 @@ _Work on Release 5 (version 3.5), which is not pushed to GitHub until August:_
   * On the Home page, in the bottom app bar, there is now a Help button (?), which if pressed will bring up the default browser with the User Guide (e.g., here on the github wiki). To find a particular topic, the browser full-text search can be used, or the newly-provided table of contents.
   * Parallel but obsolete project TriagePic/TriagePic-WinStore is now entirely deleted from github.com.
   * Old copies of files not meant to be propagated to github.com (i.e., more recently listed in .gitignore) are deleted from latter.
-  * NLM projects were again pen tested. As part of this, the obsolete "TriagePic-Win8.1" side project was dropped and other files excluded from the distribution.
 
 ## June, 2015
 _Final work on Release 4 (version 3.4), pushed to GitHub on June 27th and on the Store later the same day:_
