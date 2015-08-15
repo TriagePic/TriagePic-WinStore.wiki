@@ -1,3 +1,5 @@
+_See also "Code Methodology and Dependencies"_
+
 Each user-interface page in a WinStore app is represented as a XAML (.xaml) and  corresponding C# (.cs) file.  These together define an object class for each page and its layout.  The XAML is mostly but not exclusively about layout; the C# is mostly but not exclusively about behavior.
 
 Suggested reference for new WinStore developers:
