@@ -4,7 +4,7 @@ Welcome to the TriagePic-WinStore Wiki!
 ![widetriagepiclogo 310x150](https://cloud.githubusercontent.com/assets/5719321/5965062/0f45a420-a7c7-11e4-9f91-bf4f0c6c9dd5.png)
 
 ### Latest Release in Windows Store
-  * Release 4, July, 2015. Software version 3.4
+  * Release 5, August, 2015. Software version 3.5
   * [App Listing in Windows Store](http://apps.microsoft.com/windows/app/triagepic/1043b4f8-ea54-41e2-9361-7dc1aa9ed847)
 
 ### Overview for Everyone
@@ -82,8 +82,8 @@ This app has not been tested on ARM devices (i.e., RT) at NLM, but a field teste
 TP8 is under on-going development.  Consider what is in the Store a beta release, for which your patience is appreciated.
 
 The code was first developed under Windows 8.0 on Intel devices, and conversion to 8.1 began in mid-2014, under Visual Studio Express 2013. By December, 2014, there were two forks under parallel development:
-* The original fork, called "TriagePic-WinStore", which started as a "minimal port to 8.1".  This works and is the source of the Store releases, but (as of Release 2) still has compile-time warnings about deprecated functionality.
-* The alternative fork, called "TriagePic-8.1", which can be considered as "experimental maximal port to 8.1" (but is not fully working, particularly split screens).  It tries to handle partial-screen landscape mode better.  Some capabilities from this have been copied over to TriagePic-WinStore, a process expected to continue.
+* The original fork, called "TriagePic-WinStore", which started as a "minimal port to 8.1".  This worked and has been the source of the Store releases, but (as of Release 2) still had compile-time warnings about deprecated functionality.
+* An alternative fork, called "TriagePic-8.1", was developed as an "experimental maximal port to 8.1". While never fully working (particularly split pages), it did handle partial-screen landscape mode better.  Helpful capabilities from this were copied over to TriagePic-WinStore. Circa Release 5, this obsolete alternative fork was deleted.
 
 At this time, it is not planned to test or certify for ARM devices at NLM. However, a field tester with a Surface Pro 2 tablet was able to successfully send in a patient report.
 
