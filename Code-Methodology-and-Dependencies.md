@@ -1,3 +1,5 @@
+_See also "Overview of Code Structure"_
+
 TriagePic is written in C#/XAML and built with VS Express 2012 for Windows 8.1 or its successor, with the NuGet package manager extension for 3rd party libraries.
 
 ## Credentials
