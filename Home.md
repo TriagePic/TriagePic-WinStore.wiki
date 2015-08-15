@@ -85,7 +85,7 @@ The code was first developed under Windows 8.0 on Intel devices, and conversion 
 * The original fork, called "TriagePic-WinStore", which started as a "minimal port to 8.1".  This worked and has been the source of the Store releases, but (as of Release 2) still had compile-time warnings about deprecated functionality.
 * An alternative fork, called "TriagePic-8.1", was developed as an "experimental maximal port to 8.1". While never fully working (particularly split pages), it did handle partial-screen landscape mode better.  Helpful capabilities from this were copied over to TriagePic-WinStore. Circa Release 5, this obsolete alternative fork was deleted.
 
-At this time, it is not planned to test or certify for ARM devices at NLM. However, a field tester with a Surface Pro 2 tablet was able to successfully send in a patient report.
+At this time, it is not planned to test or certify for ARM devices at NLM. However, a field tester with a Surface 2 tablet was able to successfully send in a patient report.
 
 TriagePic is not a standalone product, although it can be used in offline mode.  To be useful, it must report using "PLUS" custom web services to an instance of NLM's "TriageTrak".  By default, the code reports to the demonstration instance https://triagetrak.nlm.nih.gov.  The TriagePic user will need "hospital staff" (or, if your own instance, "hospital administrator") credentials at TriageTrak in order to report there.
 
