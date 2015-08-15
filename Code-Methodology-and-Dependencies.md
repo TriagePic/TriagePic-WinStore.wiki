@@ -4,6 +4,8 @@ TriagePic is written in C#/XAML and built with VS Express 2012 for Windows 8.1 o
 
 To perform a build, the developer will have to self-generate (e.g., in Visual Studio) a certificate file "TP8_TemporaryKey.pfx" associated with the login account. To release to the Store, the developer will have to login into Visual Studio with a valid Microsoft Store account, and generate (VS and the Store in collaboration) a "TP8_StoreKey.pfx" certificate file. These files are NOT distributed through github.com.  (If you rename the Solution/Project file to something other than "TP8", then these files will be correspondingly named.)
 
+NLM CEB developers ONLY have access to TP8_StoreKey.pfx at https://wiki.nlm.nih.gov/confluence/display/PL/TP8+Code+Signing+Information .
+
 ## NuGet Packages
 
 The following libraries were installed into VS and the TP8 project using the NuGet Package Manager within VS:
