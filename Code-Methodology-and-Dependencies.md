@@ -7,20 +7,27 @@ To perform a build, the developer will have to self-generate (e.g., in Visual St
 NLM CEB developers ONLY have access to TP8_StoreKey.pfx at https://wiki.nlm.nih.gov/confluence/display/PL/TP8+Code+Signing+Information .
 
 ## NuGet Packages
+_As of Release 5_
 
-The following libraries were installed into VS and the TP8 project using the NuGet Package Manager within VS:
+The following libraries were installed into VS and the TP8 project using the NuGet Package Manager within VS (see Project/Manage NuGet Packages...):
 
-  * Callisto, by Tim Heuer.  Use in TP8 project: subcategory flyouts for main App Settings
-    * WARNING for Win8.0 branch.  Latest Callisto didn't load into Win 8.0.  Had to use back-dated one.  Main trunk (when pushed to GitHub) will use latest Callisto.
-  * Json.Net [Newtonsoft.Json] by James Newton-King.  Use in project:  Parse results from TriageTrak web service calls, e.g., SearchWithAuth().
-  * WinRT Xaml Toolkit [WinRTXamlToolkit]  Silverlight XAML/C# controls ported first to WFC then RT.  Pre-requisite for next item.
-  * WinRT Xaml Toolkit - Data Visualization Controls [WinRTXamlToolkit.Controls.DataVisualization] Also ported.  Use in project: "Statistics" charting
+### Packages Currently Used
+  * Json.Net [Newtonsoft.Json] 5.0.6, by James Newton-King.  Use in project:  Parse results from TriageTrak web service calls, e.g., Search().
+  * WinRT Xaml Toolkit [WinRTXamlToolkit] 1.3.7.2 . Silverlight XAML/C# controls ported first to WFC then RT.  Pre-requisite for next item.
+  * WinRT Xaml Toolkit - Data Visualization Controls [WinRTXamlToolkit.Controls.DataVisualization] 1.3.7.2 . Also ported.  Use in project: "Statistics" charting.
+
+### Packages Not Currently Used
+_But in build as of Release 5, and mentioned in commented-out code_
+
+  * Callisto, 1.2.6 by Tim Heuer.  Use in project during early 8.0 days: subcategory flyouts for main App Settings. Note: Callisto also has a version of the two WinRT Xaml Toolkit libraries (which in theory might be better maintained), but the separate libs actually used were easier to get linked in.
+  * MyToolkit, 1.9.0. Experiment in dynamic binding; problem was addressed in another way.
+  * WinRTTimeZones, 0.7.4. Might be useful for time zone derivation in future.
 
 ## Other Libraries
 
-Besides packages downloadable with NuGet, TP8 uses a separately-built popup/flyout library, PopupHelpers.Lib.  A description of it is [here](http://socialeboladev.wordpress.com/2012/10/14/turn-any-usercontrol-into-a-pleasing-dialogflyout-in-windows-8/), which includes a link to the .zipped VS project [here](https://app.box.com/s/0dmu5fqx4tpfw4l528j9).  This was built as a separate local project (not included here in this GitHub project).  For initial debug, the resulting .dll, .pdb, and .pri were copied over to TP8/bin/Debug and a reference to the dll created in the TP8 project.  Later, TP8 just used a reference to PopupHelpers/Release/...
+Besides packages downloadable with NuGet, TP8 uses a separately-built popup/flyout library, PopupHelpers.Lib.  A description of it is [here](http://socialeboladev.wordpress.com/2012/10/14/turn-any-usercontrol-into-a-pleasing-dialogflyout-in-windows-8/), which includes a link to the .zipped VS project [here](https://app.box.com/s/0dmu5fqx4tpfw4l528j9).  This was built as a separate local 8.1-target project (not included here in this GitHub project).  For initial debug, the resulting .dll, .pdb, and .pri were copied over to TP8/bin/Debug and a reference to the dll created in the TP8 project.  Later, TP8 just used a reference to PopupHelpers/Release/...
 
-It should be noted that PopupHelpers was integrated long before Callisto, and maybe the latter's flyouts would do the job as well.  Didn't feel like reprogramming.  And maybe a Win 8.1 version of TP8 has other options.  (PopupHelpers.Lib must be separately targeted and compiled for Win8.0 branch and main 8.1 trunk.)
+As of Release 5, it is used in SortFlyout.cs, FilterFlyout.cs, and StartupWizUserControl.cs. PopupHelpers was integrated during early 8.0 development (i.e., long before Callisto). Some of its early uses have now been replaced by Win 8.1 native calls; remaining uses were harder to replace, but possibly could be with further investigation.
 
 ## About the Charting Package.
 As mentioned above, TP8 uses "WinRT Xaml Toolkit", and its "Data Visualization Controls" extension, for piecharts, bar charts, and line charts.  This is an OK library, chosen because it is both no-cost and open-source.  It was originally developed by a Microsoft Silverlight team, since disbanded when Silverlight development was stopped.  It was ported first to WFC, then (by a different developer) to RT. (It is vaguely recalled that there is a version of this in Callisto, but the stand-alone version integrated more easily.  In theory, if there's any further development of this library, it is more likely in Callisto.)
