@@ -10,7 +10,7 @@ _Release 5 (aka version 3.5) was pushed to GitHub and submitted to Store on Aug 
 _Work on Release 5 (version 3.5), which is not pushed to GitHub until August:_
   * Bug (Issue #25): when reports are fetched into All Stations, if their mass-casualty IDs have a prefix from an organization other than app's current organization, the latter is prepended, ending up with two prefixes. Also a problem with "AUTO" prefixes. Fixed.
   * Dangling binding associated with LastSentMessage fixed (just compiler warning, no real effect).
-  * UI and User Manual is being revised to prefer "Mass Casualty ID" over "Patient ID" (Issue #28; revising other documentation and internal variable names will await a future release.)
+  * UI and User Manual are being revised to prefer "Mass Casualty ID" over "Patient ID" (Issue #28; revising other documentation and internal variable names will await a future release.)
   * In narrow layouts, Mass Casualty ID field doesn't show enough digits (unless you scroll horizontally), and [-] button (to right of [+] button disappears due to clipping. Solved for these layouts by reducing text fontsize and width of Mass Casualty ID, and reducing button left margins.  (New button styles also introduced for this.)
   * Work started on Issue #21, "Checking if Patient ID is already in use, giving feedback to user", to guard against the most common source of field problems. So far:
     * Added new low-level function LPF_SOAP.IsPatientIdAlreadyInUseForCurrentEvent(string patientID)
