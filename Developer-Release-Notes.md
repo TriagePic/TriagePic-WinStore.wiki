@@ -1,6 +1,9 @@
 TriagePic-WinStore has been developed mainly by Glenn Pearson, a contract software developer working at NLM.  Glenn retired in January, 2014, but is still building this project part-time since then. The Notes below should be read in that context.  Additional credits and definitions of acronyms are given at the bottom.
 
 ## August, 2015
+_Work on Release 6 (version 3.6), which is not yet pushed to GitHub:_
+  * After a patient report is Discarded in Edit Report, when returning to view the Outbox or All Stations list, if that patient report had been the selection, a new selection is now automatically made: the top of the list. (A "smarter" choice is hard because of dynamic refresh & sorting.) {TP7, but may differ in selection}
+
 _Release 5 (aka version 3.5) was pushed to GitHub and submitted to Store on Aug 11. Accepted shortly thereafter._
 
 ## July, 2015
