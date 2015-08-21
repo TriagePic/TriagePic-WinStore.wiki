@@ -7,7 +7,8 @@ _These provisional ideas are grouped by importance and priority, with High-Prior
 _See also the GitHub project "Issues" for more about many of these._
   * Bug: If you change your org, the default patient ID prefix in New Report’s textbox doesn’t change to reflect it.
   * Further work on Issue #21, "Check if Patient ID already in use":
-    * Need new web service function to check on whether AUTO ID is reserved by someone but not yet used. When available, use it.
+    * Need new web service function to check on whether AUTO ID is reserved by someone but not yet used. [Requested Aug 21 in NLM Jira]. When available, use it.
+    * Write-up wiki page about "Reserved MCID" system, e.g., "AUTO<Prefix>001" and "<Prefix>001" would be considered a conflict.
     * Maybe look at image filenames like TP7 does, for more hits [but may be sandbox'd file issues for access].
     * When there is an ID conflict, the fields turn orange, and the Send button is disabled. TP7 takes the additional step of disabling most entry fields, selection of zone, etc. Do likewise?
   * After patient report "delete", need to make another report selection in Outbox & All Stations list. {TP7}
@@ -31,11 +32,12 @@ _See also the GitHub project "Issues" for more about many of these._
   * Test with Windows 10
   * Possibly replace all-brown body of camera in logo .jpgs with 4 primary color quadrants: (top row) red, black, (bottom row) yellow, green. {TP7}
   * Captions entered in New Report not appearing on web site. Probably problem with latter.
-  * Need to understand "Reserved PID" system better. Is "AUTO<Prefix>001" and "<Prefix>001" a conflict, or are these considered 2 different address spaces?
 
 #### Tier 2
   * For split screens, the Sort flyout (using an iPopup control) didn't appear for partial-width landscape. As a workaround, these now use the non-flyout version first developed for Snapped size. Drawback: app background content is made black, and dispatch of Sort pane is only by its back button, not tap on app background.  Suggestion: experiment by replacing iPopup with newer Win8.1 flyout controls (maybe change to menu style for Sort). Also applies to Filter.
   * Further improvements to first-time startup "wizard", e.g.: add event-chooser.  (This was dropped earlier because of problems, similar to problems with event-chooser on Checklist page.  But June fix to data lists behind Checklist event chooser probably also solved the wizard problem too.) {TP7}
+  * Allow edit & resent of records in All Stations list, not originated from this device.
+  * Allow delete of records in All Stations list, not originated from this device.
   * All Stations fetch/search - remove 250-report limits on fetch (requires more elaborate memory management) {TP7}
   * Similarly, revisited Outbox fetch, that concatenates events and so can exceed 250 reports.
   * Preservation of XML data content across app uninstall/reinstall, including update from Store.  In particular, Outbox contents. {TP7}: _preserves XML files on update from TT web site using ClickOnce technology._  Possibilities:
