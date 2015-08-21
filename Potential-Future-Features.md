@@ -11,7 +11,6 @@ _See also the GitHub project "Issues" for more about many of these._
     * Write-up wiki page about "Reserved MCID" system, e.g., "AUTO<Prefix>001" and "<Prefix>001" would be considered a conflict.
     * Maybe look at image filenames like TP7 does, for more hits [but may be sandbox'd file issues for access].
     * When there is an ID conflict, the fields turn orange, and the Send button is disabled. TP7 takes the additional step of disabling most entry fields, selection of zone, etc. Do likewise?
-  * After patient report "delete", need to make another report selection in Outbox & All Stations list. {TP7}
   * Test & refine layouts for smaller tablets, lower-than-average resolutions.
   * Statistics needs more work. For landscape partial width modes, only works well with larger widths. The line charts in particular are problems:
     * The horizontal axis has been mostly constrained to integer days, instead of auto-expanding to hourly (with unuseful labeling), by padding with days before and after. But not yet handling changes to visual state, to recalculate padding and redisplay.  And ad hoc padding calculation may need refinement.
