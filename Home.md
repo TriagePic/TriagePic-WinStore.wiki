@@ -3,6 +3,9 @@ Welcome to the TriagePic-WinStore Wiki!
 
 ![widetriagepiclogo 310x150](https://cloud.githubusercontent.com/assets/5719321/5965062/0f45a420-a7c7-11e4-9f91-bf4f0c6c9dd5.png)
 
+### IMPORTANT NOTICE - OUTAGE ###
+TriagePic for Windows Store is currently not working. This is due to a Microsoft-incompatible change made to the specification (wsdl) of TriageTrak's web services on August 26, 2015. A fix awaits.
+
 ### Latest Release in Windows Store
   * Release 5, August, 2015. Software version 3.5
   * [App Listing in Windows Store](http://apps.microsoft.com/windows/app/triagepic/1043b4f8-ea54-41e2-9361-7dc1aa9ed847)
