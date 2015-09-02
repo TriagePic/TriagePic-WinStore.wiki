@@ -3,10 +3,13 @@ TriagePic-WinStore has been developed mainly by Glenn Pearson, a contract softwa
 ### IMPORTANT NOTICE - OUTAGE ###
 TriagePic for Windows Store is currently not working. This is due to a Microsoft-incompatible change made to the specification (wsdl) of TriageTrak's web services on August 26, 2015. A fix awaits.
 
+## September, 2015
+
 ## August, 2015
 _Work on Release 6 (version 3.6), which is not yet pushed to GitHub:_
+  * An August 26th change to the TT wsdl, introduced Microsoft-incompatible spaces into the portType name. This broke the web service for deployed TP8. And updating the Service Reference failed at compile time for under-development TP8. On Sept 2, the spaces were removed from production TT. Which should allow resumption of development.)
+  * During a new install, if connectivity to TT was unavailable (specifically, unable to fetch a non-null list of organizations), the app would crash when trying to validate username & password. Now it show an error text and EXIT button in the New Install wizard.  (The null list of organizations was a manifestation of the TT web service change, seen before the TP8 Service Reference was updated.)
   * After a patient report is Discarded in Edit Report, when returning to view the Outbox or All Stations list, if that patient report had been the selection, a new selection is now automatically made: the top of the list. (A "smarter" choice is hard because of dynamic refresh & sorting.) {TP7, but may differ in selection}
-  * During a new install, if connectivity to TT was unavailable (specifically, unable to fetch a non-null list of organizations), the app would crash when trying to validate username & password. Now it show an error text and EXIT button in the New Install wizard.  (The ultimate cause of this was determined to be the August 26th change to the TT wsdl, which introduced Microsoft-incompatible spaces into the portType name. Removing the spaces should allow resumption of development.)
   * Reports now include a first-message-sent datetime and timezone. So when a report is edited and then resent, these new fields retain the original info, in effect the patient arrival time.
   * When TP8 is re-installed (e.g., after a new Release), the process that reconstructs the Outbox data from TT now does the first-message-sent fields too. (Due to TT retained-data limitations, reconstruction will be reasonably good but somewhat imperfect. TO DO: document this process.)
   * A report's details viewed in the Outbox have traditionally included the datetime of the most-recent report version. This appeared as two lines: in reported-timezone and UTC formats.  Now, if the report was updated (determined by the arrival time and most-recent update differing by more than 60 seconds to allow for device-server time discrepancies), there will be 4 lines: two prefixed by "Arrival:", two by "Updated:".
