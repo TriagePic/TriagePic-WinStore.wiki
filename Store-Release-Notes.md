@@ -3,6 +3,9 @@ TriagePic for Windows Store is currently not working. This is due to a Microsoft
 
 _This page is an archive of information that appears under Details/Notes in the Store listing for each TriagePic update.  For more details, see the [[Developer Release Notes]] in the month of the Store release, and immediately preceding months. Copy marked as "Planned" is subject to change._
 
+##Release 6, September 2015 [Forthcoming]
+Software Version 3.6. This upgrade is required, because of changes to the web service URL. Earlier versions will no longer launch. Otherwise, the main improvement is better retention and display of patient arrival date and time, not just the date and time of most-recent report update. This is most evident in the Outbox, where if you update a report from your device, you will subsequently see, in the Outbox details for that report, both "Arrival" and "Updated" timestamps.
+
 ##Release 5, August 2015
 Software Version 3.5. This upgrade is required. The app now prefers the wording "Mass Casualty ID" over "Patient ID". For a New Report, a check is now made if a Mass Casualty ID has already been reported; if so, a message appears (e.g., "Used - TriageTrak"), all entry fields turn orange, and Send is disabled. In New Report and Edit Report pages, buggy layouts in narrow landscape modes are fixed.  A fresh fetch of "All Stations" reports is done whenever you visit that page (connectivity allowing).  During such a fetch, you'll see "(...)" in the count field, and a progress subtitle, e.g., "Get reports for this event [step 1 of 5]". Some "All Stations" bugs were fixed too. The User Guide can be reached faster through a Help button in the lower app bar of the Home page.
 
