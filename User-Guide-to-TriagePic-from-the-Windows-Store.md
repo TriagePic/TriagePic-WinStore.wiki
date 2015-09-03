@@ -1,10 +1,10 @@
 ![widetriagepiclogo 310x150](https://cloud.githubusercontent.com/assets/5719321/5965062/0f45a420-a7c7-11e4-9f91-bf4f0c6c9dd5.png)
 
 ### IMPORTANT NOTICE - OUTAGE ###
-TriagePic for Windows Store is currently not working. This is due to a Microsoft-incompatible change made to the specification (wsdl) of TriageTrak's web services on August 26, 2015. A fix awaits.
+TriagePic for Windows Store is currently not working. This is due to a Microsoft-incompatible change made to the specification (wsdl) of TriageTrak's web services on August 26, 2015. A fix awaits Release 6.
 
-## Updated July 2015
-* Applies to TriagePic-WinStore Version 3.5, which is Release 5 in the Windows Store 
+## Updated September 2015
+* Applies to TriagePic-WinStore Version 3.6, which is Release 6 in the Windows Store 
 
 ## Table of Contents for this User Guide
 _Tip: For other related documents, see the "Pages" box to the right. In particular within that alphabetic listing, the wiki "Home" page is a great place to start. This document is "User Guide..."_
@@ -262,6 +262,8 @@ The Outbox has reports that were sent, or re-sent, from this device only, and th
 
 The reports are shown as a vertically-scrolling list of cards.  In landscape mode, this list is to the left, with the currently selected report shown in more detail at right.  In some modes, the list and detail views are on separate screens, that you can navigate back and forth.
 
+The detail view includes (revised in Release 6) the date and time when the patient "Arrived" (or more precisely, when the first report was sent), expressed in both local-timezone and universal (UTC) times.  If you edited and resent the report from the same device, then the most-recent "Updated" local and UTC times are also shown.
+
 In the upper-right hand corner (of whichever view has the list), there's a Sort icon button.  This brings out a flyout panel that allows the sort order in the list to be changed.  There is an ascending/descending control, and a carousel control with various sort fields lists.  The list is not sorted until the flyout is dismissed (done by tapping on the main page).
 
 The choice for filters and sort will be indicated in abbreviated form in the subtitle, and the post-filtering number of items.
@@ -282,7 +284,7 @@ To minimize stale data, a fresh fetch is performed, if possible, taking a few se
   * the sort option is changed, or the "My Org Only" checkbox toggled.
 
 By "if possible", we mean if connectivity is adequate, not "red". If a fresh fetch is not possible, the last successful fetch will be shown instead. Other aspects:
-  * If a fetch is in progress, the report count in the All Stations title usually will show "(...)".  Also (new to version 3.5), the subtitle that ordinarily shows the sort order will momentarily give you a progress message about the fetch, e.g., "Get reports for this event [step 2 of 5]".  
+  * If a fetch is in progress, the report count in the All Stations title usually will show "(...)".  Also, the subtitle that ordinarily shows the sort order will momentarily give you a progress message about the fetch, e.g., "Get reports for this event [step 2 of 5]".  
   * There is local disk caching of all-station reports for the current event.  If you change the current event, the cache will be flushed.
   * For now, you are not allowed to edit and resend a report item found in All Stations.  If it is not available in the Outbox, go to the TriageTrak web site to alter it. 
   * Be aware that TriageTrak does not dynamically notify TriagePic when a new or updated report occurs; nor does TriagePic constantly poll for such updates.  
@@ -307,7 +309,7 @@ Tapping on a particular patient result will bring it up as a detail in flip view
 For a given detail [and this is recommended only when within the Outbox group at this time), tap on the photo area, or use the bottom app bar's Edit icon button, to bring up appropriate the Edit Report page.  As discussed earlier, from there the report may be deleted as well.
 
 ### Statistics
-This provides graphical visualization of the Outbox data.  Tapping the Statistics tile will bring up a series of 7 pages, that are flipped through by horizontal swiping (or with a keyboard, left or right arrow).  We discuss them in appearance order. In some cases (e.g., wedges of pie charts), one can mouse-hover or touch-and-hold to see additional information about a datum. Data is grouped using the local date at the time and place of report (not UTC date). (Be aware that editing and re-sending a report will currently use the re-send date in Statistics. This should be changed to the original send date in a future release.) 
+This provides graphical visualization of the Outbox data.  Tapping the Statistics tile will bring up a series of 7 pages, that are flipped through by horizontal swiping (or with a keyboard, left or right arrow).  We discuss them in appearance order. In some cases (e.g., wedges of pie charts), one can mouse-hover or touch-and-hold to see additional information about a datum. Data is grouped (revised in Release 6) using the local arrival date at the time and place of report (not UTC date). 
 
 **Figure 8. First page of Statistics**
 As of version 3.4, the layout is different than shown here... a new top subtitle is "Arrivals through this Station (in Outbox)", and the above-chart titles are a bit shorter but more meaningful.
