@@ -15,7 +15,7 @@ _See also the GitHub project "Issues" for more about many of these._
   * Statistics needs more work. For landscape partial width modes, only works well with larger widths. The line charts in particular are problems:
     * The horizontal axis has been mostly constrained to integer days, instead of auto-expanding to hourly (with unuseful labeling), by padding with days before and after. But not yet handling changes to visual state, to recalculate padding and redisplay.  And ad hoc padding calculation may need refinement.
     * Chart still a bit too tall in portrait mode/10.6"/1366x768 rez.
-  * If a message is resent (possibly multiple times), Statistics will categorize a casualty record as the datetime of last resend. This is misleading, in that the charts purport to show when the casualty arrived. Data in the Outbox may be currently insufficient to do the right thing... may require change to web service (and getting back reported time zone would help too).
+  * When rebuilding Outbox data from TT, data retrieved from TT is somewhat insufficient... may require change to web service (and getting back reported time zone would help too).
   * Look into why resending a message can insert an empty message in Outbox (seen earlier in Statistics).
   * Further testing of Search (& its changed web service).  Are further adjustments needed to the following?
     * sort/filter functionality.
