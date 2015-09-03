@@ -1,9 +1,11 @@
 TriagePic-WinStore has been developed mainly by Glenn Pearson, a contract software developer working at NLM.  Glenn retired in January, 2014, but is still building this project part-time since then. The Notes below should be read in that context.  Additional credits and definitions of acronyms are given at the bottom.
 
 ### IMPORTANT NOTICE - OUTAGE ###
-TriagePic for Windows Store is currently not working. This is due to a Microsoft-incompatible change made to the specification (wsdl) of TriageTrak's web services on August 26, 2015. A fix awaits.
+TriagePic for Windows Store is currently not working. This is due to a Microsoft-incompatible change made to the specification (wsdl) of TriageTrak's web services on August 26, 2015. A fix awaits Release 6.
 
 ## September, 2015
+_Release 6 (version 3.6) pushed to GitHub and submitted to Store September 3rd._
+  * Release 6 finalized, with work completed on the new arrival fields (WhenLocalTimeMsg1 and TimezoneMsg1), mapping their contents from a TT fetch when needed, adjusting the display of this information in Outbox list (including timezone inference), and using these new fields in Statistics. These aspects are described in more detail in August's notes.
 
 ## August, 2015
 _Work on Release 6 (version 3.6), which is not yet pushed to GitHub:_
@@ -11,8 +13,10 @@ _Work on Release 6 (version 3.6), which is not yet pushed to GitHub:_
   * During a new install, if connectivity to TT was unavailable (specifically, unable to fetch a non-null list of organizations), the app would crash when trying to validate username & password. Now it show an error text and EXIT button in the New Install wizard.  (The null list of organizations was a manifestation of the TT web service change, seen before the TP8 Service Reference was updated.)
   * After a patient report is Discarded in Edit Report, when returning to view the Outbox or All Stations list, if that patient report had been the selection, a new selection is now automatically made: the top of the list. (A "smarter" choice is hard because of dynamic refresh & sorting.) {TP7, but may differ in selection}
   * Reports now include a first-message-sent datetime and timezone. So when a report is edited and then resent, these new fields retain the original info, in effect the patient arrival time.
-  * When TP8 is re-installed (e.g., after a new Release), the process that reconstructs the Outbox data from TT now does the first-message-sent fields too. (Due to TT retained-data limitations, reconstruction will be reasonably good but somewhat imperfect. TO DO: document this process.)
-  * A report's details viewed in the Outbox have traditionally included the datetime of the most-recent report version. This appeared as two lines: in reported-timezone and UTC formats.  Now, if the report was updated (determined by the arrival time and most-recent update differing by more than 60 seconds to allow for device-server time discrepancies), there will be 4 lines: two prefixed by "Arrival:", two by "Updated:".
+  * When TP8 is re-installed (e.g., after a new Release), the process that reconstructs the Outbox data from TT now does the first-message-sent fields too. (Due to TT retained-data limitations, reconstruction will be reasonably good but somewhat imperfect. Timezones (of original and updates messages) are left blank during reconstruction. During display, these may be inferred. TO DO: document this process.)
+  * A report's details viewed in the Outbox have traditionally included the datetime of the most-recent report version. This appeared as two lines: in reported-timezone and UTC formats.  Now, if the report was updated (determined by the arrival time and most-recent update differing by more than 60 seconds to allow for device-server time discrepancies), there will be 4 lines: two prefixed by "Arrival:" (for original local time and UTC), two by "Updated:".
+  * If, for the forgoing local times, timezones can be inferred (based on offset from UTC being compatible with devices current UTC offset, and assumption that device location has not changed timezone), then the timezones shown are footnoted with "* Timezone when reported is inferred."
+  * Outbox Statistics charts would previously categorize a report by the datetime of last resend for that casualty id. Now always uses the arrival time, using the new datetime field. (As for categorizations within pie or bar charts, they will still be based on the most-recent updated values known to the Outbox, not necessarily the original values.)
 
 _Release 5 (aka version 3.5) was pushed to GitHub and submitted to Store on Aug 11. Accepted shortly thereafter._
 
