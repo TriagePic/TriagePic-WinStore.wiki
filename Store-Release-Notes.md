@@ -1,9 +1,6 @@
-### IMPORTANT NOTICE - OUTAGE ###
-TriagePic for Windows Store is currently not working. This is due to a Microsoft-incompatible change made to the specification (wsdl) of TriageTrak's web services on August 26, 2015. A fix awaits.
-
 _This page is an archive of information that appears under Details/Notes in the Store listing for each TriagePic update.  For more details, see the [[Developer Release Notes]] in the month of the Store release, and immediately preceding months. Copy marked as "Planned" is subject to change._
 
-##Release 6, September 2015 [Forthcoming]
+##Release 6, September 2015
 Software Version 3.6. This upgrade is required, because of changes to the web service URL. Earlier versions will no longer launch. Otherwise, the main improvement is better retention and display of patient arrival date and time, not just the date and time of most-recent report update. This is most evident in the Outbox, where if you update a report from your device, you will subsequently see, in the Outbox details for that report, both "Arrival" and "Updated" timestamps. And in Statistics, the datetimes in every chart now represent the arrival times.
 
 ##Release 5, August 2015
