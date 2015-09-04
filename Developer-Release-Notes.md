@@ -1,10 +1,7 @@
 TriagePic-WinStore has been developed mainly by Glenn Pearson, a contract software developer working at NLM.  Glenn retired in January, 2014, but is still building this project part-time since then. The Notes below should be read in that context.  Additional credits and definitions of acronyms are given at the bottom.
 
-### IMPORTANT NOTICE - OUTAGE ###
-TriagePic for Windows Store is currently not working. This is due to a Microsoft-incompatible change made to the specification (wsdl) of TriageTrak's web services on August 26, 2015. A fix awaits Release 6.
-
 ## September, 2015
-_Release 6 (version 3.6) pushed to GitHub and submitted to Store September 3rd._
+_Release 6 (version 3.6) pushed to GitHub and submitted to Store September 3rd. Approved September 4th_
   * Release 6 finalized, with work completed on the new arrival fields (WhenLocalTimeMsg1 and TimezoneMsg1), mapping their contents from a TT fetch when needed, adjusting the display of this information in Outbox list (including timezone inference), and using these new fields in Statistics. These aspects are described in more detail in August's notes.
 
 ## August, 2015
