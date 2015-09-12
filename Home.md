@@ -1,11 +1,13 @@
 # TriagePic for Windows Store
 Welcome to the TriagePic-WinStore Wiki!
 
-![widetriagepiclogo 310x150](https://cloud.githubusercontent.com/assets/5719321/5965062/0f45a420-a7c7-11e4-9f91-bf4f0c6c9dd5.png)
+![widetriagepiclogo 310x150](https://cloud.githubusercontent.cDom/assets/5719321/5965062/0f45a420-a7c7-11e4-9f91-bf4f0c6c9dd5.png)
 
 ### Latest Release in Windows Store
   * Release 6, September, 2015. Software version 3.6
   * [App Listing in Windows Store](http://apps.microsoft.com/windows/app/triagepic/1043b4f8-ea54-41e2-9361-7dc1aa9ed847)
+  * Developed and released for Windows 8.1. Windows 8.0 version no longer available.
+  * Testing of compatibility with Windows 10 planned for 3Q 2015 (awaits new hardware).
 
 ### Overview for Everyone
 _Below is the main description from the Windows Store of the latest released version, slightly adapted for this wiki page._
@@ -79,13 +81,13 @@ This app has not been tested on ARM devices (i.e., RT) at NLM, but a field teste
   * CEB.  Communications Engineering Branch, within LHC.  LPF is a CEB project.
 
 ### Overview for Developers
-TP8 is under on-going development.  Consider what is in the Store a beta release, for which your patience is appreciated.
+TP8 development is on-going.  Consider what is in the Store a beta release, for which your patience is appreciated.
 
-The code was first developed under Windows 8.0 on Intel devices, and conversion to 8.1 began in mid-2014, under Visual Studio Express 2013. By December, 2014, there were two forks under parallel development:
-* The original fork, called "TriagePic-WinStore", which started as a "minimal port to 8.1".  This worked and has been the source of the Store releases, but (as of Release 2) still had compile-time warnings about deprecated functionality.
+The code was first developed under Windows 8.0 (no longer supported) on Intel devices, and conversion to 8.1 began in mid-2014, under Visual Studio Express 2013. By December, 2014, there were two forks under parallel development:
+* The original fork, called "TriagePic-WinStore", which started as a "minimal port to 8.1".  This became the source of the Store releases. Early releases still had compile-time warnings about deprecated functionality, which were eventually resolved.
 * An alternative fork, called "TriagePic-8.1", was developed as an "experimental maximal port to 8.1". While never fully working (particularly split pages), it did handle partial-screen landscape mode better.  Helpful capabilities from this were copied over to TriagePic-WinStore. Circa Release 5, this obsolete alternative fork was deleted.
 
-At this time, it is not planned to test or certify for ARM devices at NLM. However, a field tester with a Surface 2 tablet was able to successfully send in a patient report.
+At this time, it is not planned to test or certify for ARM devices at NLM. However, a field tester with a Surface 2 tablet was able to successfully send in a patient report. Testing of the app as-is under Windows 10 is planned; subsequent retargeting for Windows 10 is possible.
 
 TriagePic is not a standalone product, although it can be used in offline mode.  To be useful, it must report using "PLUS" custom web services to an instance of NLM's "TriageTrak".  By default, the code reports to the demonstration instance https://triagetrak.nlm.nih.gov.  The TriagePic user will need "hospital staff" (or, if your own instance, "hospital administrator") credentials at TriageTrak in order to report there.
 
