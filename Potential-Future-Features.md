@@ -5,6 +5,12 @@ _These provisional ideas are grouped by importance and priority, with High-Prior
 
 ### High-Priority - Features Ideally Planned for Next Release or Two
 _See also the GitHub project "Issues" for more about many of these._
+  * Test as-is with Windows 10. Considerations:
+    * Lack of 8.1 Charm bar. Situation is confusing as to what happens with 8.1 app. It appears that there are "Touch" and "Regular" UI modes (set by the task Bar's Action Menu) in devices that support both. In regular mode, the app will have a title bar (defaults to white with black app name), and you can use the right-mouse button (or a "hamburger icon"?) to see a pull down with charms. In touch mode, there's maybe a left-hand panel with them.
+    * Clicking "search" I think (because it involves an 8.1 Search Contract API) will open an 8.1 style search panel, rather than use the task bar/Cortana search box. Will search work? Will search hints (of names or MCIDs) work? Don't know.
+    * Testing likewise needed for "settings".
+    * When the app runs in a resizable windows (adjustable height now), it may not be usable in some sizes.
+  * Document results of Windows 10 testing in User Guide.
   * Bug: If you change your org, the default patient ID prefix in New Report’s textbox doesn’t change to reflect it.
   * Further work on Issue #21, "Check if Patient ID already in use":
     * Need new web service function to check on whether AUTO ID is reserved by someone but not yet used. [Requested Aug 21 in NLM Jira]. When available, use it.
@@ -28,7 +34,6 @@ _See also the GitHub project "Issues" for more about many of these._
   * Allow correction of Patient ID during editing of already-sent record. {TP7}
   * Build out of staff roster system (limited in first release; later, may need additional web service).  {TP7}: _has roster system, but one that is more rigid and limited than TP8_.
   * Test and/or document bar-coding of Patient ID (including its prefix) with external plug-in USB scanner (NLM has several models to test). {TP7}
-  * Test with Windows 10
   * Possibly replace all-brown body of camera in logo .jpgs with 4 primary color quadrants: (top row) red, black, (bottom row) yellow, green. {TP7}
   * Captions entered in New Report not appearing on web site. Probably problem with latter.
 
