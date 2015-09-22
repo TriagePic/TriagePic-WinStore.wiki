@@ -11,7 +11,6 @@ _See also the GitHub project "Issues" for more about many of these._
     * Testing likewise needed for "settings".
     * When the app runs in a resizable windows (adjustable height now), it may not be usable in some sizes.
   * Document results of Windows 10 testing in User Guide.
-  * Bug: If you change your org, the default patient ID prefix in New Report’s textbox doesn’t change to reflect it.
   * Further work on Issue #21, "Check if Patient ID already in use":
     * Need new web service function to check on whether AUTO ID is reserved by someone but not yet used. [Requested Aug 21 in NLM Jira]. When available, use it.
     * Write-up wiki page about "Reserved MCID" system, e.g., "AUTO<Prefix>001" and "<Prefix>001" would be considered a conflict.
