@@ -1,7 +1,8 @@
 ![widetriagepiclogo 310x150](https://cloud.githubusercontent.com/assets/5719321/5965062/0f45a420-a7c7-11e4-9f91-bf4f0c6c9dd5.png)
 
 ## Updated September 2015
-* Applies to TriagePic-WinStore Version 3.6, which is Release 6 in the Windows Store 
+* Applies to TriagePic-WinStore Version 3.6, which is Release 6 in the Windows Store.
+* This User Guide is oriented towards Windows 8.1. See also the supplementary document "[[Using TriagePic with Windows 10]]".
 
 ## Table of Contents for this User Guide
 _Tip: For other related documents, see the "Pages" box to the right. In particular within that alphabetic listing, the wiki "Home" page is a great place to start. This document is "User Guide..."_
@@ -24,7 +25,7 @@ _Tip: For other related documents, see the "Pages" box to the right. In particul
   * [Credits](#credits)
 
 ## Introduction
-This guide covers the main features of TriagePic for the Windows Store. You will need Windows 8.1 (or later) running on a (likely non-RT) tablet, laptop, or PC.  (Note also there are additional TriagePic versions for Windows 7, Android, and iOS; details will vary.)  Versions are called version "3.x", to align its versioning with the separate TriagePic for Windows 7.  (For TriagePic feature similarities and differences between these two platforms, see "[[Potential Future Features]]".)
+This guide covers the main features of TriagePic for the Windows Store. You will need Windows 8.1 or later running on a (likely non-RT) tablet, laptop, or PC.  (Note also there are additional TriagePic versions for Windows 7, Android, and iOS; details will vary.)  Versions are called version "3.x", to align its versioning with the separate TriagePic for Windows 7.  (For TriagePic feature similarities and differences between these two platforms, see "[[Potential Future Features]]".) See also the supplementary document "[[Using TriagePic with Windows 10]]".
 
 TriagePic, a hospital-based Windows Store app, helps quickly gather photos and minimal information about disaster victims arriving at a perimeter triage station, particularly to assist with family reunification. Photos can be gathered using the tablet's webcam (or from your Pictures library if provided by other sources). TriagePic offers auto-incrementing of mass casualty ID numbers, and can be used with a hospital's preprinted triage forms. As each patient is routed to a color-coded zone for treatment, information about that patient is sent to your hospital's specific instance of the TriageTrak web site, where it may be accessed by hospital reunification counselors and emergency managers.
 
