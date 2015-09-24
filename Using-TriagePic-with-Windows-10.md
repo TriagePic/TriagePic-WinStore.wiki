@@ -10,7 +10,7 @@ TriagePic for Windows Store is a Windows 8.1 Modern UI app, but not (at this tim
   * Use the "hamburger" icon in the title bar (see below) to invoke TriagePic's app bars and the Settings and Search functionalities (more below).
   * If your device provides touch, consider enabling automatic showing of the touch keyboard (see below).
 
-# More about Tablet and Desktop Modes
+## More about Tablet and Desktop Modes
 Using "Settings/System/Tablet mode":
   * tablet mode can be enabled/disabled
   * choice of mode at sign-on can be specified
@@ -18,7 +18,7 @@ Using "Settings/System/Tablet mode":
 
 Also, if tablet mode is enabled, switching between modes can be done manually, with an Action Center "Tablet mode".
 
-# More about Desktop Mode - Hamburger Icon
+## More about Desktop Mode - Hamburger Icon
 The title bar of a windowed app has a "hamburger" (3 horizontal line) icon in the upper left corner. If you click or tap this, you will see:
   * ...App Commands
   * Search
@@ -27,7 +27,7 @@ The title bar of a windowed app has a "hamburger" (3 horizontal line) icon in th
 
 All except Share are necessary for using TriagePic effectively. "App Commands" will make visible TriagePic's top and bottom app bars. "Search" will open a search pane (e.g., separate from the app window, on the right edge of the device).
 
-# More about Desktop Mode - Touch/Virtual Keyboard
+## More about Desktop Mode - Touch/Virtual Keyboard
 Suppose you often/always use touch rather than keyboard and mouse in Desktop Mode. This might be because you have a tablet or a convertible device, but generally prefer the UI of Desktop Mode to Tablet Mode. Then TriagePic (and many other apps) will be hard to use, unless you enable automatic showing of the touch keyboard.
 
 To do so, go to the global PC "Settings" and under the keyboard settings, specifically under "Typing", turn on "Automatically show the touch keyboard in windowed apps when there's no keyboard attached to your device".
