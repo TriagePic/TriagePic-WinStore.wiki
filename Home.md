@@ -64,6 +64,7 @@ This app has not been tested on ARM devices (i.e., RT) at NLM, but a field teste
   * Support Contact Info: [[Contacts]]
   * [[How To Get TriageTrak Credentials]]
   * [[User Guide to TriagePic from the Windows Store]]
+  * [[Using TriagePic with Windows 10]]
   * [[Store Release Notes]]
   * [[Retaining Local Data when Updating or Uninstalling then Reinstalling]]
   * Privacy Policy: [[App and System Permissions, Privacy, and Security]]
