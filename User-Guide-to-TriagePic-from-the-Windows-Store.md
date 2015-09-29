@@ -162,6 +162,7 @@ In the current implementation, the roster will be quietly appended to the patien
 After Checklist, go to New Report, configure the first Patient ID number to use (if known), and await triage station arrivals.
 
 **Figure 5.  New Report**
+_As of Release 7, the Caption field (shown in this figure immediately below the photo) is no longer present; a caption can now be burned into a photo instead._
 ![new report](https://cloud.githubusercontent.com/assets/5719321/5602901/4d6413dc-933a-11e4-97e9-e805e1b7e6bb.png)
 
 
@@ -174,7 +175,7 @@ _Mass Casualty ID aka Patient ID._  The allowed format of this number will be co
 
 The Mass Casualty ID can be adjusted by direct editing or by using the "+" or "-" buttons, which may be tapped or (to run up or down) held.  This field will auto-increment after a new report is sent.
 
-New in version 3.5, whenever the value in the Mass Casualty ID field changes, a check is made with the Outbox and TriageTrak to see if the candidate ID has already been reported for this event, in order to avoid duplicate IDs.  If there is a conflict, the text and checkbox fields will turn orange and you will see a message in orange above the ID field, e.g. "Used - in Outbox" or "Used - TriageTrak".
+Whenever the value in the Mass Casualty ID field changes, a check is made with the Outbox and TriageTrak to see if the candidate ID has already been reported for this event, in order to avoid duplicate IDs.  If there is a conflict, the text and checkbox fields will turn orange and you will see a message in orange above the ID field, e.g. "Used - in Outbox" or "Used - TriageTrak".
 
 [Note that the Win 7 version of TriagePic (TP7) has additional features lacking in the current TP8 release:
 
@@ -191,18 +192,17 @@ _Photo By Webcam_.  To use the device camera to take a photo, tap the New Report
 * "OK" to complete.
 * "Retake" to try again
 
-After "OK", check the image again (which will now be enlarged if you cropped it).  There are 3 rectangular buttons with left-arrow or right-arrow icons within them:
+After "OK", check the image again (which will now be enlarged if you cropped it).  There are 3 rectangular buttons with left-arrow or right-arrow icons within them, plus (as of 3.7) a text box:
 * (left-arrow) "Save Image".  Return to New Report page with photo.
 * (left-arrow) "Cancel".  Return to New Report page without photo.
+* Text box with hint: "Optional bottom caption. Burned in when Saved". As you type each key, it appears in white font atop the bottom of the photo. The caption will wrap if necessary. When you hit "Save Image", the text is burned into the image, and cannot be subsequently changed.
 * (right-arrow) "Retake" to try again.
 
 An alternative way to invoke this process is to swipe to reveal the bottom app bar and its "Webcam" icon button.
 
 [Note that TriagePic on Win 7, iOS, and Android devices support multiple photos+captions per report.]
 
-_Photo By Browsing._  Swipe to reveal the bottom app bar, and tap the "Pictures" icon button.  This goes to the standard Modern UI file-picking method, starting with the Files/Pictures folder and any subdirectories from which to pick.
-
-_Caption._ Optional free text associated with the photo.
+_Photo By Browsing._  Swipe to reveal the bottom app bar, and tap the "Pictures" icon button.  This goes to the standard Modern UI file-picking method, starting with the Files/Pictures folder and any subdirectories from which to pick. (As of Release 7, a burned-in caption cannot yet be added to a picked photo.)
 
 _Notes._ Optional free text associated with the patient.  TriagePic will in some cases generate additional text, that will be combined with anything in this field into a "structured note" when viewed subsequently at TriageTrak or TriagePic's "Edit Report" page.  [Details of this subject to change.]
 
