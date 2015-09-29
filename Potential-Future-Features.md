@@ -11,7 +11,7 @@ _See also the GitHub project "Issues" for more about many of these._
     * Clicking "search" I think (because it involves an 8.1 Search Contract API) will open an 8.1 style search panel, rather than use the task bar/Cortana search box. Will search work? Will search hints (of names or MCIDs) work? Don't know.
     * Testing likewise needed for "settings".
     * When the app runs in a resizable windows (adjustable height now), it may not be usable in some sizes.
-  * Document results of Windows 10 testing in User Guide. (To date: First draft of supplement doc posted.)
+  * Further improve documentation of results of Windows 10 testing in User Guide supplement. And eventually, redo screenshots, maybe merge supplement and 8.1 into single doc?
   * Further work on Issue #21, "Check if Patient ID already in use":
     * Need new web service function to check on whether AUTO ID is reserved by someone but not yet used. [Requested Aug 21 in NLM Jira]. When available, use it.
     * Write-up wiki page about "Reserved MCID" system, e.g., "AUTO<Prefix>001" and "<Prefix>001" would be considered a conflict.
@@ -30,6 +30,9 @@ _See also the GitHub project "Issues" for more about many of these._
 ### Ideas for Feature Improvements in Subsequent Releases
 
 #### Tier 1
+  * New burn-in system for captions hasn't been entirely built out:
+    * The old system allowed a caption to be associated with a file that was picked from disk. Need to add that for new system too. Default would be original filename.
+    * for Edit Report: You can't really edit the caption once it's burnt in, though you could put in an opaque panel and overwrite.
   * Maybe give up on "first name" "last name" distinction, go over to "given name" "family name", as API has it?
   * Allow correction of Patient ID during editing of already-sent record. {TP7}
   * Build out of staff roster system (limited in first release; later, may need additional web service).  {TP7}: _has roster system, but one that is more rigid and limited than TP8_.
