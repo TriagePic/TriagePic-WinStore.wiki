@@ -60,16 +60,7 @@ Source code in the repository here is [open-source licensed](https://github.com/
 #### Details - Recommended Hardware
 This app has not been tested on ARM devices (i.e., RT) at NLM, but a field tester with a Surface 2 used v3.3 to report successful.  External USB or Bluetooth barcode readers may work with this app but have not yet been tested.
 
-### More Info for Everyone
-  * Support Contact Info: [[Contacts]]
-  * [[How To Get TriageTrak Credentials]]
-  * [[User Guide to TriagePic from the Windows Store]]
-  * [[Using TriagePic with Windows 10]]
-  * [[Store Release Notes]]
-  * [[Retaining Local Data when Updating or Uninstalling then Reinstalling]]
-  * Privacy Policy: [[App and System Permissions, Privacy, and Security]]
-  * [[Operational Issues, including Device-Specific Notes]]
-  * More about TriageTrak, and TriagePic on other platforms: https://lpf.nlm.nih.gov
+### And See the Sidebar: More Info... for Everyone
 
 ### Important Abbreviations
   * NLM. The National Library of Medicine, Bethesda, MD, USA.
@@ -96,11 +87,4 @@ TriageTrak (TT) is a customization of NLM's People Locator (PL), particularly fo
 
 The "Developer Release Notes" below are actively maintained and the best place to see a chronological high-level overview of past work and that in progress.  These notes are supplemented by the Github Issues tracker. "Potential Future Features", also actively revised, offers insight to a larger universe of desirable improvements.
 
-### More Info for Developers
-  * [[Code Methodology and Dependencies]]   
-  * [[Overview of Code Structure]] 
-  * [[Potential Future Features]] 
-  * [[Developer Release Notes]] and the predecessor [[Pre Release Notes]]
-  * [[Testing for Store App Certification]]
-  * [[Handling Trademarks, Credits, Endorsements, Certificates, and End User Support]] 
-  * [[Contacts]]
+### And See the Sidebar: More Info... for Developers
