@@ -60,7 +60,7 @@ Source code in the repository here is [open-source licensed](https://github.com/
 #### Details - Recommended Hardware
 This app has not been tested on ARM devices (i.e., RT) at NLM, but a field tester with a Surface 2 used v3.3 to report successful.  External USB or Bluetooth barcode readers may work with this app but have not yet been tested.
 
-### And See the Sidebar: More Info... for Everyone
+#### And See the Sidebar: More Info... for Everyone
 
 ### Important Abbreviations
   * NLM. The National Library of Medicine, Bethesda, MD, USA.
@@ -79,12 +79,12 @@ The code was first developed under Windows 8.0 (no longer supported) on Intel de
 * The original fork, called "TriagePic-WinStore", which started as a "minimal port to 8.1".  This became the source of the Store releases. Early releases still had compile-time warnings about deprecated functionality, which were eventually resolved.
 * An alternative fork, called "TriagePic-8.1", was developed as an "experimental maximal port to 8.1". While never fully working (particularly split pages), it did handle partial-screen landscape mode better.  Helpful capabilities from this were copied over to TriagePic-WinStore. Circa Release 5, this obsolete alternative fork was deleted.
 
-At this time, it is not planned to test or certify for ARM devices at NLM. However, a field tester with a Surface 2 tablet was able to successfully send in a patient report. Testing of the app as-is under Windows 10 is planned; subsequent retargeting for Windows 10 is possible.
+At this time, it is not planned to test or certify for ARM devices at NLM. However, a field tester with a Surface 2 tablet was able to successfully send in a patient report. Testing of the app as-is under Windows 10 is underway; subsequent retargeting for Windows 10 is possible.
 
 TriagePic is not a standalone product, although it can be used in offline mode.  To be useful, it must report using "PLUS" custom web services to an instance of NLM's "TriageTrak".  By default, the code reports to the demonstration instance https://triagetrak.nlm.nih.gov.  The TriagePic user will need "hospital staff" (or, if your own instance, "hospital administrator") credentials at TriageTrak in order to report there.
 
 TriageTrak (TT) is a customization of NLM's People Locator (PL), particularly focused on hospital support for mass-casualty events.  PL and TT are related to the Sahana Software Foundation's "Vesuvius" open-source project, but differences in the provided web services and architecture means that TriagePic Windows Store will not work with Vesuvius at this time.  Institutions that want to adopt their own instance of TT should contact and work with NLM to achieve this.
 
-The "Developer Release Notes" below are actively maintained and the best place to see a chronological high-level overview of past work and that in progress.  These notes are supplemented by the Github Issues tracker. "Potential Future Features", also actively revised, offers insight to a larger universe of desirable improvements.
+The "Developer Release Notes" (see sidebar at right) are actively maintained and the best place to see a chronological high-level overview of past work and that in progress.  These notes are supplemented by the Github Issues tracker. "Potential Future Features", also actively revised, offers insight to a larger universe of desirable improvements.
 
-### And See the Sidebar: More Info... for Developers
+#### And See the Sidebar: More Info... for Developers
