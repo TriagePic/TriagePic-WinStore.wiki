@@ -4,9 +4,10 @@ TriagePic-WinStore has been developed mainly by Glenn Pearson, a contract softwa
 _Work on Release 7 (version 3.7), which is not yet pushed to GitHub:_
   * If you change your org using Settings/My Organization, there were a number of problems.  The most visible was that the mass casualty ID prefix in New Report’s textbox didn’t change to reflect it. It now does (and the ID number itself is coerced to the new format if possible). If the New Report page is open, the change happens immediately, even before closing the Settings pane (unlike most other Settings changes). There is now code to also update the visible set of available zones when New Report is open (although TT issues makes this currently hard to test fully).
   * Preliminary testing under Windows 10 done on a Samsung Series 7 Slate, in Desktop Mode.
+  * Results were documented as first draft of User Guide Windows 10 supplement.
   * GitHub Issue #30. Search returned no results under both Win 10 and 8.1, if search query term contained capital letters (e.g., "Smith" instead of "smith"). Fixed. Workaround pending Release 7: use lower case query.
   * New custom "More Info..." sidebar added to this wiki.
-  * The image caption textbox in New Report and Edit Report has been replaced by a textbox within the webcam process, that can burn a caption into the image. So the fact that TT doesn't retain the caption data no longer matters. The User Guide explains this further.
+  * The image caption textbox in New Report and Edit Report has been replaced by a textbox within the webcam process, that can burn a caption into the image. So the fact that TT doesn't retain/display the caption data no longer matters. The User Guide explains this further.
 
 _Release 6 (version 3.6) pushed to GitHub and submitted to Store September 3rd. Approved September 4th_
   * Release 6 finalized, with work completed on the new arrival fields (WhenLocalTimeMsg1 and TimezoneMsg1), mapping their contents from a TT fetch when needed, adjusting the display of this information in Outbox list (including timezone inference), and using these new fields in Statistics. These aspects are described in more detail in August's notes.
