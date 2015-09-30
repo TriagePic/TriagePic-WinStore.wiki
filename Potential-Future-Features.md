@@ -5,7 +5,6 @@ _These provisional ideas are grouped by importance and priority, with High-Prior
 
 ### High-Priority - Features Ideally Planned for Next Release or Two
 _See also the GitHub project "Issues" for more about many of these._
-  * Bug detected Sept 20; GitHub Issue #30: Search returns no results (at least for All Stations) under both Win 10 and 8.1. Probably due to change in code to freshen All Stations list more often.
   * Test as-is with Windows 10 (partial initial testing done). Considerations:
     * Lack of 8.1 Charm bar. Situation is confusing as to what happens with 8.1 app. It appears that there are "Touch" and "Regular" UI modes (set by the task Bar's Action Menu) in devices that support both. In regular mode, the app will have a title bar (defaults to white with black app name), and you can use the right-mouse button (or a "hamburger icon"?) to see a pull down with charms. In touch mode, there's maybe a left-hand panel with them.
     * Clicking "search" I think (because it involves an 8.1 Search Contract API) will open an 8.1 style search panel, rather than use the task bar/Cortana search box. Will search work? Will search hints (of names or MCIDs) work? Don't know.
