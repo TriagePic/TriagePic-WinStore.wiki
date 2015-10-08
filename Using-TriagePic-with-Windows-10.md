@@ -4,7 +4,7 @@
 TriagePic for Windows Store is a Windows 8.1 Modern UI app, but not (at this time) a Windows 10 Universal App. The styling (again, at this time) remains that of 8.1. It is perfectly usable under Windows 10, but requires the accommodations made for other such apps. Briefly:
 * Windows 10 doesn't have a swipe-from-the-right Charms Bar, but does have other ways to invoke app-specific Search and Settings. These must be used instead of the methods shown in the User Guide.
 * Windows 10 has Tablet and Desktop Modes. TriagePic can be used in either mode.
-* In Tablet Mode, TriagePic will be full-screen (or full-screen height, if space is shared horizontally with another app, as with 8.1).  [NEED A LITTLE MORE RESEARCH HERE, e.g. where search appears]
+* In Tablet Mode, TriagePic will be full-screen (or full-screen height, if space is shared horizontally with another app, as with 8.1; NEED A LITTLE MORE RESEARCH HERE].  The bottom and top app bars can be made to appear by swiping down from the bottom, or up from top. The top app bar will have a centered blue "2 line" icon, which adds a title bar to the app. Use that title bar for getting to the "hamburger menu", described next, and on to the search and settings controls.
 * In Desktop Mode, TriagePic will appear in a resizable window with a title bar. For best results (and see further below for more details):
   * Make the height of that window close to full-screen height (or maximize it).
   * Use the "hamburger" icon in the title bar to invoke TriagePic's app bars and the Settings and Search functionalities.
