@@ -2,7 +2,11 @@
   * Updating the app from the Store will do an uninstall+reinstall, and thus delete local app data;
   * Of particular note, local app data at this time includes the Outbox list of patient reports sent from your device.  So this list will begin as empty after update or reinstall. The first-run startup process will attempt to repopulate this list, based on reports fetched from TriageTrak. The result will often be a shorter list of Outbox reports than were present earlier, for reasons discussed further below.
 
-**If you need to retain local app data - Workaround for now:**  Local app data is a set of XML files, which you must manually copy it BEFORE the update (or uninstall), and then copy it back (sometimes to a slightly different location) AFTER the update (or reinstall).  The data is in:
+**If you need to retain local app data - Workaround for now:**
+
+Leave the Modern UI (Win 8.1) or Tablet Mode (Win 10), to the regular desktop.
+
+Local app data is a set of XML files, which you must manually copy it BEFORE the update (or uninstall), and then copy it back (sometimes to a slightly different location) AFTER the update (or reinstall).  The data is in:
 
 C:\Users\ [myLogin]\AppData\Local\Packages\ [GUID for TP8]\LocalState
 
