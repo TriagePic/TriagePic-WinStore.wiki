@@ -1,5 +1,5 @@
 ## A User Guide Supplement
-### September, 2015
+**Last updated: October 9, 2015**
 
 TriagePic for Windows Store is a Windows 8.1 Modern UI app, but not (at this time) a Windows 10 Universal App. The styling (again, at this time) remains that of 8.1. It is perfectly usable under Windows 10, but requires the accommodations made for other such apps. Briefly:
 * Windows 10 doesn't have a swipe-from-the-right Charms Bar, but does have other ways to invoke app-specific Search and Settings. These must be used instead of the methods shown in the User Guide.
@@ -31,3 +31,6 @@ All except Share are necessary for using TriagePic effectively. "App Commands" w
 Suppose you often/always use touch rather than keyboard and mouse in Desktop Mode. This might be because you have a tablet or a convertible device, but generally prefer the UI of Desktop Mode to Tablet Mode. Then TriagePic (and many other apps) will be hard to use, unless you enable automatic showing of the touch keyboard.
 
 To do so, go to the global PC "Settings" and under the keyboard settings, specifically under "Typing", turn on "Automatically show the touch keyboard in windowed apps when there's no keyboard attached to your device".
+
+## Differences when Taking a Photo
+When capturing a picture with the webcam, the control usage (provided by the operating system) is slightly different. Under 8.1, you touch anywhere on the video feed to take the snapshot. Under 10, there's a camera icon atop the video feed, and you press that. There are also minor differences with secondary app-bar controls.
