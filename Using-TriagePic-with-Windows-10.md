@@ -16,7 +16,7 @@ Using "Settings/System/Tablet mode":
   * choice of mode at sign-on can be specified
   * automatically switching when a keyboard is attached/removed can be toggled.
 
-Also, if tablet mode is enabled, switching between modes can be done manually, with an Action Center "Tablet mode".
+Also, if tablet mode is enabled, switching between modes can be done manually, with an Action Center "Tablet mode" button.
 
 ## More about Desktop Mode - Hamburger Icon
 The title bar of a windowed app has a "hamburger" (3 horizontal line) icon in the upper left corner. If you click or tap this, you will see:
