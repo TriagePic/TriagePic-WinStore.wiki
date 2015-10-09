@@ -1,6 +1,6 @@
 ![widetriagepiclogo 310x150](https://cloud.githubusercontent.com/assets/5719321/5965062/0f45a420-a7c7-11e4-9f91-bf4f0c6c9dd5.png)
 
-## Updated September 2015
+## Updated October 2015
 * Applies to TriagePic-WinStore Version 3.6, which is Release 6 in the Windows Store.
 * This User Guide is oriented towards Windows 8.1. See also the supplementary document "[[Using TriagePic with Windows 10]]".
 
@@ -187,7 +187,7 @@ Whenever the value in the Mass Casualty ID field changes, a check is made with t
 
 _Patient First and Last Name_.  A name can be collected but is not required.
 
-_Photo By Webcam_.  To use the device camera to take a photo, tap the New Report box.  (If the TriagePic app is in narrow mode, you will immediately see a message asking you to make it wider for photo-taking.)  You'll then see the real-time image, where you can compose your shot.  (There are additional controls at the bottom, whose contents may change depending on the nature of your tablet hardware.  In particular, if you have both front-facing and back-facing cameras, pick the desired one.)  Tap the screen anywhere to take the picture.  After capture, there are 3 round icon buttons:
+_Photo By Webcam_.  To use the device camera to take a photo, tap the New Report box.  (If the TriagePic app is in narrow mode, you will immediately see a message asking you to make it wider for photo-taking.)  You'll then see the real-time image, where you can compose your shot. (There are additional controls at the bottom, whose contents may change depending on the nature of your tablet hardware. In particular, if you have both front-facing and back-facing cameras, pick the desired one.) Tap the screen anywhere to take the picture. (Details are slightly different under Windows 10.) After capture, there are 3 round icon buttons:
 * "Crop" to manually crop it.
 * "OK" to complete.
 * "Retake" to try again
