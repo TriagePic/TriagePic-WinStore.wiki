@@ -2,6 +2,7 @@ TriagePic-WinStore has been developed mainly by Glenn Pearson, a contract softwa
 
 ## September, 2015
 _Work on Release 7 (version 3.7), which is not yet pushed to GitHub:_
+  * GitHub Issue: If you navigated away from Edit Report, by invoking Search and via Search Results/Edit coming back to the same report, that report could not be found in the Outbox list. This was found to be due to side-effect clearing of the Outbox object (inadvertently pointed to by App.CurrentPatient). The fix allows the desired report to be retrieved again for editing, instead of an error message (though any early editing done before navigating-away is lost).
   * If you change your org using Settings/My Organization, there were a number of problems.  The most visible was that the mass casualty ID prefix in New Report’s textbox didn’t change to reflect it. It now does (and the ID number itself is coerced to the new format if possible). If the New Report page is open, the change happens immediately, even before closing the Settings pane (unlike most other Settings changes). There is now code to also update the visible set of available zones when New Report is open (although TT issues makes this currently hard to test fully).
   * Preliminary testing under Windows 10 done on a Samsung Series 7 Slate, in Desktop Mode.
   * Results were documented as first draft of User Guide Windows 10 supplement.
