@@ -53,6 +53,8 @@ _See also the GitHub project "Issues" for more about many of these._
     * Clone to MyDocuments folder
     * Store in Roaming app data (but severe limits on amount of data then... maybe just for credentials?)
   * Preservation of queued-to-send items across suspend/resume or app close/open. {TP7}
+  * Deletion of a report from the Search Results flip view is not fully implemented (just UI, but then says TO DO).
+  * Because flip view must support flipping (e.g., on photo), there is no tapping-photo-to-edit. Can we distinguish flip from tap somehow?
   * Allow deletion of more than one report at a time.  Possibilities:
     * Multi-select in the Outbox list.  {TP7}
     * Delete by event and/or date range.
@@ -66,6 +68,7 @@ _See also the GitHub project "Issues" for more about many of these._
   * Internally, it would be desirable to refactor NewReport and ViewEditReport to use a common base page class, and with more consistent treatment of the patient data objects they manipulate.
 
 #### Tier 3
+  * If you are in Edit Report, make some edits, then navigate away to Search and come back to the same report by Search Results/Edit, then the original edits are lost. Add code to preserve them?
   * If no disaster event was earlier selected, order events shown in list not just by newest, but by proximity to user (using GPS) within some radius, then newest outside that radius.
   * Support bar-coding of Patient ID (including its prefix)
     * Implement software barcode scanning. {TP7}: _has "hidden" experimental version_.
