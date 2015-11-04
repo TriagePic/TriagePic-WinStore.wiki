@@ -7,10 +7,10 @@ TriagePic-WinStore has been developed mainly by Glenn Pearson, a contract softwa
   * [SOON] Release 7
 
 ## October, 2015
-  * Testing of September & October's work found a problem with resend failing. (This was reported as NLM JIRA ticket 1189.)
-_Additional work originally for Release 7 (& not yet pushed to GitHub), but rolled back and postponed to Release 8:_
+_Additional work originally for Release 7 (& not yet pushed to GitHub), but in November rolled back and postponed to Release 8:_
   * GitHub Issue #23: If you navigated away from Edit Report, by invoking Search and then via Search Results/Edit came back to the same report, that report would not be found in the Outbox list, resulting in an error message. This was found to be due to side-effect clearing of the Outbox object (inadvertently pointed to by App.CurrentPatient). The fix allows the desired report to be retrieved again for editing, instead of an error message (though any early editing done before navigating-away is lost).
   * Additional work attempted to introduce a new edited report record, so that early editing could be retained. However, it was unclear if this contributed to resend problems, so rolled back.
+  * Testing of September's & October's work found a problem with resend failing. (This was reported as NLM JIRA ticket 1189.)
 
 ## September, 2015
 _Work on Release 7 (version 3.7), which is not yet pushed to GitHub:_
