@@ -1,8 +1,19 @@
 TriagePic-WinStore has been developed mainly by Glenn Pearson, a contract software developer working at NLM.  Glenn retired in January, 2014, but is still building this project part-time since then. The Notes below should be read in that context.  Additional credits and definitions of acronyms are given at the bottom.
 
+## November, 2015
+  * Further testing of resend was done, concurrent to changes in TriageTrak's web services regarding report verification.
+  * A problem was detected if the hospital user (or tester) tried to edit and resend a report immediately after first reporting it.  This was (as reported in NLM JIRA PL-1196) because the prerequisite call to the GetUuidFromMassCasualtyId web service failed, probably because the report was not yet indexed at TT. As a quick workaround, TP8 added a cache of Id and Uuid of the last new report sent.
+  * Resend now seems to work
+  * [SOON] Release 7
+
+## October, 2015
+  * Testing of September & October's work found a problem with resend failing. (This was reported as NLM JIRA ticket 1189.)
+_Additional work originally for Release 7 (& not yet pushed to GitHub), but rolled back and postponed to Release 8:_
+  * GitHub Issue #23: If you navigated away from Edit Report, by invoking Search and then via Search Results/Edit came back to the same report, that report would not be found in the Outbox list, resulting in an error message. This was found to be due to side-effect clearing of the Outbox object (inadvertently pointed to by App.CurrentPatient). The fix allows the desired report to be retrieved again for editing, instead of an error message (though any early editing done before navigating-away is lost).
+  * Additional work attempted to introduce a new edited report record, so that early editing could be retained. However, it was unclear if this contributed to resend problems, so rolled back.
+
 ## September, 2015
 _Work on Release 7 (version 3.7), which is not yet pushed to GitHub:_
-  * GitHub Issue #23: If you navigated away from Edit Report, by invoking Search and then via Search Results/Edit came back to the same report, that report would not be found in the Outbox list, resulting in an error message. This was found to be due to side-effect clearing of the Outbox object (inadvertently pointed to by App.CurrentPatient). The fix allows the desired report to be retrieved again for editing, instead of an error message (though any early editing done before navigating-away is lost).
   * If you change your org using Settings/My Organization, there were a number of problems.  The most visible was that the mass casualty ID prefix in New Report’s textbox didn’t change to reflect it. It now does (and the ID number itself is coerced to the new format if possible). If the New Report page is open, the change happens immediately, even before closing the Settings pane (unlike most other Settings changes). There is now code to also update the visible set of available zones when New Report is open (although TT issues makes this currently hard to test fully).
   * Preliminary testing under Windows 10 done on a Samsung Series 7 Slate, in Desktop Mode.
   * Results were documented as first draft of User Guide Windows 10 supplement.
