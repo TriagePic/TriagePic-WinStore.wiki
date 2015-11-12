@@ -6,7 +6,7 @@ _Work on Release 7 (version 3.7), pushed to GitHub and submitted and approved fo
   * A problem was detected if the hospital user (or tester) tried to edit and resend a report immediately after first reporting it.  This was (as reported in NLM JIRA PL-1196) because the prerequisite call to the GetUuidFromMassCasualtyId web service failed, probably because the report was not yet indexed at TT. As a quick workaround, TP8 added a cache of Id and Uuid of the last new report sent.
   * Resend now seems to work.
 
-_Work on Release 8 (version 3.8)_
+_Work towards Release 8 (version 3.8)_
   * Release 7 changes and October-setaside changes are merged. The result is committed and pushed to GitHub on November 12th. 
 
 ## October, 2015
