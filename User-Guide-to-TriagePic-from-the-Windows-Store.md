@@ -1,7 +1,7 @@
 ![widetriagepiclogo 310x150](https://cloud.githubusercontent.com/assets/5719321/5965062/0f45a420-a7c7-11e4-9f91-bf4f0c6c9dd5.png)
 
-## Updated October 2015
-* Applies to TriagePic-WinStore Version 3.6, which is Release 6 in the Windows Store.
+## Updated November 2015
+* Applies to TriagePic-WinStore Version 3.7, which is Release 7 in the Windows Store.
 * This User Guide is oriented towards Windows 8.1. See also the supplementary document "[[Using TriagePic with Windows 10]]".
 
 ## Table of Contents for this User Guide
@@ -75,7 +75,7 @@ During startup, a splash screen will show while web service calls are made.  If 
 **Workaround for now if you want to retain local app data UNCHANGED:** You must manually copy it BEFORE the update (or uninstall), and then copy it back AFTER the update (or reinstall).  See "[[Retaining Local Data when Updating or Uninstalling then Reinstalling]]" for details. This workaround implies that your Windows Store settings disable automatic updating.
 
 ### Main Pages and Navigation
-TriagePic can be use in landscape or portrait full-screen orientations.  As of version 3.4, It should also work well in partial-screen landscape modes, on tablets or other screens of average-to-large size and resolution. Testing to date on small tablets or low-resolution devices has been more limited. The appearance of the app can mutate with screen mode, and so differ from representative screenshots shown below.
+TriagePic can be used in landscape or portrait full-screen orientations.  It should also work well in partial-screen landscape modes, on tablets or other screens of average-to-large size and resolution. Testing to date on small tablets or low-resolution devices has been more limited. The appearance of the app can mutate with screen mode, and so differ from representative screenshots shown below.
 
 After starting the app, on the "Home" page, you will see 5 main tiles:
 * Checklist
@@ -121,7 +121,7 @@ _Policy Options, Set Centrally._  This shows the particular policy options for y
 _Options Set Here._ 
 This pane also shows the URL of the TriageTrak web services to which TriagePic reports.  By default, a new download of TriagePic-WinStore will report to the NLM demo location and the latest production version of web services, e.g.:
 
-  triagetrak.nlm.nih.gov/?wsdl&api=34
+  triagetrak.nlm.nih.gov/plws?wsdl
 
 This is fine for evaluation, but once you get your own version of TriageTrak, you will need to point to it instead (e.g., through app customization).
 
@@ -131,7 +131,7 @@ _My Organization_.  Here you can select your organization (or hospital or facili
 
 _Data Privacy._  This informational text is an abbreviated version of a longer version available in the Store's description.
 
-_About + Support._ You'll find here to find a link to the GitHub Wiki's Home page, which in turn will have links to this User Manual and other documents.
+_About + Support._ You'll find here a link to the GitHub Wiki's Home page, which in turn will have links to this User Manual and other documents.
 
 _Permissions._  Unlike the above sections, this page has a standard Microsoft format.  The app needs 3 permissions at this time:
 * Webcam - to take patient pictures.  (This is selectable as an on/off control.)
@@ -139,7 +139,7 @@ _Permissions._  Unlike the above sections, this page has a standard Microsoft fo
 * Internet - to exchange information with TriageTrak.
 
 ### Checklist
-Start here when a disaster event occurs and you set up your triage station.  Choose the disaster event from the list known to TriageTrak.  (You may need to ask your hospital's TriageTrak admin to set up a new event.)
+Start here when a disaster event occurs and you set up your triage station.  Choose the disaster event from the list known to TriageTrak.  (You may need to ask your hospital's TriageTrak administrator to set up a new event.)
 
 **Figure 4. Checklist**
 ![checklist](https://cloud.githubusercontent.com/assets/5719321/5602934/853c2d9c-933c-11e4-85c7-ab15915c6597.png)
@@ -165,7 +165,6 @@ After Checklist, go to New Report, configure the first Patient ID number to use 
 _As of Release 7, the Caption field (shown in this figure immediately below the photo) is no longer present; a caption can now be burned into a photo instead._
 ![new report](https://cloud.githubusercontent.com/assets/5719321/5602901/4d6413dc-933a-11e4-97e9-e805e1b7e6bb.png)
 
-
 _Mass Casualty ID aka Patient ID._  The allowed format of this number will be constrained by policy (see Settings/Policy Options...).  By default, it's numeric part will start with "1" (within the specified format).  Usually, you'll have to change it from the default, because, for example:
 
 * you are using your own paper triage forms with pre-printed mass casualty ID numbers, so the number in the app's Mass Casualty ID field must match your first paper form.
@@ -177,11 +176,11 @@ The Mass Casualty ID can be adjusted by direct editing or by using the "+" or "-
 
 Whenever the value in the Mass Casualty ID field changes, a check is made with the Outbox and TriageTrak to see if the candidate ID has already been reported, in order to avoid duplicate IDs.  If there is a conflict, the text and checkbox fields will turn orange and you will see a message in orange above the ID field, e.g. "Used - in Outbox" or "Used - TriageTrak".
 
-Regarding duplicate detection: To date, a ID has to be unique within the disaster event, but not across events. This conception will be changing in 2016 (supported by new web services), to require global (across event) ID uniqueness. Excluded from this check will be IDs that have already expired or been deleted at TriageTrak. This approach will make treatment of manual and AUTO-generated IDs more similar.
+Regarding duplicate detection: To date, a ID has to be unique within the disaster event, but not across events. This conception will be changing in 2016 (supported by new web services), to require global (across event) ID uniqueness. Excluded from this check will be IDs that have already expired or been deleted at TriageTrak. This approach will make treatment of manual and AUTO-generated IDs (discussed below) more similar.
 
 [Note that the Win 7 version of TriagePic (TP7) has additional features lacking in the current TP8 release:
 
-* Patient ID bar coding reading.  TP7 has a separate dialog tool to use with an external barcode reader. This is less necessary in TP8. TP7 also has some experimental barcode capability using the webcam, not present in TP8.
+* Patient ID bar coding reading.  TP7 has a separate dialog tool to use with an external barcode reader. This is less necessary in TP8. TP7 also has some experimental webcam barcode capability using the webcam, not present in TP8.
 * A separate "Practice" mode, that can use a separate enumeration for Patient ID with a "Practice-" prefix.
 ]
 
