@@ -41,6 +41,11 @@ _See also the GitHub project "Issues" for more about many of these._
   * Possibly replace all-brown body of camera in logo .jpgs with 4 primary color quadrants: (top row) red, black, (bottom row) yellow, green. {TP7}
 
 #### Tier 2
+  * One can do linking (top-level or deep) from a Google search to an Android app, i.e. [[https://support.google.com/webmasters/answer/6178088]]. Similarly, for a Store app from Bing searches. Top-level is done with metadata on the TT website, and would be not much effort (see 4th link below for example). Deep links require both TT and TP work. For more:
+    * [[http://blogs.msdn.com/b/bingdevcenter/archive/2014/04/01/link-your-app-to-search-results.aspx]]
+    * [[https://www.bing.com/webmaster/help/app-linking-09399b4b]]
+    * [[https://msdn.microsoft.com/en-us/library/dn614167.aspx]]
+    * [[https://msdn.microsoft.com/en-us/library/dn614163.aspx]]
   * For split screens, the Sort flyout (using an iPopup control) didn't appear for partial-width landscape. As a workaround, these now use the non-flyout version first developed for Snapped size. Drawback: app background content is made black, and dispatch of Sort pane is only by its back button, not tap on app background.  Suggestion: experiment by replacing iPopup with newer Win8.1 flyout controls (maybe change to menu style for Sort). Also applies to Filter.
   * Further improvements to first-time startup "wizard", e.g.: add event-chooser.  (This was dropped earlier because of problems, similar to problems with event-chooser on Checklist page.  But June fix to data lists behind Checklist event chooser probably also solved the wizard problem too.) {TP7}
   * Allow edit & resent of records in All Stations list, not originated from this device.
