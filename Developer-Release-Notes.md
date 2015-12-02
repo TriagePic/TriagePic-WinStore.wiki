@@ -1,4 +1,9 @@
-TriagePic-WinStore has been developed mainly by Glenn Pearson, a contract software developer working at NLM.  Glenn retired in January, 2014, but is still building this project part-time since then. The Notes below should be read in that context.  Additional credits and definitions of acronyms are given at the bottom.
+TriagePic-WinStore has been developed mainly by Glenn Pearson, a contract software developer working at NLM.  Glenn retired in January, 2014, but subsequently continued building this project part-time as an NLM volunteer. The Notes below should be read in that context.  Additional credits and definitions of acronyms are given at the bottom.
+
+As of December, 2015, active further development by NLM of TriagePic and TriageTrak is paused indefinitely.
+
+## December, 2015
+  * Wrap-up work for final release for this arc of development is underway.
 
 ## November, 2015
 _Work on Release 7 (version 3.7), pushed to GitHub and submitted and approved for Store November 5th:_
