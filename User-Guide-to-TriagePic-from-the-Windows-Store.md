@@ -174,17 +174,9 @@ _Mass Casualty ID aka Patient ID._  The allowed format of this number will be co
 
 The Mass Casualty ID can be adjusted by direct editing or by using the "+" or "-" buttons, which may be tapped or (to run up or down) held.  This field will auto-increment after a new report is sent.
 
-Whenever the value in the Mass Casualty ID field changes, a check is made with the Outbox and TriageTrak to see if the candidate ID has already been reported, in order to avoid duplicate IDs.  If there is a conflict, the text and checkbox fields will turn orange and you will see a message in orange above the ID field, e.g. "Used - in Outbox" or "Used - TriageTrak".
+Whenever the value in the Mass Casualty ID field changes, a check is made with the Outbox and TriageTrak to see if the candidate ID has already been reported, in order to avoid duplicate IDs.  If there is a conflict, the text and checkbox fields will turn orange and you will see a message in orange above the ID field, e.g. "Used - in Outbox".
 
-Regarding duplicate detection: To date, a ID has to be unique within the disaster event, but not across events. This conception will be changing in 2016 (supported by new web services), to require global (across event) ID uniqueness. Excluded from this check will be IDs that have already expired or been deleted at TriageTrak. This approach will make treatment of manual and AUTO-generated IDs (discussed below) more similar.
-
-[Note that the Win 7 version of TriagePic (TP7) has additional features lacking in the current TP8 release:
-
-* Patient ID bar coding reading.  TP7 has a separate dialog tool to use with an external barcode reader. This is less necessary in TP8. TP7 also has some experimental webcam barcode capability using the webcam, not present in TP8.
-* A separate "Practice" mode, that can use a separate enumeration for Patient ID with a "Practice-" prefix.
-]
-
-[Also, TriagePic versions on other platforms are taking the lead on an alternative method, in cases where it's preferable to ask TriageTrak to generate a block (e.g., 32) of Mass Casualty IDs in advance. These are reserved for use by the requesting app, which remembers them and subsequently doles them out. They start with the string "AUTO", followed by the organization-assigned prefix and a number guaranteeing uniqueness across events. At this time, such numbers are chosen by TriageTrak and cannot be specified by the app user. While the current version of TP8 does not support this method, you may see "AUTO" IDs in the All Stations list or Search results, if your hospital uses the other platforms with TriagePic. Also, a particular ID without AUTO and with it are considered to be the same patient. So when New Report checks to see if an ID is already in use, and colors fields accordingly, it checks both with and without "AUTO".]
+For more about duplicate detection, bar coding, etc., see [[More about Mass Casualty IDs]].
 
 _Patient First and Last Name_.  A name can be collected but is not required.
 
