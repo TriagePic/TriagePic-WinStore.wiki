@@ -13,6 +13,12 @@ As of Release 8, conflict messages and their meanings are:
   * "Used - Other Event". Like the foregoing, but for any other event than the current one.  (It may or may not be in your Outbox.)
   * "Reserved". Another station (with a TriagePic app available for other platforms, that supports reserving blocks of "AUTO" IDs in advance), has reserved but not yet used the ID.
 
+If Wifi/network connectivity is down, then only the first of these messages might appear. In that case, duplication detection is limited, and so external guarantees of uniqueness will be important.
+
+In deployments where there is reuse of IDs between events, consider asking your TriageTrak administrator about these policies and practices to reduce ID conflicts:
+  * Drop older events from the system, or mass-expire their records.
+  * Change the hospital-specific ID prefix periodically (though this may cause some other problems).
+
 ## Reservation of AUTO Ids
 
 TriagePic versions on other platforms are taking the lead on an alternative method of ID assignment, in cases where it's preferable to ask TriageTrak to generate a block (e.g., 32) of Mass Casualty IDs in advance. These are reserved for use by the requesting app, which remembers them and subsequently doles them out. They start with the string "AUTO", followed by the organization-assigned prefix and a number guaranteeing uniqueness across events. At this time, such numbers are chosen by TriageTrak and cannot be specified by the app user. While the current version of TP8 does not support this method, you may see "AUTO" IDs in the All Stations list or Search results, if your hospital uses the other platforms with TriagePic. Also, a particular ID without AUTO and with it are considered to be the same patient. So when New Report checks to see if an ID is already in use, and colors fields accordingly, it checks both with and without "AUTO".
