@@ -7,10 +7,11 @@ When a candidate Mass Casualty ID is entered/edited in the New Report field, if 
 In versions of TP8 before December 2015, a ID had to be unique within the disaster event, but not across events. In late 2015, TriageTrak (and with Release 8, this app) revised this conception, to instead require global (across event) ID uniqueness. Excluded from this check will be IDs that have already expired or been deleted at TriageTrak. This approach will make treatment of manual and AUTO-generated IDs (discussed below) more similar.  When looking for a conflict, IDs are considered to match whether or not they have an "AUTO" suffix.
 
 As of Release 8, conflict messages and their meanings are:
-    * "Used - in Outbox". This means the ID was earlier reported by your station, and is still present in your local cache. Note that only reports for the current event are checked for this.
-    * "Used - This Event" (called "Used - TriageTrak" before Release 8). This ID was not found in your Outbox for the current event, but was found on TriageTrack for the current event,  so was likely sent by a different station.
-    * "Used - Other Event". Like the foregoing, but for any other event than the current one.  (It may or may not be in your Outbox.)
-    * "Reserved". Another station (with a TriagePic app available for other platforms, that supports reserving blocks of "AUTO" IDs in advance), has reserved but not yet used the ID.
+
+  * "Used - in Outbox". This means the ID was earlier reported by your station, and is still present in your local cache. Note that only reports for the current event are checked for this.
+  * "Used - This Event" (called "Used - TriageTrak" before Release 8). This ID was not found in your Outbox for the current event, but was found on TriageTrack for the current event,  so was likely sent by a different station.
+  * "Used - Other Event". Like the foregoing, but for any other event than the current one.  (It may or may not be in your Outbox.)
+  * "Reserved". Another station (with a TriagePic app available for other platforms, that supports reserving blocks of "AUTO" IDs in advance), has reserved but not yet used the ID.
 
 ## Reservation of AUTO Ids
 
@@ -18,5 +19,5 @@ TriagePic versions on other platforms are taking the lead on an alternative meth
 
 ## Other ID Entry Features of TriagePic on Other Platforms, but Not (Yet) Here
 
-* ID bar coding reading. TP8 is limited to using an external barcode reader. Other platforms offer other choices. For instance, on TP on Windows 7 (TP7) has some experimental webcam barcode capability using the webcam, not present in TP8.  (TP7 also has a separate dialog tool to use with an external barcode reader. This is less necessary in TP8.)
-* TP7 also has a separate "Practice" mode, that can use a separate enumeration for Mass Casualty ID with a "Practice-" prefix. This is becoming less supported over time.
+  * ID bar coding reading. TP8 is limited to using an external barcode reader. Other platforms offer other choices. For instance, on TP on Windows 7 (TP7) has some experimental webcam barcode capability using the webcam, not present in TP8.  (TP7 also has a separate dialog tool to use with an external barcode reader. This is less necessary in TP8.)
+  * TP7 also has a separate "Practice" mode, that can use a separate enumeration for Mass Casualty ID with a "Practice-" prefix. This is becoming less supported over time.
