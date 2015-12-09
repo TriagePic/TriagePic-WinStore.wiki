@@ -2,6 +2,11 @@ _See also "Overview of Code Structure"_
 
 TriagePic is written in C#/XAML and built with VS Express 2012 for Windows 8.1 or its successor, with the NuGet package manager extension for 3rd party libraries.
 
+## NLM's TriageTrak Web Services
+
+As of Dec, 2015, the API for web services (which includes both TriageTrak and People Locator services for both TriagePic and ReUnite clients on multiple mobile platforms) is called "PLUS1".  A minimal listing of the API may be found at https://triagetrak.nlm.nih.gov/plus1. This is turn has links to fuller documentation, with a goo.gl/z5VnJ shortcut to 
+https://docs.google.com/document/d/17pApAVZvg4g93sjZOY3Rp8-MfSu8wSRMycUca3LXNJc/
+
 ## Credentials
 
 To perform a build, the developer will have to self-generate (e.g., in Visual Studio) a certificate file "TP8_TemporaryKey.pfx" associated with the login account. To release to the Store, the developer will have to login into Visual Studio with a valid Microsoft Store account, and generate (VS and the Store in collaboration) a "TP8_StoreKey.pfx" certificate file. These files are NOT distributed through github.com.  (If you rename the Solution/Project file to something other than "TP8", then these files will be correspondingly named.)
