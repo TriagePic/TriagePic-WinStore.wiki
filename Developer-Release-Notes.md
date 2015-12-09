@@ -3,7 +3,7 @@ TriagePic-WinStore has been developed mainly by Glenn Pearson, a contract softwa
 As of December, 2015, active further development by NLM of TriagePic and TriageTrak is paused indefinitely.
 
 ## December, 2015
-_Further Work on Release 8 (version 3.8), 
+_Further Work on Release 8 (version 3.8)_
   * Wrap-up work for final release for this arc of development is underway.
   * The Service Reference to PLUS1 was updated, and resulting minor function renaming done.
   * A policy change has begun to extend the sense of uniqueness of PatientIDs across events, not just within events. This is reflected in a new isPatientIDReserved web service (a variant of requested isMassCasualtyIdReserved).  This provides detection of whether PatientIDs (with or without AUTO prefix) are used in ANY TriageTrak event. It also reports if an Patient Id is reserved but not yet used (possible with AUTO Ids). [Note - reserving with AUTO is not available within TP8 at the time.]
