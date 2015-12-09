@@ -4,6 +4,7 @@
 1. Support: [[Contacts]]
 1. [[How To Get TriageTrak Credentials]]
 1. [[User Guide to TriagePic from the Windows Store]]
+1. [[More about Mass Casualty IDs]]
 1. [[Using TriagePic with Windows 10]]
 1. [[Store Release Notes]]
 1. [[Retaining Local Data when Updating or Uninstalling then Reinstalling]]
