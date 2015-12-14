@@ -5,9 +5,10 @@ Welcome to the TriagePic-WinStore Wiki!
 
 ### Latest Release in Windows Store
   * Release 7, November, 2015. Software version 3.7
+  * SOON: Release 8, December, 2015. Software version 3.8
   * [App Listing in Windows Store](http://apps.microsoft.com/windows/app/triagepic/1043b4f8-ea54-41e2-9361-7dc1aa9ed847)
   * Developed and released for Windows 8.1. Windows 8.0 version no longer available.
-  * Tested for compatibility with Windows 10 underway. See User Guide and Supplement.
+  * Tested for compatibility with Windows 10. See User Guide and Supplement.
 
 ### Overview for Everyone
 _Below is the main description from the Windows Store of the latest released version, slightly adapted for this wiki page._
@@ -51,14 +52,14 @@ NLM provides broadly-similar versions of no-cost TriagePic for Windows 7 and oth
 * Search by patient name or mass-casualty ID, or use more advanced filtering.
 * For a report of interest, view it in detail, edit, or delete.
 * Review statistics of sent reports as itemized charts.
-* Code for TriagePic for Windows 8.1 (only) is available under an open-source license.
+* Code for TriagePic for Windows 8.1 (only) is available under an open-source license. (Other platforms may be open-sourced sometime after 2015.)
 
 #### Details - Additional License Terms
 For the NLM-provided App in the Microsoft Windows Store, [“Standard Application License Terms” for the Store](https://appdev.microsoft.com/StorePortals/en-us/ADA/ViewAppDeveloperAgreement) apply.
 Source code in the repository here is [open-source licensed](https://github.com/TriagePic/TriagePic-WinStore/blob/master/LICENSE.md)
 
 #### Details - Recommended Hardware
-This app has not been tested on ARM devices (i.e., RT) at NLM, but a field tester with a Surface 2 used v3.3 to report successful.  External USB or Bluetooth barcode readers may work with this app but have not yet been tested.
+This app has not been tested on ARM devices (i.e., RT) at NLM, but a field tester with a Surface 2 used v3.3 to report successful.  External USB or Bluetooth barcode readers may work with this app but have not yet been field tested.
 
 #### And See the Sidebar: More Info... for Everyone
 
