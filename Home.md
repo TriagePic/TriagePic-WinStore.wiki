@@ -73,7 +73,7 @@ This app has not been tested on ARM devices (i.e., RT) at NLM, but a field teste
   * CEB.  Communications Engineering Branch, within LHC.  LPF is a CEB project.
 
 ### Overview for Developers
-TP8 development is on-going. 
+TP8 development was actively on-going until January, 2016. 
 
 The code was first developed under Windows 8.0 (no longer supported) on Intel devices, and conversion to 8.1 began in mid-2014, under Visual Studio Express 2013. By December, 2014, there were two forks under parallel development:
 * The original fork, called "TriagePic-WinStore", which started as a "minimal port to 8.1".  This became the source of the Store releases. Early releases still had compile-time warnings about deprecated functionality, which were eventually resolved.
@@ -85,6 +85,6 @@ TriagePic is not a standalone product, although it can be used in offline mode. 
 
 TriageTrak (TT) is a customization of NLM's People Locator (PL), particularly focused on hospital support for mass-casualty events.  PL and TT are related to the Sahana Software Foundation's "Vesuvius" open-source project, but differences in the provided web services and architecture means that TriagePic Windows Store will not work with Vesuvius at this time.  Institutions that want to adopt their own instance of TT should contact and work with NLM to achieve this.
 
-The "Developer Release Notes" (see sidebar at right) are actively maintained and the best place to see a chronological high-level overview of past work and that in progress.  These notes are supplemented by the Github Issues tracker. "Potential Future Features", also actively revised, offers insight to a larger universe of desirable improvements.
+While project development was active, the "Developer Release Notes" (see sidebar at right) were actively maintained and the best place to see a chronological high-level overview of past work and that in progress.  These notes were supplemented by the Github Issues tracker. "Potential Future Features", also actively revised, offered insight to a larger universe of desirable improvements.
 
 #### And See the Sidebar: More Info... for Developers
