@@ -38,7 +38,7 @@ Each completed report is immediately sent to TriageTrak (specifically, the NLM d
 
 Know Before You Download:  You will need to get “hospital staff” credentials to use and evaluate the demo system, including TriagePic.  For how, see "Support Contact Info" or "How To Get TriageTrak Credentials" below. The demo system is for testing with “fake patient” reports, not real patients.
 
-NLM provides broadly-similar versions of no-cost TriagePic for Windows 7 and other platforms. The features listed next focus just on the Windows 8.1 Store App.  For more, see [[User Guide to TriagePic from the Windows Store]].
+NLM provides broadly-similar versions of no-cost TriagePic for Windows 7 and other platforms. The features listed next focus just on the Windows 8.1 Store App (which will also work under Windows 10).  For more, see [[User Guide to TriagePic from the Windows Store]].
 
 #### App Features
 
