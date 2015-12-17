@@ -3,20 +3,23 @@
 _These provisional ideas are grouped by importance and priority, with High-Priority being highest, Tier 1 next highest, and so on.  However, the ordering is subject to change over time based on the needs and interests of external and internal project participants._
 
 
-### High-Priority - Features Ideally Planned for Next Release or Two
+### High-Priority - Features Ideally Planned for Next Release or Two (If Development Resumes in Future)
 _See also the GitHub project "Issues" for more about many of these._
-  * Test as-is with Windows 10 (partial initial testing done). Considerations:
+  * Quick testing has been done "as is" with Windows 10, and written up as a separate doc. Fuller testing might revisit or enlarge on these earlier considerations:
     * Lack of 8.1 Charm bar. Situation is confusing as to what happens with 8.1 app. It appears that there are "Touch" and "Regular" UI modes (set by the task Bar's Action Menu) in devices that support both. In regular mode, the app will have a title bar (defaults to white with black app name), and you can use the right-mouse button (or a "hamburger icon"?) to see a pull down with charms. In touch mode, there's maybe a left-hand panel with them.
     * Clicking "search" I think (because it involves an 8.1 Search Contract API) will open an 8.1 style search panel, rather than use the task bar/Cortana search box. Will search work? Will search hints (of names or MCIDs) work? Don't know.
     * Testing likewise needed for "settings".
     * When the app runs in a resizable windows (adjustable height now), it may not be usable in some sizes.
   * Further improve documentation of results of Windows 10 testing in User Guide supplement. And eventually, redo screenshots, maybe merge supplement and 8.1 into single doc?
-  * Further work on Issue #21, "Check if Patient ID already in use":
-    * Need new web service function to check on whether AUTO ID is reserved by someone but not yet used. [Requested Aug 21 in NLM Jira]. When available, use it. [Done]
-    * Write-up wiki page about "Reserved MCID" system, e.g., "AUTO<Prefix>001" and "<Prefix>001" would be considered a conflict. [Done]
+  * Implement reservation with new ReserveSinglePatientID web service call. Trickiness here is that it shouldn't necessarily be called while editing or sitting on new/auto-incremented ID in field... maybe delay until entry begins on actual patient data? Also, be aware of situation with no WiFi connectivity [probably would be good to have another web service that was like isPatientIdReserved, but gives you a list of *all* IDs, which could then be cached.]
+
+### Ideas for Feature Improvements in Subsequent Releases
+
+#### Tier 1
+  * Possibly re-open and do further work on Issue #21, "Check if Patient ID already in use":
+    * See idea above about new web service for list form of "IsPatientIDReserved".
     * Maybe look at image filenames like TP7 does, for more hits [but may be sandbox'd file issues for access].
     * When there is an ID conflict, the fields turn orange, and the Send button is disabled. TP7 takes the additional step of disabling most entry fields, selection of zone, etc. Do likewise?
-  * Implement reservation with new ReserveSinglePatientID web service call. Trickiness here is that it shouldn't necessarily be called while editing or sitting on new/auto-incremented ID in field... maybe delay until entry begins on actual patient data? Also, be aware of situation with no WiFi connectivity [probably would be good to have another web service that was like isPatientIdReserved, but gives you a list of *all* IDs, which could then be cached.]
   * Test & refine layouts for smaller tablets, lower-than-average resolutions.
   * Statistics needs more work. For landscape partial width modes, only works well with larger widths. The line charts in particular are problems:
     * The horizontal axis has been mostly constrained to integer days, instead of auto-expanding to hourly (with unuseful labeling), by padding with days before and after. But not yet handling changes to visual state, to recalculate padding and redisplay.  And ad hoc padding calculation may need refinement.
@@ -26,10 +29,6 @@ _See also the GitHub project "Issues" for more about many of these._
   * Further testing of Search (& its changed web service).  Are further adjustments needed to the following?
     * sort/filter functionality.
     * functions that map search web service results to TP8 structures.
-
-### Ideas for Feature Improvements in Subsequent Releases
-
-#### Tier 1
   * New burn-in system for captions hasn't been entirely built out:
     * The old system allowed a caption to be associated with a file that was picked from disk. Need to add that for new system too. Default would be original filename. {TP7}
     * It would be desirable to give the user more options: font size, color, placement, translucent background (& colors), etc. Shadowed fonts? White letters with black surrounds?
@@ -100,6 +99,6 @@ licensing). [not in TP7]
 
 ### Detailed Comparison of Existing and Planned Versions of TriagePic
 
-This is mainly useful for comparing TP7 and TP8, and is a bit dated.
+This is mainly useful for comparing TP7 and TP8, but is substantially dated.
 
   * [here](https://docs.google.com/spreadsheet/ccc?key=0App2v06LUs4UdGpHal90VnpoWmxzQlJKTUliaElkSVE&usp=drive_web#gid=0)
