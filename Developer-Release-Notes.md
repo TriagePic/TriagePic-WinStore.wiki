@@ -1,14 +1,14 @@
-TriagePic-WinStore has been developed mainly by Glenn Pearson, a contract software developer working at NLM.  Glenn retired in January, 2014, but subsequently continued building this project part-time as an NLM volunteer. The Notes below should be read in that context.  Additional credits and definitions of acronyms are given at the bottom.
+TriagePic-WinStore has been developed mainly by Glenn Pearson, a contract software developer working at NLM.  Glenn retired in January, 2014, but subsequently continued building this project part-time as an NLM volunteer. The Notes below should be read in that context. Glenn ran the "TriagePic" role here on github until Dec. 2015; someone else may assume that persona in the future.  Additional credits and definitions of acronyms are given at the bottom.
 
 As of December, 2015, active further development by NLM of TriagePic and TriageTrak is paused indefinitely.
 
 ## December, 2015
-_Completion of Work on Release 8 (version 3.8), pushed to Github on Dec. 14, submitted to Store SOON_
-  * Wrap-up work for final release for this arc of development is underway.
+_Completion of Work on Release 8 (version 3.8), pushed to Github on Dec. 14, submitted to and accepted by Store Dec. 16_
+  * Wrap-upped work for final release for this arc of development.
   * The Service Reference to PLUS1 was updated, and resulting minor function renaming done.
   * A policy change has begun to extend the sense of uniqueness of PatientIDs across events, not just within events. This is reflected in a new isPatientIDReserved web service (a variant of requested isMassCasualtyIdReserved).  This provides detection of whether PatientIDs (with or without AUTO prefix) are used in ANY TriageTrak event. It also reports if an Patient Id is reserved but not yet used (possible with AUTO Ids). [Note - reserving with AUTO is not available within TP8 at the time.]
   * Using the above function (and related changes), New Report now displays a slightly different choice of messages when a Patient ID conflict is detected. As more fully explained in the User Guide, messages are now:
-    * "Used - in Outbox"
+    * "Used - in Outbox" (This is the only message you might see if no connectivity to TriageTrak.)
     * "Used - This Event" (previously called "Used - TriageTrak")
     * "Used - Other Event"
     * "Reserved"
