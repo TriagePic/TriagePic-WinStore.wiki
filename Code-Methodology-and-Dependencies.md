@@ -1,6 +1,14 @@
 _See also "Overview of Code Structure"_
 
-TriagePic is written in C#/XAML and built with VS Express 2012 for Windows 8.1 or its successor, with the NuGet package manager extension for 3rd party libraries.
+TriagePic is written in C#/XAML. As of December, 2015, it is built under Windows 8.1, with Visual Studio Express 2012 for Windows 8.1, with the NuGet package manager extension for 3rd party libraries.
+
+## If Migrating to Windows 10
+
+If one were to migrate TriagePic to be a native Windows 10 app (as opposed to merely compatible), a presumed path would be:
+1. Under Windows 10, load the latest VS Express for Windows, and build TriagePic to an 8.1 target.
+1. Build it to a 10 target.
+1. Change the UI to use features and stylings that Windows 10 and the newest VS provides.
+1. Redo it as a Universal app, to also run on Windows Phones (and Xbox).
 
 ## NLM's TriageTrak Web Services
 
