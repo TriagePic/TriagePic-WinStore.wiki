@@ -5,6 +5,7 @@ TriagePic is written in C#/XAML. As of December, 2015, it is built under Windows
 ## If Migrating to Windows 10
 
 If one were to migrate TriagePic to be a native Windows 10 app (as opposed to merely compatible), a presumed path would be:
+
 1. Under Windows 10, load the latest VS Express for Windows, and build TriagePic to an 8.1 target.
 1. Build it to a 10 target.
 1. Change the UI to use features and stylings that Windows 10 and the newest VS provides.
