@@ -6,10 +6,32 @@ The following discusses features as of the WinStore release.
   * In-app paid services: none
   * Uses Azure cloud: no
   * Markets: worldwide, except countries under US sanctions
-  * Age rating: 12+ (the recommended choice when age is not important, and the app needs webcam access.)
+  * Age rating (through Release 8): 12+ (the recommended choice when age is not important, and the app needs webcam access.)
+  * Age rating, Release 9 - discussed below
   * Cryptography: Yes, with ECCN number EAR99 (discussed below)
   * Release date: once passed certification
   * Declared as Accessible: no, not first release.
+
+## Age Ratings
+These are generated (on Store submission) from answers to an International Age Rating Coalition (IARC) questionnaire. The questions are shown here in much-shortened form; the rationale for certain answers is also given in square brackets.
+
+IARC App Category: "Utility, Productivity Communications, and Other"
+
+IARC Questions
+  * Violence**: No
+  * Sexuality**: No
+  * Illegal Drug**: No
+  * Bad Language**: No
+  * Exchange content among users: Yes [where "users" is hospital staff]
+  * Share user content with 3rd parties: No [i.e., reports only to hosting TriageTrak]
+  * Share users location with other users: No [shares only hospital facility location, doesn't use GPS]
+  * Nazi References: No
+  * Is Browser: No
+
+**Other than user-generated content
+
+Age Category:
+15+ [for hospital staff including student interns. Other choices are 12+, 18+, All Ages]
 
 ## Privacy and Security
 The following information is provided, in shortened form, in the in-app Settings/Privacy page:
