@@ -1,5 +1,8 @@
 _This page is an archive of information that appears under Details/Notes in the Store listing for each TriagePic update.  For more details, see the [[Developer Release Notes]] in the month of the Store release, and immediately preceding months. Copy marked as "Planned" is subject to change._
 
+##Release 9, August 2016
+This adds required Age Ratings to the Store. The software itself is unchanged - still version 3.8.
+
 ##Release 8, December 2015
 Software Version 3.8. This update is required. The policy regarding Mass Casualty IDs is changed... an ID must now be unique across TriageTrak's disaster events, not just within events. Consequently, New Report's detection of and feedback about an ID conflict is enhanced. Also: Edit Report now works better if you temporarily navigate away from it. This release completes the current arc of development.
 
