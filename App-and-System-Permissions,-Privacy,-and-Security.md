@@ -15,7 +15,7 @@ The following discusses features as of the WinStore release.
 ## Age Ratings
 These are generated (on Store submission) from answers to an International Age Rating Coalition (IARC) questionnaire. The questions are shown here in much-shortened form; the rationale for certain answers is also given in square brackets.
 
-IARC App Category: "Utility, Productivity Communications, and Other"
+IARC App Category: "Utility, Productivity, Communications, and Other"
 
 IARC Questions
   * Violence**: No
@@ -75,6 +75,6 @@ More recent changes discussed in Note 4 regarding use of encryption for medical 
 
 [[http://beta-www.bis.doc.gov/index.php/policy-guidance/encryption/encryption-faqs]]
 
-In plain English, this doesn't say that no ECCN is needed.  Instead, the appropriate ECCN is the "basket" category EAR99, for which no export license is required (abbreviate NLR) for *most* destinations or recipients.
+In plain English, this doesn't say that no ECCN is needed.  Instead, the appropriate ECCN is the "basket" category EAR99, for which no export license is required (abbreviated NLR) for *most* destinations or recipients.
 
 Countries with US sanctions (currently Cuba, Iran, Syria, North Korea, North Sudan) can often receive medical technology if licensed on a case-by-case basis, under sanction-waiver provisions.  But these countries aren't enumerated as market options in the Microsoft Store, but presumably covered as "Rest of World"; this is left unchecked for TriagePic.  Note that since TriagePic source code is without-charge and open-source, this limitation chiefly affects its distribution through the Windows Store mechanism, and distribution of TriageTrak.
